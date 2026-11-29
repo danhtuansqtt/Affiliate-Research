@@ -1,46 +1,47 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 28/11/2026: em đã rà khoảng 140 domain (PropFirmMap, Tradovate Prop, Daisycon, Tradedoubler, Awin, WebSearch nhiều nước), còn 96 domain mới, xét kỹ 6 prop firm, chọn 3. Cả 3 đều bán tài khoản mô phỏng, không chịu quản lý; Google Ads xếp prop firm/CFD vào dịch vụ tài chính nên nhiều nước bắt xác minh advertiser tài chính trước khi chạy.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 29/11/2026: em đã rà khoảng 600 domain (BetaList, Fazier, Awin, affiliate.watch, PR prop firm, WebSearch), xét kỹ 36 domain mới, chọn 3. Lưu ý chung: cả 3 đều ở mức Google Ads "Chưa xác minh — mặc định Không Cấm" vì điều khoản không nhắc PPC hay bid thương hiệu, anh cần tự hỏi chính chủ trước khi chi tiền ads.
 
-<b>Clickfunded (clickfunded.com)</b>
-• Tính năng: Prop firm CFD (Dubai) bán thử thách 1-Step, 2-Step, Instant, tài khoản mô phỏng tới $400K
-• Giá bán: 1-Step $25K €49.99/lần; 1-Step $100K €149.99/lần; 2-Step $100K €179.99/lần; phí kích hoạt €199.99/lần (nguồn phụ)
-• Hoa hồng affiliate: 20% recurring trọn đời (Elite 25%, Legend 30%) (chính chủ)
-• Google Ads: Không Cấm (T&amp;C 17.11 cho quảng bá qua mọi kênh; không nhắc paid search hay brand bidding)
+<b>Optioneer (optioneer.io)</b>
+• Tính năng: Theo dõi danh mục quyền chọn (P&amp;L, Greeks, Wheel, Scenario Lab, Roll Assistant) cho trader cá nhân Mỹ, có web, iOS, Android
+• Giá bán: Trial 7 ngày; Premium $19/tháng; Premium $150/năm (chính chủ)
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (trang /affiliate chỉ ghi "not designed for … paid traffic abuse", mơ hồ)
+• Năm ra đời: 01/2026 (nguồn phụ)
+• Cookie: 30 ngày (chính chủ)
+• Độ đầy đủ: 5/6
+
+Em chọn vì recurring trọn đời, cookie 30 ngày, có app thật trên 2 store. Trả hằng tháng qua Stripe Connect, giữ 30 ngày, tối thiểu $50, phải "Request Access". Thiếu Google Ads: chính chủ tự chạy Google Ads, anh email hỏi trước khi bid "Optioneer"; ở Mỹ có trademark "Optioneer" của chủ khác.
+
+<b>Prop Hound (prophound.co)</b>
+• Tính năng: Mỗi đêm quét tin rao nhà cho thuê ở thành phố Mỹ theo mục tiêu giá, vay, lợi nhuận rồi email deal kèm phép tính
+• Giá bán: Trial 7 ngày; Starter $49/tháng; Investor $99/tháng; City report $29/lần (chính chủ)
+• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (/affiliates chỉ cấm spam và review giả)
 • Năm ra đời: 2026 (chính chủ)
-• Cookie: không công bố
-• Độ đầy đủ: 5/6
-
-Em chọn vì hoa hồng recurring trọn đời cao nhất và là cái duy nhất terms không cấm kênh nào; trả 14 ngày/lần qua Rise, tối thiểu $100. Thiếu cookie: anh hỏi affiliate manager. Terms không nói rõ bid tên, anh nên xin xác nhận bằng văn bản trước khi bid "Clickfunded". Rủi ro: domain đăng ký 2014 (có thể mua lại), tên nhà sáng lập HugoFX trùng broker bị CNMV cảnh báo; phải loại 13 bang Mỹ và các nước bị cấm vận khi target.
-
-<b>Pipster (pipster.io)</b>
-• Tính năng: Prop firm CFD (London) bán thử thách 1-Phase, 2-Phase, Instant, tài khoản mô phỏng $1K–$100K trên Match-Trader
-• Giá bán: 1-Phase $1K $8.88/lần; $10K $79/lần; $50K $279/lần; $100K $479/lần (chính chủ)
-• Hoa hồng affiliate: 10% một lần (lên 30% ở bậc Partner; từ Elite thêm 10% recurring trọn đời) (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký: marketing guidelines nằm trong dashboard)
-• Năm ra đời: 2025 (chính chủ)
-• Cookie: 60 ngày (chính chủ)
-• Độ đầy đủ: 5/6
-
-Duyệt ngay, nhân đôi hoa hồng 10 sale đầu, trả hằng tuần từ $50, bậc cao có quỹ co-marketing đối ứng chi phí ads. Thiếu Google Ads: FAQ cấm "unapproved financial promotions", anh đăng ký đọc guidelines hoặc hỏi partners@pipster.io trước khi chạy. Rủi ro: ít review (khoảng 22), địa chỉ văn phòng ảo.
-
-<b>E2T Prop (e2tprop.com)</b>
-• Tính năng: Prop firm CFD cấp vốn ngay không qua đánh giá, tài khoản mô phỏng $1K–$100K, kèm tài liệu Educate2Trade
-• Giá bán: Instant $1K $25/lần; Instant $10K $150/lần; Instant $100K $3,000/lần; 2 Steps $10K $49/lần (nguồn phụ)
-• Hoa hồng affiliate: 20% lượt mua đầu + 15% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; cổng Track360 không đọc được)
-• Năm ra đời: 2025 (nguồn phụ)
 • Cookie: không công bố
 • Độ đầy đủ: 4/6
 
-Thiếu cookie và Google Ads: anh đăng ký qua Track360 rồi đọc điều khoản, hoặc hỏi affiliate manager về brand bidding/PPC. Không target Mỹ, Canada và nước FATF blacklist. Rủi ro: PropFirmMap xếp C, giá đang giảm 50% (giá gốc gấp đôi), dễ nhầm với Earn2Trade.
+Em chọn vì giá gói cao nên mỗi khách $14.70–$29.70/tháng; trả hằng tháng từ $25, giữ 30 ngày, có duyệt, đợt đầu chỉ nhận 10 người. Thiếu cookie (ghi nhận bằng promo code) và Google Ads: anh hỏi chính chủ qua form Apply. Ads bất động sản Mỹ phải để danh mục Housing (giới hạn nhắm tuổi, giới tính, mã bưu chính), ghi rõ mã affiliate, không hứa lợi nhuận. Không nêu pháp nhân.
 
-Dự phòng chưa chọn (đã lưu đủ cột): <b>CypherTicks (cypherticks.com)</b> 10–15%, cookie 60, nhưng Companies House không ra công ty; <b>LegionFunding (legionfunding.com)</b> Tier 1 chỉ 5%, pháp nhân mới đổi tên.
+<b>Jointwise (jointwise.io)</b>
+• Tính năng: App quản lý tiền chung cho cặp đôi ở Anh: ngân sách chung, chia hóa đơn, lịch chung, hũ tiết kiệm
+• Giá bán: Trial 30 ngày; Founder £5.99/tháng; Founder £49.99/năm (chính chủ)
+• Hoa hồng affiliate: £15/khách (một lần) (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (/affiliates chỉ yêu cầu gắn nhãn quảng cáo, theo luật Anh)
+• Năm ra đời: 10/2026 (chính chủ)
+• Cookie: 60 ngày (chính chủ)
+• Độ đầy đủ: 5/6
+
+Rất mới (bản đầu 24/10/2026, Jointwise Ltd lập 02/11/2026), cookie 60 ngày, khách được giảm 50% năm đầu, trả chuyển khoản hằng tháng không ngưỡng. Rủi ro: hoa hồng một lần, chỉ là web app/PWA, chưa có trên App Store/Google Play, chỉ nên nhắm Anh và theo CAP Code/ASA. Thiếu Google Ads: anh email hello@jointwise.io hỏi về PPC và bid brand.
+
+Dự phòng chưa chọn (đã lưu đủ cột): <b>Sonarcast (sonarcast.app)</b> 20% recurring 12 tháng, 4/6, thiếu cookie, crypto futures chịu chính sách crypto của Google; <b>MyPropCapital (mypropcapital.com)</b> 5–20% theo bậc, 4/6, prop firm CFD/forex không giấy phép nên rủi ro Google Ads cao nhất, phải tự mua 1 assessment mới tính hoa hồng.
 
 Ứng viên bị loại:
-<b>Pipstone Capital (pipstonecapital.com)</b>: Program Terms mục 9 cấm bid từ khóa thương hiệu và search ads; thêm PropFirmMap xếp D.
-<b>100X Club, Cointracts, Falcon Funded, FundingRock, Lumen Futures, PropHelix, Paid To Trade, RentReporters</b>: cấm bid thương hiệu hoặc cấm PPC.
-<b>Upscale</b>: không KYC, trả USDT, dấu hiệu rủi ro lừa đảo.
-<b>TX3 Futures, Blue Guardian Futures, Emerge Profit, Stackin', VEXCASH, Bondora, TAF, Ominimo SE</b>: không mới hoặc nhánh của thương hiệu cũ.
-<b>Mejora Buró, Quote Nest, Spendi, Credit Rent Boost</b>: không xác định được ngày ra mắt.
-57 prop firm khác từ PropFirmMap (Topstep, FTUK, Funding Pips…): ra đời trước 2025.
+<b>TRdesk (trdesk.com)</b>: About chính chủ ghi thành lập 2024.
+<b>Goat Funded Perps</b>: Terms cấm từ khóa thương hiệu và quảng cáo trả phí.
+<b>IC Funded, Klein Funding, SFX Funded, Ask For Funding, New Era Debt Solutions, Zoonova AI, Vondellaan Vastgoed, One Bridging Loans, Generational Wealth Builders, WH SelfInvest</b>: ra đời trước 2025.
+<b>DalRoti, Mishmar, Hypernova, SizeProp, Cryptolly, MarketPlays, PortfolioGPT</b>: không có affiliate.
+<b>TRUE Finance, Huppi, Oku Markets, Skar Finans, HaiPay, Bankroll Pro, ECHOPS</b>: token/airdrop, B2B, binary options hoặc cá cược.
+<b>ProfitBot, AEON Intel</b>: thiếu pháp nhân và dữ liệu; <b>AllMyBills</b>: không có hoa hồng.
+<b>Hantec Trader, Moola Pro</b>: đã xét trước đây.
 
-Em đã lưu 84 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 36 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
