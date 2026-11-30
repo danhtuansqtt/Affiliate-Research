@@ -101,6 +101,9 @@ HEADER = [
 ]
 
 
+SKIP_SHEET_STATUSES = {"rejected_no_affiliate_found"}
+
+
 def tab_for_topic(topic):
     return TEAM_TAB if topic.endswith(TEAM_SUFFIX) else None
 
@@ -152,6 +155,10 @@ def main():
         for cells in added_rows(f):
             (date, product, domain, status, note, tinh_nang, gia_ban, hoa_hong,
              google_ads, nam_ra_doi, cookie, link) = (cells + [""] * ROW_COLS)[:ROW_COLS]
+            # Người dùng (2026-11-30): ứng viên không có chương trình affiliate chỉ ghi vào file repo
+            # (để chống xét trùng), KHÔNG đưa lên tab "Affiliate Research" của Google Sheet.
+            if tab == TEAM_TAB and status in SKIP_SHEET_STATUSES:
+                continue
             rows_by_tab.setdefault(tab, []).append([
                 date, topic, product, domain, link, note,
                 tinh_nang, gia_ban, hoa_hong, google_ads, nam_ra_doi, cookie,
