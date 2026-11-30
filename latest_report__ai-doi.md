@@ -1,46 +1,45 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 29/11/2026: em chọn 3 chương trình là Bifura, PixelClaw.ai và Choose Pam, nhưng cả 3 đều chưa xác minh được điều khoản Google Ads nên độ tin cậy về ads còn thấp.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 30/11/2026: em chọn 3 chương trình là RankDots, Moasses và Refindie, nhưng cả 3 đều chưa xác minh được điều khoản Google Ads (mặc định Không Cấm, độ tin cậy thấp), anh nên đọc điều khoản trong portal hoặc hỏi chủ chương trình trước khi chi tiền ads.
 
-Nguồn: AffiliList, Dub marketplace, Refgrow, Open Launch, Fazier, Uneed, LaunchIgniter, Tiny Startups, BetaList, HN Show New, WebSearch. Em quét tự động 499 domain mới, xét chi tiết 29 domain: chọn 3, 1 đạt nhưng không chọn, loại 25.
+Nguồn: Refgrow, AffiliList, Partnero List, Affonso, Open Launch, Show HN, OpenAffiliate, Refindie marketplace. Em đưa khoảng 1.200 domain qua lọc trùng, xét chi tiết 47 domain: chọn 3, loại 44.
 
-<b>Bifura (bifura.ai)</b>
-• Tính năng: Chấm điểm agent readiness, mô phỏng cách AI agent đọc website để tối ưu AEO, cho founder, marketing và agency
-• Giá bán: Free score; Full report $14/lần; Starter $14.99/tháng; Pro $49/tháng; Agency $199/tháng (giá launch, chính chủ)
-• Hoa hồng affiliate: 25% recurring trọn đời + $15/khách (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố partner terms)
-• Năm ra đời: 04/2026
-• Cookie: 90 ngày (chính chủ)
+<b>RankDots (rankdots.com)</b>
+• Tính năng: AI SEO: tìm từ khóa, gom cụm chủ đề, lập kế hoạch và viết bài AI, theo dõi prompt AI; cho SEO, blogger, agency
+• Giá bán: Free trial; Starter $49/tháng; Business $99/tháng; Agency $169/tháng; Enterprise $299/tháng (chính chủ)
+• Hoa hồng affiliate: tối đa $700/khách (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Avangate Network)
+• Năm ra đời: 10/2025
+• Cookie: 120 ngày (mặc định 2Checkout/Avangate)
 • Độ đầy đủ: 5/6
 
-Mạnh nhất lô: trả tay hằng tháng qua Stripe, cần duyệt vài ngày, ngưỡng rút không công bố. Giá launch hết 03/12/2026. Thiếu Google Ads: form nhắc "partner terms" nhưng không có trang, anh hỏi Bifura trước khi bid "Bifura".
+Mạnh nhất lô: trả qua 2Checkout/Avangate, cần duyệt; trả năm giảm 40% (Starter $29/tháng). "$700" là mức trần, trang không ghi % hay cách tính; cookie 120 là mặc định mạng, merchant có thể đặt 30-180 ngày. Thiếu Google Ads: anh đăng ký avangatenetwork.com (merchant TECHFUYF) rồi đọc điều khoản trong control panel.
 
-<b>PixelClaw.ai (pixelclaw.ai)</b>
-• Tính năng: AI nghiên cứu, viết, chấm điểm và tự đăng bài blog SEO/GEO/AEO lên blog host sẵn hoặc WordPress, cho SMB và blogger
-• Giá bán: Free $0; Starter $49.99/tháng; Pro $99.99/tháng; Starter năm $499.90/năm; Pro năm $999.90/năm (chính chủ)
-• Hoa hồng affiliate: 15% recurring trọn đời (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Refgrow)
-• Năm ra đời: 03/2026
-• Cookie: 30 ngày (mặc định Refgrow)
+<b>Moasses (moasses.com)</b>
+• Tính năng: AI hỏi 12 câu về doanh nghiệp rồi soạn bộ tài liệu kinh doanh tiếng Ả Rập/Anh, xuất Word; cho founder
+• Giá bán: Starter Free; Beginner $58.80/năm; Founder $118.80/năm; Beginner $29.70/quý; Founder $59.70/quý (chính chủ)
+• Hoa hồng affiliate: 30% recurring 1 tháng (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2025
+• Cookie: 30 ngày (mạng affiliate)
 • Độ đầy đủ: 5/6
 
-Cần duyệt, rút tối thiểu $50. Wayback sớm nhất 08/11/2026. Cổng Refgrow không công bố cookie riêng, 30 ngày là mặc định của Refgrow. Thiếu Google Ads: anh đăng ký pixelclaw.refgrow.com rồi đọc điều khoản hoặc hỏi chủ chương trình.
+Lưu ý: hoa hồng chỉ tính 1 tháng, gần như trả một lần trên khoản đầu, giá thấp nên tiền mỗi khách rất nhỏ. Chương trình "INFLUENCERS" trên Refindie nhắm creator, site không có link affiliate, chủ chương trình duyệt đơn. Domain đăng ký 05/2025 nhưng site chỉ có © 2026. Thiếu Google Ads: anh ghi rõ "Google Ads search" khi nộp đơn ở refindie.com/register/237/influencers và xin xác nhận.
 
-<b>Choose Pam (choosepam.ai)</b>
-• Tính năng: Trợ lý AI nhận cuộc gọi bảo trì của người thuê, chẩn đoán và tự điều thợ, cho chủ nhà tự quản lý
-• Giá bán: Trial 14 ngày; Starter $50/tháng (founding $40/tháng); Scale $3.00/căn/tháng từ căn thứ 17, giảm dần (chính chủ)
-• Hoa hồng affiliate: 20% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Refgrow)
-• Năm ra đời: 2026
-• Cookie: 30 ngày (mặc định Refgrow)
+<b>Refindie (refindie.com)</b>
+• Tính năng: Nền tảng quản lý affiliate cho SaaS/indie: tracking, trả hoa hồng, marketplace, AI agent tìm blogger/creator phù hợp
+• Giá bán: Trial 14 ngày; Starter $12/tháng; Growth $25/tháng; Unlimited $45/tháng; Lifetime $79/lần (chính chủ)
+• Hoa hồng affiliate: 30% recurring 12 tháng (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; điều khoản chi tiết chỉ xem được sau khi đăng ký)
+• Năm ra đời: 2025
+• Cookie: 30 ngày (mạng affiliate)
 • Độ đầy đủ: 5/6
 
-Trả theo quý, rút tối thiểu $10, không cần là khách hàng. Ngách hẹp, domain đăng ký 11/2025, site ghi © 2026. Google Ads xử lý như PixelClaw, cổng choose-pam.refgrow.com.
+Ca biên: lõi là phần mềm tracking affiliate, AI chỉ là một tính năng. Nguồn mâu thuẫn: trang /affiliate-program và OpenAffiliate ghi 30% trọn đời, cổng đăng ký ghi 12 tháng, em chốt theo cổng. Trả hằng tháng khi vượt ngưỡng (không công bố), cần duyệt. Thiếu Google Ads: anh đăng ký refindie.com/register/200/refindie rồi đọc điều khoản trong portal.
 
-Không chọn StealGuy (stealguy.com): 30% recurring 12 tháng qua Refgrow nhưng trang chủ không có link affiliate, AI chỉ là tính năng phụ.
-Loại LikeFlow (likeflow.ai): FAQ trang affiliate cấm bid từ khóa "LikeFlow" và biến thể viết sai, quảng cáo trả phí khác phải hỏi trước, dù 30% recurring 12 tháng.
-Loại CodeHalo (codehalo.io): Affiliate Agreement mục 6.4 cấm bid "CodeHalo", "Code Halo", "Halo Score".
+Loại ClothesMorph (clothesmorph.com): chương trình đang đóng ("not open right now").
+Cấm bid thương hiệu (5): RefVid, Transglot, Go Top SEO, ReactIn, Doxlair.
+Không phải công cụ AI (11): Asin, BlueChimp, rating.so, LineFerry, Apostrophe, HEED, Inku Japanese, DiziCommerce, Lorikeet Security, Stratos, Searqle.
+Không có affiliate (3): Kling AI Video Generator, Motion Control AI, Renoir AI.
+Không trả tiền: Unterm (ambassador). Không rõ ngày ra mắt: Babbily.
+Không mới, ra mắt trước 2025 (22): Newly, Fiuti, Coursebox, ImagineArt, TinderProfile.ai, Powerdrill AI, Notevibes, Draw3D, DocuEase, Create Carousel, Octolens, Pipes.ai, StoryPrompt, GetSales, MailScale, Enviz, UX Pilot, SubEasy, SlideSpeak, Juicebox, Twixify, DomoAI.
 
-Không có affiliate (13): WhisprGPT, Lurk, Catalora, Flashloop, Mareel, PixEditor, Pressonify, Tavoa AI, eatova, DocuSOR, Image to Layers AI, LayerV qURL, Acquisity.
-Không phải công cụ AI (7): NoNoiseMetrics, PostOnce, entersai, Wurkn, PlanOps, DigiDocs, Floppydata.
-Chỉ trả bằng credit: TokLab. Không mới: Flipdeck. Không rõ ngày ra mắt: AdLaunch.
-
-Em đã lưu 29 dòng vào lịch sử.
+Em đã lưu 47 dòng vào lịch sử.
