@@ -1,47 +1,29 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 29/11/2026: em đã rà khoảng 600 domain (BetaList, Fazier, Awin, affiliate.watch, PR prop firm, WebSearch), xét kỹ 36 domain mới, chọn 3. Lưu ý chung: cả 3 đều ở mức Google Ads "Chưa xác minh — mặc định Không Cấm" vì điều khoản không nhắc PPC hay bid thương hiệu, anh cần tự hỏi chính chủ trước khi chi tiền ads.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 30/11/2026: em đã rà khoảng 75 domain (WebSearch tiếng Anh/Việt/Tây Ban Nha, Dub marketplace mục Finance, PeerPush, Product Hunt, BetaList, Show HN, Finance Magnates/FXStreet). 47 domain đã có trong lịch sử nên bỏ qua, xét 29 domain mới, chọn 1.
 
-<b>Optioneer (optioneer.io)</b>
-• Tính năng: Theo dõi danh mục quyền chọn (P&amp;L, Greeks, Wheel, Scenario Lab, Roll Assistant) cho trader cá nhân Mỹ, có web, iOS, Android
-• Giá bán: Trial 7 ngày; Premium $19/tháng; Premium $150/năm (chính chủ)
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (trang /affiliate chỉ ghi "not designed for … paid traffic abuse", mơ hồ)
-• Năm ra đời: 01/2026 (nguồn phụ)
+<b>InvestMuse (investmuse.io)</b>
+• Tính năng: Stock screener và phân tích AI miễn phí cho hơn 1.400 tài sản, kèm cuộc đua paper trading tiền ảo, cho nhà đầu tư cá nhân
+• Giá bán: Free; Pro $20/tháng; Pro $200/năm; Founding $12/tháng hoặc $120/năm nếu đăng ký trước 31/12/2026; trial 7 ngày không cần thẻ (chính chủ)
+• Hoa hồng affiliate: $1/khách (US/UK/EU/Canada/Úc); $0.30/khách nước khác (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (/partners/ và /terms/ không nhắc PPC, bid thương hiệu hay direct linking)
+• Năm ra đời: 07/2025 (nguồn phụ: chứng chỉ TLS đầu tiên 09/07/2025)
 • Cookie: 30 ngày (chính chủ)
 • Độ đầy đủ: 5/6
 
-Em chọn vì recurring trọn đời, cookie 30 ngày, có app thật trên 2 store. Trả hằng tháng qua Stripe Connect, giữ 30 ngày, tối thiểu $50, phải "Request Access". Thiếu Google Ads: chính chủ tự chạy Google Ads, anh email hỏi trước khi bid "Optioneer"; ở Mỹ có trademark "Optioneer" của chủ khác.
+Em chọn vì sản phẩm mới, hướng người tiêu dùng, có điều khoản partner công khai, cookie first-party 30 ngày, không cần duyệt hồ sơ, ngưỡng rút chỉ $10, trả hằng tháng trước ngày 5. Sign-up chỉ được tính khi khách xác nhận email và trong 14 ngày có 1 vị thế trong cuộc đua hoặc quay lại ngày thứ 2; mỗi mốc $20 có người kiểm tra thủ công.
 
-<b>Prop Hound (prophound.co)</b>
-• Tính năng: Mỗi đêm quét tin rao nhà cho thuê ở thành phố Mỹ theo mục tiêu giá, vay, lợi nhuận rồi email deal kèm phép tính
-• Giá bán: Trial 7 ngày; Starter $49/tháng; Investor $99/tháng; City report $29/lần (chính chủ)
-• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (/affiliates chỉ cấm spam và review giả)
-• Năm ra đời: 2026 (chính chủ)
-• Cookie: không công bố
-• Độ đầy đủ: 4/6
+Thiếu Google Ads, độ tin cậy thấp: điều khoản chính chủ không có câu nào về quảng cáo trả phí nên kết luận chỉ là mặc định. Anh DM @InvestMuse trên X (hoặc email hello@investmuse.io) hỏi rõ trước khi chạy ads: có được chạy Google Ads Search không, có được bid "InvestMuse" không, có được trỏ thẳng link /go/ không.
 
-Em chọn vì giá gói cao nên mỗi khách $14.70–$29.70/tháng; trả hằng tháng từ $25, giữ 30 ngày, có duyệt, đợt đầu chỉ nhận 10 người. Thiếu cookie (ghi nhận bằng promo code) và Google Ads: anh hỏi chính chủ qua form Apply. Ads bất động sản Mỹ phải để danh mục Housing (giới hạn nhắm tuổi, giới tính, mã bưu chính), ghi rõ mã affiliate, không hứa lợi nhuận. Không nêu pháp nhân.
+Rủi ro: không công bố pháp nhân (chỉ có founder Serhat), hoa hồng chỉ trả bằng USDT, chương trình đang PILOT, hoa hồng rất thấp ($1 và $0.30 mỗi sign-up miễn phí, không recurring) nên khó bù chi phí click Google Ads. Chưa có review bên thứ ba kiểm chứng được. Terms ghi hoàn tiền 7 ngày còn trang /pro/ ghi 14 ngày.
 
-<b>Jointwise (jointwise.io)</b>
-• Tính năng: App quản lý tiền chung cho cặp đôi ở Anh: ngân sách chung, chia hóa đơn, lịch chung, hũ tiết kiệm
-• Giá bán: Trial 30 ngày; Founder £5.99/tháng; Founder £49.99/năm (chính chủ)
-• Hoa hồng affiliate: £15/khách (một lần) (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (/affiliates chỉ yêu cầu gắn nhãn quảng cáo, theo luật Anh)
-• Năm ra đời: 10/2026 (chính chủ)
-• Cookie: 60 ngày (chính chủ)
-• Độ đầy đủ: 5/6
-
-Rất mới (bản đầu 24/10/2026, Jointwise Ltd lập 02/11/2026), cookie 60 ngày, khách được giảm 50% năm đầu, trả chuyển khoản hằng tháng không ngưỡng. Rủi ro: hoa hồng một lần, chỉ là web app/PWA, chưa có trên App Store/Google Play, chỉ nên nhắm Anh và theo CAP Code/ASA. Thiếu Google Ads: anh email hello@jointwise.io hỏi về PPC và bid brand.
-
-Dự phòng chưa chọn (đã lưu đủ cột): <b>Sonarcast (sonarcast.app)</b> 20% recurring 12 tháng, 4/6, thiếu cookie, crypto futures chịu chính sách crypto của Google; <b>MyPropCapital (mypropcapital.com)</b> 5–20% theo bậc, 4/6, prop firm CFD/forex không giấy phép nên rủi ro Google Ads cao nhất, phải tự mua 1 assessment mới tính hoa hồng.
+Yêu cầu tuân thủ khi quảng bá: gắn #ad hoặc nhãn paid partnership, không gọi là tư vấn đầu tư, không hứa lợi nhuận hay giải thưởng (cuộc đua dùng tiền ảo), không spam; nên mô tả đúng là phần mềm phân tích và trò chơi tiền ảo, dùng landing page trung gian thay vì redirect trần.
 
 Ứng viên bị loại:
-<b>TRdesk (trdesk.com)</b>: About chính chủ ghi thành lập 2024.
-<b>Goat Funded Perps</b>: Terms cấm từ khóa thương hiệu và quảng cáo trả phí.
-<b>IC Funded, Klein Funding, SFX Funded, Ask For Funding, New Era Debt Solutions, Zoonova AI, Vondellaan Vastgoed, One Bridging Loans, Generational Wealth Builders, WH SelfInvest</b>: ra đời trước 2025.
-<b>DalRoti, Mishmar, Hypernova, SizeProp, Cryptolly, MarketPlays, PortfolioGPT</b>: không có affiliate.
-<b>TRUE Finance, Huppi, Oku Markets, Skar Finans, HaiPay, Bankroll Pro, ECHOPS</b>: token/airdrop, B2B, binary options hoặc cá cược.
-<b>ProfitBot, AEON Intel</b>: thiếu pháp nhân và dữ liệu; <b>AllMyBills</b>: không có hoa hồng.
-<b>Hantec Trader, Moola Pro</b>: đã xét trước đây.
+<b>Tickdesk, PaperEx, StockIQ, CT Journal, Quiet Money, ChartMini, DualGuard Sync, PlannerFees, MyBankStatementAnalysis, Finalyse.ai, Venaya, OurBudget, Keyfinio, YieldCheckup, Kinova, Informer Money, CRAC 1929</b>: không có chương trình affiliate.
+<b>CoinSparring</b>: mức thưởng referral nằm sau đăng nhập.
+<b>DayTradingCentral</b>: site lỗi 503.
+<b>ProJournal OS</b>: chưa xác định được domain.
+<b>OwnLogic</b>: domain từ 2013, chưa xác minh ngày ra mắt.
+<b>Script Master Labs</b>: chủ yếu là API B2B cho AI agent.
+<b>The Budgeting App, Tickeron, TradersPost, LiteFinance, Surefire Trading, Stock Portfolio Pro</b>: ra đời trước 2025.
 
-Em đã lưu 36 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 29 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
