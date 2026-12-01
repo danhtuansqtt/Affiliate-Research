@@ -1,29 +1,29 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 30/11/2026: em đã rà khoảng 75 domain (WebSearch tiếng Anh/Việt/Tây Ban Nha, Dub marketplace mục Finance, PeerPush, Product Hunt, BetaList, Show HN, Finance Magnates/FXStreet). 47 domain đã có trong lịch sử nên bỏ qua, xét 29 domain mới, chọn 1.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 01/12/2026: em chạy khoảng 30 truy vấn (neobank, ví stablecoin, sàn crypto, prop firm, credit repair, thuế AI, bảo hiểm, app ngân sách, Mỹ Latinh, châu Phi, Đông Nam Á...), rà khoảng 110 domain. Khoảng 85 domain đã có trong lịch sử, xét sâu 16 domain mới, chọn 1.
 
-<b>InvestMuse (investmuse.io)</b>
-• Tính năng: Stock screener và phân tích AI miễn phí cho hơn 1.400 tài sản, kèm cuộc đua paper trading tiền ảo, cho nhà đầu tư cá nhân
-• Giá bán: Free; Pro $20/tháng; Pro $200/năm; Founding $12/tháng hoặc $120/năm nếu đăng ký trước 31/12/2026; trial 7 ngày không cần thẻ (chính chủ)
-• Hoa hồng affiliate: $1/khách (US/UK/EU/Canada/Úc); $0.30/khách nước khác (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (/partners/ và /terms/ không nhắc PPC, bid thương hiệu hay direct linking)
-• Năm ra đời: 07/2025 (nguồn phụ: chứng chỉ TLS đầu tiên 09/07/2025)
-• Cookie: 30 ngày (chính chủ)
+<b>Credit Restore (restore.credit)</b>
+• Tính năng: Phần mềm AI tạo thư khiếu nại báo cáo tín dụng theo FCRA, theo dõi hạn 30 ngày, cho người tiêu dùng Mỹ 18+
+• Giá bán: Trial 7 ngày; Starter $99/tháng; Pro $149/tháng; Family $199/tháng; Lifetime $599/lần (chính chủ)
+• Hoa hồng affiliate: 50% tháng đầu + 30% recurring 12 tháng; $350/gói Lifetime (bậc Starter, chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (điều khoản creator chỉ xem sau khi được duyệt; Google cấm quảng cáo credit repair)
+• Năm ra đời: 05/2026 (chính chủ + RDAP)
+• Cookie: 90 ngày (chính chủ)
 • Độ đầy đủ: 5/6
 
-Em chọn vì sản phẩm mới, hướng người tiêu dùng, có điều khoản partner công khai, cookie first-party 30 ngày, không cần duyệt hồ sơ, ngưỡng rút chỉ $10, trả hằng tháng trước ngày 5. Sign-up chỉ được tính khi khách xác nhận email và trong 14 ngày có 1 vị thế trong cuộc đua hoặc quay lại ngày thứ 2; mỗi mốc $20 có người kiểm tra thủ công.
+Em chọn vì sản phẩm mới, hoa hồng cao (bậc Power/Elite lên 60–70% tháng đầu, 35–40% recurring), cookie first-party 90 ngày, trả qua Stripe ngày 1 hằng tháng, ngưỡng rút $50, giữ 60 ngày để trừ hoàn tiền.
 
-Thiếu Google Ads, độ tin cậy thấp: điều khoản chính chủ không có câu nào về quảng cáo trả phí nên kết luận chỉ là mặc định. Anh DM @InvestMuse trên X (hoặc email hello@investmuse.io) hỏi rõ trước khi chạy ads: có được chạy Google Ads Search không, có được bid "InvestMuse" không, có được trỏ thẳng link /go/ không.
+Thiếu Google Ads: điều khoản creator chỉ cấp sau khi duyệt. Anh đăng ký tại restore.credit/creators rồi hỏi bằng văn bản: có được chạy Google Search không, có được bid "credit restore" không, có được direct link không.
 
-Rủi ro: không công bố pháp nhân (chỉ có founder Serhat), hoa hồng chỉ trả bằng USDT, chương trình đang PILOT, hoa hồng rất thấp ($1 và $0.30 mỗi sign-up miễn phí, không recurring) nên khó bù chi phí click Google Ads. Chưa có review bên thứ ba kiểm chứng được. Terms ghi hoàn tiền 7 ngày còn trang /pro/ ghi 14 ngày.
+Hạn chế lớn: chương trình đang invite-only 90 ngày đầu (ngày 01/12 trang vẫn ghi vậy), chỉ nhận creator mạng xã hội (form chỉ hỏi Instagram/TikTok/YouTube/X, không có ô cho website hay paid media), và khách chỉ là cư dân Mỹ 18+.
 
-Yêu cầu tuân thủ khi quảng bá: gắn #ad hoặc nhãn paid partnership, không gọi là tư vấn đầu tư, không hứa lợi nhuận hay giải thưởng (cuộc đua dùng tiền ảo), không spam; nên mô tả đúng là phần mềm phân tích và trò chơi tiền ảo, dùng landing page trung gian thay vì redirect trần.
+Rủi ro Google Ads rất cao: từ 11/2019 Google cấm quảng cáo credit repair trên toàn cầu, áp dụng cả lead gen và affiliate giới thiệu khách, không có ngoại lệ cho phần mềm tự làm. Site dùng nhiều cụm "credit repair", nên quảng cáo dễ bị từ chối, vi phạm lặp lại có thể bị khóa tài khoản (3 strike). Em khuyên anh đừng chi ngân sách Google Ads trước khi có xác nhận bằng văn bản từ Restore và đã test một chiến dịch nhỏ qua được duyệt.
+
+Rủi ro khác: luật CROA cấm thu phí trước khi hoàn thành dịch vụ, mà Restore thu phí tháng trả trước và $599 Lifetime; họ tự nhận là bán phần mềm, không phải tổ chức sửa tín dụng, nhưng nếu bị coi là CRO thì chương trình có thể đóng đột ngột. Chính sách hoàn tiền mâu thuẫn: trang creator ghi 60 ngày, Refund Policy ghi 7 ngày (gói tháng) và 30 ngày (Lifetime). Con số "47,000+ consumers" đáng ngờ vì domain mới đăng ký 18/05/2026, khoảng 6 tháng. Khi quảng bá không được hứa tăng điểm hay xóa nợ, phải gắn nhãn affiliate theo FTC.
 
 Ứng viên bị loại:
-<b>Tickdesk, PaperEx, StockIQ, CT Journal, Quiet Money, ChartMini, DualGuard Sync, PlannerFees, MyBankStatementAnalysis, Finalyse.ai, Venaya, OurBudget, Keyfinio, YieldCheckup, Kinova, Informer Money, CRAC 1929</b>: không có chương trình affiliate.
-<b>CoinSparring</b>: mức thưởng referral nằm sau đăng nhập.
-<b>DayTradingCentral</b>: site lỗi 503.
-<b>ProJournal OS</b>: chưa xác định được domain.
-<b>OwnLogic</b>: domain từ 2013, chưa xác minh ngày ra mắt.
-<b>Script Master Labs</b>: chủ yếu là API B2B cho AI agent.
-<b>The Budgeting App, Tickeron, TradersPost, LiteFinance, Surefire Trading, Stock Portfolio Pro</b>: ra đời trước 2025.
+<b>SurgePay (surgepay.tech)</b>: chỉ có referral người dùng $2 USDC (người được mời nhận $1) và ambassador cho sinh viên/creator không công bố số tiền, không có cổng affiliate cho marketer. Nếu chạy cũng vướng KYC, hạn chế quốc gia, chính sách crypto của Google (cần chứng nhận, chưa thấy Nigeria/Kenya/Ghana được phép) và tên trùng SurgePays, Inc. (NASDAQ: SURG).
+<b>Breezy Budget, PennyWise, PumpHunter, CreditFix Expert, Rewardy Wallet, NonBank</b>: không có chương trình affiliate.
+<b>AiTradeBtc</b>: site 503, chỉ có PR trả phí, dấu hiệu lừa đảo.
+<b>Tracker Trade</b>: domain đang rao bán.
+<b>CoolCredit, BELLA, WeCompare, Toobit, Dzengi, AstroPay</b>: ra đời trước 2025.
 
-Em đã lưu 29 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 16 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
