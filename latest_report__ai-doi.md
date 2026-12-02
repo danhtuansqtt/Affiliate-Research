@@ -1,28 +1,38 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 01/12/2026: em xét 19 ứng viên mới, chọn 1 chương trình là Storyflow, loại 18 (17 loại ngay từ vòng scout, thêm Star Path bị loại sau khi đọc điều khoản). Storyflow còn 2 rủi ro: chưa xác minh được điều khoản Google Ads và tuổi sản phẩm có dấu hiệu từ 2023-2024, anh xem kỹ phần dưới trước khi chi tiền ads.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 02/12/2026: em rà khoảng 1.700 mục từ 9 nguồn, sau khi lọc trùng còn 25 ứng viên mới, chọn 2 chương trình là talat và SelectTranslate, loại 23. Cả 2 đều chưa xác minh được điều khoản Google Ads, anh hỏi chủ chương trình trước khi chi tiền ads.
 
-Nguồn: OpenAffiliate (lọc domain mới bằng RDAP), Refindie, Refgrow, trang Dub Partners, WebSearch.
+Nguồn: OpenAffiliate, AffiliList, Dub, Affonso, Partnero, affiliate.watch, invisible.is, aifilliate.com, TinyLaunch/OpenLaunch, WebSearch.
 
-<b>Storyflow (storyflow.so)</b>
-• Tính năng: Workspace AI dạng canvas (board, ghi chú, kanban, storyboard, chat AI, tạo ảnh) cho creator và team sáng tạo
-• Giá bán: Plus $9.99/tháng; Pro $19/tháng; Max $49/tháng; Plus $95.88/năm; Pro $168/năm; Max $468/năm (chính chủ)
-• Hoa hồng affiliate: 30% recurring trọn đời (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; Dub không có Program Terms riêng)
-• Năm ra đời: 2026
-• Cookie: 90 ngày (mặc định Dub)
+<b>talat (talat.app)</b>
+• Tính năng: Ghi và chép lời cuộc họp chạy hoàn toàn trên máy (macOS/Windows), nhận diện người nói, tóm tắt AI, cho người coi trọng riêng tư
+• Giá bán: Free 10 giờ ghi âm; Monthly $9/tháng; Annual $89/năm; Lifetime $189/lần (chính chủ)
+• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; cổng PromoteKit không gắn Program Terms)
+• Năm ra đời: 07/2026
+• Cookie: 60 ngày
 • Độ đầy đủ: 5/6
 
-Thiếu Google Ads: anh gửi email hỏi info@storyflow.so hoặc đăng ký tại https://partners.dub.co/storyflow/apply rồi đọc điều khoản trong Partner Portal (trang render bằng JS, em chưa đọc được) trước khi chi tiền ads. Chương trình không nhận affiliate ở Ấn Độ.
+Thiếu Google Ads: anh gửi email hỏi hello@talat.app trước khi bid từ khóa "talat" (trang affiliate, ToS, FAQ và cổng PromoteKit đều không nhắc paid ads; chủ chương trình có thể gửi quy định khi duyệt đơn).
 
-Vì sao chọn: hoa hồng 30% trọn đời khách, khách mới được giảm 10% trong 6 tháng, chương trình công khai trên Dub, giữ hoa hồng 30 ngày, ngưỡng rút không công bố. About ghi 30.000 người tham gia early access trong tháng đầu, logo khách gồm Red Bull, Canon, Porsche.
+Vì sao chọn: 30% tính cả gia hạn tháng, gói năm và gói lifetime trong năm đầu của khách; v1.0.0 ra ngày 13/07/2026. Có duyệt đơn (vài ngày), ngưỡng rút $50, last-click, đăng ký tại https://affiliates.talat.app/. Công ty Lumikey LTD (Anh), bootstrap, traffic không công bố.
 
-Giả định về tuổi: em coi năm ra mắt công khai là 2026 (mở early access, bài founder đăng 03/2026, Product Hunt 08/2026, chương trình Dub tạo 07/2026). Tuy vậy chứng chỉ TLS của domain có từ 09/2023, help center ghi cập nhật 11/2024 và Product Hunt ghi "3 years in development". Em xem đó là giai đoạn phát triển, chưa thấy bằng chứng sản phẩm được bán trước 2025, nhưng nếu anh tính theo mốc domain thì sản phẩm không đạt tiêu chí mới.
+<b>SelectTranslate (selecttranslate.com)</b>
+• Tính năng: Extension dịch song ngữ bằng AI cho web, PDF, EPUB, phụ đề video; chạy nhiều model song song rồi chọn bản dịch tốt nhất
+• Giá bán: Free; Plus $9/tháng; Plus Annual $78/năm; Pro $25/tháng; Pro Annual $192/năm (chính chủ)
+• Hoa hồng affiliate: 25% recurring 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; signup FirstPromoter không có Program Terms)
+• Năm ra đời: 2025 (nguồn phụ)
+• Cookie: 365 ngày
+• Độ đầy đủ: 5/6
 
-Nguồn mâu thuẫn: ô Rewards trên trang Dub ghi 30%, đoạn mô tả cùng trang lại ghi 20%, em chốt 30% theo cấu hình reward. Cookie là mặc định Dub, chính chủ chưa công bố số ngày riêng.
+Thiếu Google Ads: anh gửi email hỏi service@selecttranslate.com trước khi bid từ khóa "SelectTranslate"/"精挑翻译".
 
-Loại Star Path (starpath.app): Program Terms riêng cấm bid từ khóa "Star Path", "StarPath" và biến thể, bắt buộc negative keyword, cấm direct linking; hoa hồng cũng chỉ 10%.
-Cấm bid thương hiệu (7, phần lớn qua điều khoản Affitor): Seerist, Eodly, Oakhampton Operations Twin, Storepanes, Velocity (FairArena), Timelapse Studio, Real Time Sale Global.
-Không phải công cụ AI (2): Magmira (coach người thật), Tone Caliper.
-Không đủ dữ liệu: Due Diligens (trang chủ trống, không xác định được sản phẩm).
-Không mới, ra mắt trước 2025 (7): Lunacal, Ryne AI, Marketsy.ai, Boolvideo, Slashspace (RabbitHoles AI), AI Context Flow, Checkli.
+Rủi ro tuổi: ngày phát hành bản Chrome đầu tiên chưa xác minh trực tiếp (Chrome Web Store không hiện ngày tạo, chrome-stats trả 403). Bằng chứng gián tiếp đều sau mốc 1/1/2025: domain đăng ký 19/12/2024, Privacy Policy 20/06/2025, add-on Firefox tạo 14/11/2025, review Chrome sớm nhất 04/2026. Anh nên mở https://chrome-stats.com/d/gcfofolonkmploncafjcocnncjcobefk từ máy thật để lấy ngày "Created".
 
-Em đã lưu 19 dòng vào lịch sử.
+Vì sao chọn: cookie 365 ngày, khách được giảm 10%, tham gia miễn phí, ngưỡng rút $20, trả ngày 25 hằng tháng qua PayPal/Wise/Alipay. Chrome 20.000 users (snapshot cũ ghi 472-744, nguồn mâu thuẫn).
+
+Cấm bid thương hiệu (8): Sendr, PropShift, Hercules, Fypzo, PDFops, reelmix, TryPost (3 cái cuối do Affonso hạn chế brand bidding); CrafterQ (crafterq.com, trùng crafterq.ai đã loại).
+Không mới (1): Introzy (2024). Trùng đã xét: KiloClaw (đã ghi ở kilo.ai/kiloclaw).
+Không phải công cụ AI (10): LangPanda, LinkJolt, ClearCRM, MenuForma, BlinkDisk, Rekomi, Plural, Lunar, OpenPartner, Cards (Digital Railways).
+Không có chương trình affiliate (3): AEOsome, AdCtrl, Velocity CMS.
+
+Em đã lưu 25 dòng vào lịch sử.
