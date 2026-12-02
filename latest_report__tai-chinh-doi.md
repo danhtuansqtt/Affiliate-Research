@@ -1,29 +1,18 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 01/12/2026: em chạy khoảng 30 truy vấn (neobank, ví stablecoin, sàn crypto, prop firm, credit repair, thuế AI, bảo hiểm, app ngân sách, Mỹ Latinh, châu Phi, Đông Nam Á...), rà khoảng 110 domain. Khoảng 85 domain đã có trong lịch sử, xét sâu 16 domain mới, chọn 1.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 02/12/2026: hôm nay không có chương trình nào đạt. Em xét 22 ứng viên mới cộng 1 domain đã có trong lịch sử, loại cả 23.
 
-<b>Credit Restore (restore.credit)</b>
-• Tính năng: Phần mềm AI tạo thư khiếu nại báo cáo tín dụng theo FCRA, theo dõi hạn 30 ngày, cho người tiêu dùng Mỹ 18+
-• Giá bán: Trial 7 ngày; Starter $99/tháng; Pro $149/tháng; Family $199/tháng; Lifetime $599/lần (chính chủ)
-• Hoa hồng affiliate: 50% tháng đầu + 30% recurring 12 tháng; $350/gói Lifetime (bậc Starter, chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (điều khoản creator chỉ xem sau khi được duyệt; Google cấm quảng cáo credit repair)
-• Năm ra đời: 05/2026 (chính chủ + RDAP)
-• Cookie: 90 ngày (chính chủ)
-• Độ đầy đủ: 5/6
+Các hướng em đã tìm (tránh lặp hướng hôm qua): quét Awin merchant-profile ID 130900–132300 (71 chương trình liên quan đến tiền, gần hết là bán lẻ, B2B hoặc đã có); BetaList 9 chủ đề fintech/đầu tư/crypto/thanh toán (153 startup); Partnero, FlexOffers, PartnerStack, Dub, affililist; WebSearch nhiều ngôn ngữ theo thị trường Việt Nam, Đông Nam Á, Ấn Độ, Trung Đông, châu Phi, Pakistan, Mỹ Latinh, Ba Lan. Khoảng 46 domain gặp lại đã có trong lịch sử nên bỏ qua.
 
-Em chọn vì sản phẩm mới, hoa hồng cao (bậc Power/Elite lên 60–70% tháng đầu, 35–40% recurring), cookie first-party 90 ngày, trả qua Stripe ngày 1 hằng tháng, ngưỡng rút $50, giữ 60 ngày để trừ hoàn tiền.
+Các ứng viên đào sâu và lý do loại:
+<b>ZAR (zar.app)</b>: ví đô la stablecoin, chỉ có chương trình Ambassador (mời đủ 10 người dùng mới mở khóa), không có affiliate cho marketer.
+<b>Investelligence (investelligence.io)</b>: referral chỉ tặng điểm đổi quyền dùng miễn phí, không trả tiền.
+<b>SpendEase (myspendease.com)</b>, <b>OnePurze (onepurze.com)</b>, <b>Sente (sente.finance)</b>, <b>Arc Predict (arcpredict.com)</b>, <b>Olyvanta (olyvanta.com)</b>, <b>Yardstick (yardstick.money)</b>, <b>Finstatly (finstatly.com)</b>, <b>WizeFi (wizefi.com)</b>, <b>Kafi (kafi.vn)</b>: sản phẩm mới nhưng trang chủ không có mục affiliate.
+<b>Captal (getcaptal.com)</b>, <b>Basic Capital (basiccapital.com)</b>, <b>Kinro (kinro.com)</b>, <b>Monevia (monevia.pl)</b>: B2B, không hướng người tiêu dùng (Kinro có Awin $30/khách nhưng là bảo hiểm doanh nghiệp, domain từ 1999).
+<b>biniyog.io (biniyog.io)</b>, <b>InvestSky (investsky.com)</b>, <b>Pure (collectpure.com)</b>: hoạt động từ 2023, chỉ chương trình affiliate hoặc thị trường mới là mới.
+<b>Mesa Homeowners Card (mesa.com)</b>: ra mắt 11/2024 và đã đóng mọi tài khoản từ 12/12/2025.
+<b>Cashmey (cashmey.pl)</b>, <b>DuoCash (duocash.pl)</b>, <b>Cardina (cardina.pl)</b>: có chương trình trên FlexOffers nhưng chưa xác minh được ngày ra mắt.
 
-Thiếu Google Ads: điều khoản creator chỉ cấp sau khi duyệt. Anh đăng ký tại restore.credit/creators rồi hỏi bằng văn bản: có được chạy Google Search không, có được bid "credit restore" không, có được direct link không.
+Rủi ro pháp lý và Google em ghi nhận: nhóm Ba Lan (Cashmey, DuoCash cùng pháp nhân KRS 0000624003, là trung gian tín dụng tiêu dùng theo luật Ba Lan 2011) dính chính sách cho vay cá nhân của Google, cấm khoản vay dưới 60 ngày và bắt buộc công bố APR; DuoCash còn nhắm người có lịch sử tín dụng xấu. Ví stablecoin như ZAR cần chứng nhận crypto của Google mới chạy quảng cáo được. Kafi là công ty chứng khoán nên quảng cáo phải theo quy định của UBCKNN.
 
-Hạn chế lớn: chương trình đang invite-only 90 ngày đầu (ngày 01/12 trang vẫn ghi vậy), chỉ nhận creator mạng xã hội (form chỉ hỏi Instagram/TikTok/YouTube/X, không có ô cho website hay paid media), và khách chỉ là cư dân Mỹ 18+.
+Riêng <b>Saparo (saparo.ai)</b>: nay đã có chương trình Awin (ID 131513, $2 cho mỗi người dùng đủ điều kiện, $8 cho mỗi người đăng ký trả phí), nhưng domain này đã bị loại ở lịch sử ai-doi ngày 28/10/2026 nên em không xét lại. Nếu anh muốn em nghiên cứu lại thì anh báo em nhé.
 
-Rủi ro Google Ads rất cao: từ 11/2019 Google cấm quảng cáo credit repair trên toàn cầu, áp dụng cả lead gen và affiliate giới thiệu khách, không có ngoại lệ cho phần mềm tự làm. Site dùng nhiều cụm "credit repair", nên quảng cáo dễ bị từ chối, vi phạm lặp lại có thể bị khóa tài khoản (3 strike). Em khuyên anh đừng chi ngân sách Google Ads trước khi có xác nhận bằng văn bản từ Restore và đã test một chiến dịch nhỏ qua được duyệt.
-
-Rủi ro khác: luật CROA cấm thu phí trước khi hoàn thành dịch vụ, mà Restore thu phí tháng trả trước và $599 Lifetime; họ tự nhận là bán phần mềm, không phải tổ chức sửa tín dụng, nhưng nếu bị coi là CRO thì chương trình có thể đóng đột ngột. Chính sách hoàn tiền mâu thuẫn: trang creator ghi 60 ngày, Refund Policy ghi 7 ngày (gói tháng) và 30 ngày (Lifetime). Con số "47,000+ consumers" đáng ngờ vì domain mới đăng ký 18/05/2026, khoảng 6 tháng. Khi quảng bá không được hứa tăng điểm hay xóa nợ, phải gắn nhãn affiliate theo FTC.
-
-Ứng viên bị loại:
-<b>SurgePay (surgepay.tech)</b>: chỉ có referral người dùng $2 USDC (người được mời nhận $1) và ambassador cho sinh viên/creator không công bố số tiền, không có cổng affiliate cho marketer. Nếu chạy cũng vướng KYC, hạn chế quốc gia, chính sách crypto của Google (cần chứng nhận, chưa thấy Nigeria/Kenya/Ghana được phép) và tên trùng SurgePays, Inc. (NASDAQ: SURG).
-<b>Breezy Budget, PennyWise, PumpHunter, CreditFix Expert, Rewardy Wallet, NonBank</b>: không có chương trình affiliate.
-<b>AiTradeBtc</b>: site 503, chỉ có PR trả phí, dấu hiệu lừa đảo.
-<b>Tracker Trade</b>: domain đang rao bán.
-<b>CoolCredit, BELLA, WeCompare, Toobit, Dzengi, AstroPay</b>: ra đời trước 2025.
-
-Em đã lưu 16 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 23 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
