@@ -1,18 +1,26 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 02/12/2026: hôm nay không có chương trình nào đạt. Em xét 22 ứng viên mới cộng 1 domain đã có trong lịch sử, loại cả 23.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 03/12/2026: hôm nay em chọn được 1 chương trình. Em rà 40 ứng viên mới (không domain nào trùng lịch sử), giữ 5 cái để đào sâu, cuối cùng chọn 1.
 
-Các hướng em đã tìm (tránh lặp hướng hôm qua): quét Awin merchant-profile ID 130900–132300 (71 chương trình liên quan đến tiền, gần hết là bán lẻ, B2B hoặc đã có); BetaList 9 chủ đề fintech/đầu tư/crypto/thanh toán (153 startup); Partnero, FlexOffers, PartnerStack, Dub, affililist; WebSearch nhiều ngôn ngữ theo thị trường Việt Nam, Đông Nam Á, Ấn Độ, Trung Đông, châu Phi, Pakistan, Mỹ Latinh, Ba Lan. Khoảng 46 domain gặp lại đã có trong lịch sử nên bỏ qua.
+Nguồn em dùng (đa số lần đầu khai thác): App Store Search API với 20 từ khóa tài chính ở 28 thị trường (3.900 app ra mắt từ 2025, gom thành 2.426 domain), Open Launch mục finance-tech, Hotmart Brazil, Awin merchant-profile ID 131700–132600.
 
-Các ứng viên đào sâu và lý do loại:
-<b>ZAR (zar.app)</b>: ví đô la stablecoin, chỉ có chương trình Ambassador (mời đủ 10 người dùng mới mở khóa), không có affiliate cho marketer.
-<b>Investelligence (investelligence.io)</b>: referral chỉ tặng điểm đổi quyền dùng miễn phí, không trả tiền.
-<b>SpendEase (myspendease.com)</b>, <b>OnePurze (onepurze.com)</b>, <b>Sente (sente.finance)</b>, <b>Arc Predict (arcpredict.com)</b>, <b>Olyvanta (olyvanta.com)</b>, <b>Yardstick (yardstick.money)</b>, <b>Finstatly (finstatly.com)</b>, <b>WizeFi (wizefi.com)</b>, <b>Kafi (kafi.vn)</b>: sản phẩm mới nhưng trang chủ không có mục affiliate.
-<b>Captal (getcaptal.com)</b>, <b>Basic Capital (basiccapital.com)</b>, <b>Kinro (kinro.com)</b>, <b>Monevia (monevia.pl)</b>: B2B, không hướng người tiêu dùng (Kinro có Awin $30/khách nhưng là bảo hiểm doanh nghiệp, domain từ 1999).
-<b>biniyog.io (biniyog.io)</b>, <b>InvestSky (investsky.com)</b>, <b>Pure (collectpure.com)</b>: hoạt động từ 2023, chỉ chương trình affiliate hoặc thị trường mới là mới.
-<b>Mesa Homeowners Card (mesa.com)</b>: ra mắt 11/2024 và đã đóng mọi tài khoản từ 12/12/2025.
-<b>Cashmey (cashmey.pl)</b>, <b>DuoCash (duocash.pl)</b>, <b>Cardina (cardina.pl)</b>: có chương trình trên FlexOffers nhưng chưa xác minh được ngày ra mắt.
+<b>TradeScan AI: Crypto &amp; Charts (trade-scan-ai.com)</b>
+• Tính năng: App iOS/Android dạy trading 28 ngày cho người mới, kèm AI phân tích ảnh chart, mentor AI và công cụ tính rủi ro
+• Giá bán: Weekly $6.99/tuần (chính chủ); Monthly $17.99/tháng; Annual $49.99/năm (nguồn phụ); có free trial
+• Hoa hồng affiliate: 30% lần thanh toán đầu + 20% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; đã tra trang affiliate, Terms, trang đăng ký partner và 4 truy vấn)
+• Năm ra đời: 09/2025
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
 
-Rủi ro pháp lý và Google em ghi nhận: nhóm Ba Lan (Cashmey, DuoCash cùng pháp nhân KRS 0000624003, là trung gian tín dụng tiêu dùng theo luật Ba Lan 2011) dính chính sách cho vay cá nhân của Google, cấm khoản vay dưới 60 ngày và bắt buộc công bố APR; DuoCash còn nhắm người có lịch sử tín dụng xấu. Ví stablecoin như ZAR cần chứng nhận crypto của Google mới chạy quảng cáo được. Kafi là công ty chứng khoán nên quảng cáo phải theo quy định của UBCKNN.
+Còn thiếu 2 ô: Cookie (không công bố) và Google Ads (không có điều khoản affiliate riêng), anh hỏi thẳng core@trade-scan-ai.com trước khi chi ngân sách ads. Đăng ký ở trade-scan-ai.com/partner/register là có link ngay, không cần duyệt; ngưỡng rút và lịch trả không công bố, khách thanh toán qua App Store, không có số liệu traffic. Rủi ro: đây là dev cá nhân ở Ukraine (FOP Lekhman Volodymyr), app iOS mới có 3 đánh giá. Về chính sách Google tài chính: Google cấm quảng cáo trang đích cung cấp tín hiệu giao dịch crypto ("Cryptocurrency trading signals"), nên anh chạy dưới góc khóa học trading/giáo dục, tránh nhấn mạnh tín hiệu crypto, không hứa lợi nhuận.
 
-Riêng <b>Saparo (saparo.ai)</b>: nay đã có chương trình Awin (ID 131513, $2 cho mỗi người dùng đủ điều kiện, $8 cho mỗi người đăng ký trả phí), nhưng domain này đã bị loại ở lịch sử ai-doi ngày 28/10/2026 nên em không xét lại. Nếu anh muốn em nghiên cứu lại thì anh báo em nhé.
+Các ứng viên đào sâu bị loại:
+<b>ChartingLens (chartinglens.com)</b>: Affiliate Terms mục 5 cấm bid "ChartingLens"/"Charting Lens" trên quảng cáo trả phí (30% đầu + 20% trọn đời, cookie 30 ngày).
+<b>ZapGastos (zapgastos.com)</b>: trang tuyển affiliate Hotmart ghi "PROIBIDO DIVULGAR NO GOOGLE ADS".
+<b>Alpha: Social Trading (tradealpha.app)</b>: phái sinh crypto đòn bẩy 50x trên Hyperliquid (DeFi), chính sách Google cấm quảng cáo, nhiều nước cấm (UK, Canada, Singapore…); điều khoản affiliate riêng không công bố.
+<b>Riffard Funded (riffardfunded.com)</b>: dấu hiệu lừa đảo, bắt trader trả trước phí $1,500 mới xử lý rút tiền, vốn có thể mô phỏng, payout không đảm bảo.
 
-Em đã lưu 23 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+35 ứng viên còn lại bị loại nhanh: 4 cái cấm bid thương hiệu (Entry.fi, Trading Floor, Finqt, PayitFast), 5 cái không đủ mới (có từ 2024 trở về trước), 3 cái chưa xác minh được ngày ra mắt, 2 ví chỉ thưởng token/USDT trong app, FinBot chỉ xem điều khoản sau khi đăng nhập, 1 trang publisher so sánh prop firm, còn lại không có chương trình affiliate.
+
+Lưu ý pháp lý: sản phẩm tài chính chạy Google Ads phải theo chính sách dịch vụ tài chính của Google (sàn crypto và phái sinh cần giấy phép và chứng nhận, affiliate không thể có); công ty chứng khoán Việt Nam như eWealth còn phải theo quy định quảng cáo của UBCKNN.
+
+Em đã lưu 40 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
