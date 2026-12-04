@@ -1,26 +1,16 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 03/12/2026: hôm nay em chọn được 1 chương trình. Em rà 40 ứng viên mới (không domain nào trùng lịch sử), giữ 5 cái để đào sâu, cuối cùng chọn 1.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 04/12/2026: hôm nay em chọn 1 chương trình (HomeTaxPro). Em rà khoảng 120 domain (Dub Partners, Affonso, Partnero, affililist, BetaList), 85 domain đã có trong lịch sử nên bỏ qua, xét sâu 31 domain mới, giữ 1.
 
-Nguồn em dùng (đa số lần đầu khai thác): App Store Search API với 20 từ khóa tài chính ở 28 thị trường (3.900 app ra mắt từ 2025, gom thành 2.426 domain), Open Launch mục finance-tech, Hotmart Brazil, Awin merchant-profile ID 131700–132600.
-
-<b>TradeScan AI: Crypto &amp; Charts (trade-scan-ai.com)</b>
-• Tính năng: App iOS/Android dạy trading 28 ngày cho người mới, kèm AI phân tích ảnh chart, mentor AI và công cụ tính rủi ro
-• Giá bán: Weekly $6.99/tuần (chính chủ); Monthly $17.99/tháng; Annual $49.99/năm (nguồn phụ); có free trial
-• Hoa hồng affiliate: 30% lần thanh toán đầu + 20% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; đã tra trang affiliate, Terms, trang đăng ký partner và 4 truy vấn)
-• Năm ra đời: 09/2025
+<b>HomeTaxPro (hometaxpro.com)</b>
+• Tính năng: Công cụ DIY tạo hồ sơ PDF khiếu nại định giá thuế bất động sản cho chủ nhà vùng DFW, Texas
+• Giá bán: Quét miễn phí; Do It Yourself $49/năm; Selected Comps $99/năm; AI Analysis $109/năm (chính chủ)
+• Hoa hồng affiliate: 40% recurring trọn đời (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố: Partnero để trống Terms riêng của chương trình)
+• Năm ra đời: 03/2026
 • Cookie: không công bố
 • Độ đầy đủ: 4/6
 
-Còn thiếu 2 ô: Cookie (không công bố) và Google Ads (không có điều khoản affiliate riêng), anh hỏi thẳng core@trade-scan-ai.com trước khi chi ngân sách ads. Đăng ký ở trade-scan-ai.com/partner/register là có link ngay, không cần duyệt; ngưỡng rút và lịch trả không công bố, khách thanh toán qua App Store, không có số liệu traffic. Rủi ro: đây là dev cá nhân ở Ukraine (FOP Lekhman Volodymyr), app iOS mới có 3 đánh giá. Về chính sách Google tài chính: Google cấm quảng cáo trang đích cung cấp tín hiệu giao dịch crypto ("Cryptocurrency trading signals"), nên anh chạy dưới góc khóa học trading/giáo dục, tránh nhấn mạnh tín hiệu crypto, không hứa lợi nhuận.
+Còn thiếu Cookie và Google Ads: anh email support@hometaxpro.com hỏi trước khi chi ngân sách. Cổng Partnero hometaxpro.partneroapp.com ghi 40% và tự duyệt; trang danh bạ Partnero ghi 50% nhưng em chốt theo cổng. Trả qua PayPal/Venmo, ngưỡng rút chỉ xem sau khi đăng ký. Chỉ phục vụ 4 county DFW (Collin, Dallas, Tarrant, Denton) và theo mùa khiếu nại (tháng 3 đến 15/5), giá là subscription tự gia hạn năm nên mỗi lần gia hạn vẫn có hoa hồng. Pháp lý: luật Texas (Occ. Code ch.1152) bắt người tư vấn khiếu nại thuế có thù lao đăng ký TDLR; HomeTaxPro tự nhận là công cụ DIY, nên ads không được gọi là "consultant/agent", không hứa giảm thuế, không ghi "one-time", nên ghi "not affiliated with any appraisal district". Tuyên bố "America's #1" của site chưa có căn cứ.
 
-Các ứng viên đào sâu bị loại:
-<b>ChartingLens (chartinglens.com)</b>: Affiliate Terms mục 5 cấm bid "ChartingLens"/"Charting Lens" trên quảng cáo trả phí (30% đầu + 20% trọn đời, cookie 30 ngày).
-<b>ZapGastos (zapgastos.com)</b>: trang tuyển affiliate Hotmart ghi "PROIBIDO DIVULGAR NO GOOGLE ADS".
-<b>Alpha: Social Trading (tradealpha.app)</b>: phái sinh crypto đòn bẩy 50x trên Hyperliquid (DeFi), chính sách Google cấm quảng cáo, nhiều nước cấm (UK, Canada, Singapore…); điều khoản affiliate riêng không công bố.
-<b>Riffard Funded (riffardfunded.com)</b>: dấu hiệu lừa đảo, bắt trader trả trước phí $1,500 mới xử lý rút tiền, vốn có thể mô phỏng, payout không đảm bảo.
+Bị loại: <b>George (georgefi.trade)</b> bán tín hiệu quyền chọn 0DTE, Google Ads từ chối trang tín hiệu lẫn trang review liên quan, kèm WHOIS ẩn, không địa chỉ, chữ ẩn prompt injection, thành tích mô phỏng và hoa hồng chỉ 10% đơn đầu; BagBot cấm paid ads trên tên thương hiệu; Tail Trade, Gravia, Pronostyx, DataOdds là cá cược/prediction market; Verdict chưa ra mắt; Horizon, SynchPay chưa xác minh ngày ra mắt; Sequence, Clapp, Chexy, Nido, MonAi, FxPremiere không đủ mới; Elite Investment thiếu dữ liệu; 10 sản phẩm B2B/không phải tài chính; ZebraSplit, Aulico không có affiliate; Mishmar, Sente trùng lịch sử.
 
-35 ứng viên còn lại bị loại nhanh: 4 cái cấm bid thương hiệu (Entry.fi, Trading Floor, Finqt, PayitFast), 5 cái không đủ mới (có từ 2024 trở về trước), 3 cái chưa xác minh được ngày ra mắt, 2 ví chỉ thưởng token/USDT trong app, FinBot chỉ xem điều khoản sau khi đăng nhập, 1 trang publisher so sánh prop firm, còn lại không có chương trình affiliate.
-
-Lưu ý pháp lý: sản phẩm tài chính chạy Google Ads phải theo chính sách dịch vụ tài chính của Google (sàn crypto và phái sinh cần giấy phép và chứng nhận, affiliate không thể có); công ty chứng khoán Việt Nam như eWealth còn phải theo quy định quảng cáo của UBCKNN.
-
-Em đã lưu 40 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 31 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
