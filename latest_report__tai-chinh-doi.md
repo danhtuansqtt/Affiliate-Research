@@ -1,16 +1,27 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 04/12/2026: hôm nay em chọn 1 chương trình (HomeTaxPro). Em rà khoảng 120 domain (Dub Partners, Affonso, Partnero, affililist, BetaList), 85 domain đã có trong lịch sử nên bỏ qua, xét sâu 31 domain mới, giữ 1.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 05/12/2026: hôm nay em chọn 2 chương trình (Creddy, Voltick). Em quét Partnero List, Dub, BetaList, Show HN, App Store và WebSearch, xét sâu 45 domain mới, giữ 2, loại 43.
 
-<b>HomeTaxPro (hometaxpro.com)</b>
-• Tính năng: Công cụ DIY tạo hồ sơ PDF khiếu nại định giá thuế bất động sản cho chủ nhà vùng DFW, Texas
-• Giá bán: Quét miễn phí; Do It Yourself $49/năm; Selected Comps $99/năm; AI Analysis $109/năm (chính chủ)
-• Hoa hồng affiliate: 40% recurring trọn đời (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố: Partnero để trống Terms riêng của chương trình)
-• Năm ra đời: 03/2026
+<b>Creddy (getcreddy.com)</b>
+• Tính năng: App theo dõi credit, perk, điểm thưởng và ngày reset của thẻ tín dụng Mỹ, không cần đăng nhập ngân hàng
+• Giá bán: Free (tối đa 3 thẻ); Pro $12.99/tháng; Pro $99.99/năm; Lifetime $279.99/lần (chính chủ)
+• Hoa hồng affiliate: $40/khách gói Annual; $50/khách gói Lifetime; 40% recurring 12 tháng gói Monthly (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2026
 • Cookie: không công bố
 • Độ đầy đủ: 4/6
 
-Còn thiếu Cookie và Google Ads: anh email support@hometaxpro.com hỏi trước khi chi ngân sách. Cổng Partnero hometaxpro.partneroapp.com ghi 40% và tự duyệt; trang danh bạ Partnero ghi 50% nhưng em chốt theo cổng. Trả qua PayPal/Venmo, ngưỡng rút chỉ xem sau khi đăng ký. Chỉ phục vụ 4 county DFW (Collin, Dallas, Tarrant, Denton) và theo mùa khiếu nại (tháng 3 đến 15/5), giá là subscription tự gia hạn năm nên mỗi lần gia hạn vẫn có hoa hồng. Pháp lý: luật Texas (Occ. Code ch.1152) bắt người tư vấn khiếu nại thuế có thù lao đăng ký TDLR; HomeTaxPro tự nhận là công cụ DIY, nên ads không được gọi là "consultant/agent", không hứa giảm thuế, không ghi "one-time", nên ghi "not affiliated with any appraisal district". Tuyên bố "America's #1" của site chưa có căn cứ.
+Còn thiếu Cookie và Google Ads: anh email hello@thebrewapps.com hỏi bằng văn bản số ngày ghi nhận và có được bid từ khóa "Creddy" không, trước khi chạy ads. Đơn cần duyệt (đăng nhập bằng tài khoản Apple/Google của app), trả hằng tháng qua PayPal/Wise, ngưỡng $50, tiền thành payable sau 45 ngày, cần W-9/W-8BEN. Pháp lý: landing và ads phải có disclosure quan hệ affiliate theo FTC, không hứa phê duyệt thẻ hay giá trị bonus/credit cụ thể, không dùng tên/logo ngân hàng (Chase, Amex) trong ad; sản phẩm chỉ hợp traffic Mỹ.
 
-Bị loại: <b>George (georgefi.trade)</b> bán tín hiệu quyền chọn 0DTE, Google Ads từ chối trang tín hiệu lẫn trang review liên quan, kèm WHOIS ẩn, không địa chỉ, chữ ẩn prompt injection, thành tích mô phỏng và hoa hồng chỉ 10% đơn đầu; BagBot cấm paid ads trên tên thương hiệu; Tail Trade, Gravia, Pronostyx, DataOdds là cá cược/prediction market; Verdict chưa ra mắt; Horizon, SynchPay chưa xác minh ngày ra mắt; Sequence, Clapp, Chexy, Nido, MonAi, FxPremiere không đủ mới; Elite Investment thiếu dữ liệu; 10 sản phẩm B2B/không phải tài chính; ZebraSplit, Aulico không có affiliate; Mishmar, Sente trùng lịch sử.
+<b>Voltick (voltick.io)</b>
+• Tính năng: Phân tích options cho trader cá nhân: bản đồ gamma (GEX), walls, expected move cho SPX/SPY/QQQ và hơn 2.300 mã
+• Giá bán: Trial 3 ngày miễn phí; Membership $89/tháng; $229/3 tháng; $899/năm (chính chủ)
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2026
+• Cookie: 90 ngày (chính chủ)
+• Độ đầy đủ: 5/6
 
-Em đã lưu 31 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Còn thiếu Google Ads: anh email hello@voltick.io xin xác nhận bằng văn bản về bid từ khóa "Voltick" trước khi chi ngân sách. Tự đăng ký là có link, không cần duyệt, last click, trả tay hằng tháng qua PayPal/Zelle, không công bố ngưỡng rút. Pháp lý: Voltick ghi "NOT an investment adviser", nên ads không gọi là signals/trade alerts, không hứa lợi nhuận hay win rate, landing nên có câu cảnh báo rủi ro options, không dùng tên/logo SPX/Cboe/Nasdaq kiểu được bảo trợ; ad nói về giao dịch options có thể bị Google xét "complex speculative financial products" ở EU/UK/AU. Cảnh giác: nguồn bên ngoài duy nhất là bài quảng bá của chính founder trên beehiiv, site không có trang About.
+
+Bị loại: <b>OptionClaws (optionclaws.com)</b> có 20% recurring 12 tháng, cookie 60 ngày nhưng Affiliate Terms (13/11/2026) mục "Not allowed" ghi nguyên văn "Bidding on OptionClaws brand terms in paid search"; Tradeways, Solid Credit, DIY Finance, TradeCompass cũng cấm bid thương hiệu; Savewise, PayRewards, TaxWallet không đủ mới; QuantCrawler, Cheetah, Farao, Vebit, Polycool (tín hiệu, crypto, prediction market) và Cresla, CLEO (B2B) không phù hợp; WealthNX, Finaap, Nino, Zerosum, Deskr chỉ có referral cho người dùng; The Points Pro, OyenKu, TickerScan thiếu dữ liệu; 20 domain không có affiliate.
+
+Em đã lưu 45 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
