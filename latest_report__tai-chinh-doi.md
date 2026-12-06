@@ -1,27 +1,18 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 05/12/2026: hôm nay em chọn 2 chương trình (Creddy, Voltick). Em quét Partnero List, Dub, BetaList, Show HN, App Store và WebSearch, xét sâu 45 domain mới, giữ 2, loại 43.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 06/12/2026: hôm nay không có chương trình nào đạt. Em xét sâu 20 domain mới, giữ 0, loại 20.
 
-<b>Creddy (getcreddy.com)</b>
-• Tính năng: App theo dõi credit, perk, điểm thưởng và ngày reset của thẻ tín dụng Mỹ, không cần đăng nhập ngân hàng
-• Giá bán: Free (tối đa 3 thẻ); Pro $12.99/tháng; Pro $99.99/năm; Lifetime $279.99/lần (chính chủ)
-• Hoa hồng affiliate: $40/khách gói Annual; $50/khách gói Lifetime; 40% recurring 12 tháng gói Monthly (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2026
-• Cookie: không công bố
-• Độ đầy đủ: 4/6
+Các hướng em đã tìm: toàn bộ sitemap Partnero List (284 chương trình, 13 chương trình tài chính đều đã có trong lịch sử); Dub marketplace mục FinTech (6 chương trình, đều là sản phẩm cũ như TradeZella, Kick, Carry, Unusual Whales); App Store Search API (us/gb/ca/au, 20 từ khóa, app Finance/Business phát hành từ 06/2025: 620 domain, 552 domain chưa xét, em quét trang chủ và các đường dẫn /affiliate, /partners, /referral của cả 552); Show HN từ 25/11 (384 domain); 12 truy vấn WebSearch tiếng Anh, Việt, Tây Ban Nha, Bồ Đào Nha, Indonesia (Kavout, Danelfin, Tickeron, Fold, Global66, SuperMoney... đều đã có trong lịch sử).
 
-Còn thiếu Cookie và Google Ads: anh email hello@thebrewapps.com hỏi bằng văn bản số ngày ghi nhận và có được bid từ khóa "Creddy" không, trước khi chạy ads. Đơn cần duyệt (đăng nhập bằng tài khoản Apple/Google của app), trả hằng tháng qua PayPal/Wise, ngưỡng $50, tiền thành payable sau 45 ngày, cần W-9/W-8BEN. Pháp lý: landing và ads phải có disclosure quan hệ affiliate theo FTC, không hứa phê duyệt thẻ hay giá trị bonus/credit cụ thể, không dùng tên/logo ngân hàng (Chase, Amex) trong ad; sản phẩm chỉ hợp traffic Mỹ.
+Ứng viên đào sâu đáng chú ý:
+<b>AlgoIndex (algoindex.com)</b> có affiliate chính chủ khá hấp dẫn: 40% 3 tháng đầu rồi 25% tới tháng 12, cookie 90 ngày, ngưỡng $50 sau thời gian giữ 45 ngày. Nhưng em loại vì sản phẩm bán tín hiệu AI cho options SPY và chiến lược options tự động thực thi (cùng nhóm QuantCrawler đã loại 05/12, dễ dính chính sách sản phẩm tài chính đầu cơ của Google Ads); domain đăng ký 2021, app iOS 30/07/2026 nên chưa xác minh được ngày ra mắt; trang Affiliate Program Agreement render bằng JS em chưa đọc được.
+<b>CreditNest (creditnest.ca)</b>: so sánh cash advance và vay ngắn hạn ở Canada, trả "up to $300+" mỗi lead qua LeadScout nhưng mọi điều khoản phải thỏa thuận trước, và Google Ads hạn chế quảng cáo vay cá nhân/cash advance.
+<b>GameStock (gamestock.com)</b>: chia 10% phí vào cửa giải đấu chứng khoán/crypto ăn tiền thật, gần dạng contest trả phí nên Google Ads hạn chế; domain từ 2000.
+<b>YoPips (yopips.com)</b>: Refer &amp; Earn chỉ cộng $5 credit ví, ghi rõ không rút được tiền mặt.
+<b>Uno (uno.global)</b>: Ambassador dạng "build your team", thưởng theo đội kiểu đa cấp.
+<b>My Bujji (mybujji.com)</b>: chỉ trả phí cố định theo bài cho creator, không có hoa hồng.
+<b>TradeAviator (usetradeaviator.com)</b>: chỉ ghi "referral commissions", không có tỷ lệ hay điều khoản.
 
-<b>Voltick (voltick.io)</b>
-• Tính năng: Phân tích options cho trader cá nhân: bản đồ gamma (GEX), walls, expected move cho SPX/SPY/QQQ và hơn 2.300 mã
-• Giá bán: Trial 3 ngày miễn phí; Membership $89/tháng; $229/3 tháng; $899/năm (chính chủ)
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2026
-• Cookie: 90 ngày (chính chủ)
-• Độ đầy đủ: 5/6
+Loại vì không đủ mới: The Better Traders (domain 2019), GoShorty (2022), Breakout Prop (2023), app iOS mới chỉ là app phụ của dịch vụ đã chạy. 10 domain mới đủ tuổi nhưng không có chương trình affiliate: AERRO, FutureFlow, Perksply, Instant Tally, Payout, OfferBee, Penny, Whalor, BackTrader, impause.
 
-Còn thiếu Google Ads: anh email hello@voltick.io xin xác nhận bằng văn bản về bid từ khóa "Voltick" trước khi chi ngân sách. Tự đăng ký là có link, không cần duyệt, last click, trả tay hằng tháng qua PayPal/Zelle, không công bố ngưỡng rút. Pháp lý: Voltick ghi "NOT an investment adviser", nên ads không gọi là signals/trade alerts, không hứa lợi nhuận hay win rate, landing nên có câu cảnh báo rủi ro options, không dùng tên/logo SPX/Cboe/Nasdaq kiểu được bảo trợ; ad nói về giao dịch options có thể bị Google xét "complex speculative financial products" ở EU/UK/AU. Cảnh giác: nguồn bên ngoài duy nhất là bài quảng bá của chính founder trên beehiiv, site không có trang About.
+Hạn chế mạng: producthunt.com và marketstory.com trả 403, một số truy vấn iTunes gb/ca trả 403, nên em không quét được Product Hunt hôm nay.
 
-Bị loại: <b>OptionClaws (optionclaws.com)</b> có 20% recurring 12 tháng, cookie 60 ngày nhưng Affiliate Terms (13/11/2026) mục "Not allowed" ghi nguyên văn "Bidding on OptionClaws brand terms in paid search"; Tradeways, Solid Credit, DIY Finance, TradeCompass cũng cấm bid thương hiệu; Savewise, PayRewards, TaxWallet không đủ mới; QuantCrawler, Cheetah, Farao, Vebit, Polycool (tín hiệu, crypto, prediction market) và Cresla, CLEO (B2B) không phù hợp; WealthNX, Finaap, Nino, Zerosum, Deskr chỉ có referral cho người dùng; The Points Pro, OyenKu, TickerScan thiếu dữ liệu; 20 domain không có affiliate.
-
-Em đã lưu 45 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 20 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
