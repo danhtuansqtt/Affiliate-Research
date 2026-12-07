@@ -1,20 +1,24 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 06/12/2026: em rà khoảng 330 domain từ 12 nguồn (Dub, Referly, Partnero, Refgrow, Affonso, aiaffiliateprograms.net, aifilliate.com, Uneed, Product Hunt, Indie Hackers, revshare.so, WebSearch), xét đến mức quyết định 43 ứng viên mới, giữ 3 để đào sâu và chọn được 1 chương trình.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 07/12/2026: em rà 104 domain (Product Hunt 03-06/12, Affonso, Refindie, Refgrow, Partnero, BetaList, Uneed), 43 domain đã có trong lịch sử nên bỏ qua, còn 61 ứng viên mới: chọn 1 chương trình, loại 60.
 
-<b>VO3 AI (vo3ai.com)</b>
-• Tính năng: Studio AI tạo video và ảnh gộp nhiều model (Veo 3.1, Sora 2, Kling 3.0, Seedance 2.5), cho creator và SMB
-• Giá bán: Lite $19.9/tháng; Basic $39.9/tháng; Pro $69.9/tháng; Max $99.9/tháng; trả năm Lite $198/năm, Basic $399/năm, Pro $699/năm, Max $999/năm; có Pay as you go (chính chủ)
-• Hoa hồng affiliate: 25% một lần + 8% recurring trọn đời (đơn từ $50; đơn $10 đến $49: 20% + 6%) (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; /affiliate và /en/terms không có mục quảng cáo)
-• Năm ra đời: 05/2025
+<b>Setlwork (setlwork.com)</b>
+• Tính năng: Gợi ý việc làm UK có bảo lãnh visa bằng AI cho sinh viên và người tốt nghiệp quốc tế
+• Giá bán: Basic miễn phí; Monthly £9.99/tháng; Day Pass £0.99/ngày (chính chủ)
+• Hoa hồng affiliate: 20% recurring trọn đời, chỉ tính trên gói £9.99/tháng (mạng affiliate: Partnero)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố: điều khoản chỉ cấm quảng cáo sai sự thật, hứa đảm bảo visa)
+• Năm ra đời: 2025
 • Cookie: không công bố
 • Độ đầy đủ: 4/6
 
-Ô thiếu: Cookie (không công bố) và Google Ads (Chưa xác minh) — anh đăng ký ở https://www.vo3ai.com/affiliate rồi tự đọc điều khoản trong dashboard, hoặc hỏi support VO3 AI trước khi chi ngân sách. Vì sao chọn: chương trình chính chủ, không cần duyệt, recurring trọn đời, rút từ $50 qua Stripe/PayPal (duyệt tay 3-5 ngày làm việc), cấm self-referral; traffic chưa tra. Rủi ro lớn: tên "VO3" gần thương hiệu Veo 3 của Google (Google đã nộp đơn nhãn hiệu "VEO"), trang chủ còn để title "Google Veo 3.1 AI Video Generator". Anh không đưa "Google", "Veo", "Veo 3" vào ad text, nên bid từ khóa chung như "ai video generator", "text to video" để tránh bị từ chối vì misrepresentation.
+Ô thiếu: Google Ads (Chưa xác minh, độ tin cậy thấp) và Cookie (không công bố) — anh đăng ký ở https://setlwork.partneroapp.com/register rồi hỏi affiliate manager về cookie và quảng cáo trả phí, đọc lại điều khoản trước khi chi ads; ad text tuyệt đối không ghi "visa guarantee". Hoa hồng chỉ trên gói £9.99 (khoảng £2/khách/tháng), khách free, trial và Day Pass không được tính; trả hằng tháng, không có ngưỡng rút. Domain đăng ký 07/2025, bản rebuilt ra mắt 21/11/2025; trang chủ nay chuyển hướng sang trường đại học và doanh nghiệp, gói cá nhân £9.99 vẫn còn bán (đã kiểm tra 07/12).
 
-Bị loại sau khi đào sâu (2): <b>Recruit Signals</b> (35% recurring 12 tháng, cookie 60 ngày, nhưng chạy trên Referly, điều khoản Referly mục 4 cấm bid brand trừ khi merchant cho phép); <b>BuyOnceMac</b> (domain mới 4 ngày, pháp nhân không xác minh được, số liệu tự mâu thuẫn).
-Cấm bid thương hiệu (5): Sekondo, SociGen, Orwellix, SERPTool, Transcript LOL.
-Không phải công cụ AI hoặc không phù hợp (8): OfferFlag, AKEOS Micra, TERAVIX, Talnir, Melibel, VidSell, BuildBase, AutomateNexus (agency dịch vụ).
-Không mới (13): Insight Goat AI, KittyChat.ai, Samba.ai, Lin-k.ai, ReplyAgent, StealthGPT, PrimoStats, Neurobots, Mando AI, Allo, echo.win, HealthGenie, Wolfbot AI; Chugzi không xác minh được ngày ra mắt (domain 2010).
-Không có chương trình affiliate (13): Mind Wobble, Hjarni, Noter AI, DIRI AI, BikeFit lab, RegexPilot, Whizi, Deeta, SoduWork, Hexby.ai, AppDeploy, Marsell, Toat.
+Bị loại (60):
+Trùng sản phẩm đã xét (2): Toat (toat.bot), Marsell (getmarsell.com).
+Cấm bid thương hiệu (2): WebTwizz, Contract Aura.
+Không xác minh được ngày ra mắt (3): LiveStreamPro, CheckFlow, MyDesigns.
+Không mới (28): MailMoo (site có từ 05/2024, blog chính chủ 11/2024), TransGull, LemmiLink, Somaticode, Amsflow, Attention Insight, Avarup, CompanyEnrich, Grawt, GrowEasy, Krofile, Lead Scrape, lindo.ai, My CV Upgrade, Mystrika, Profile Rankings, Reputation Brief, Reputeasy, helpamarketer, SimpleCheck, Store.Link, Tomba, VISIONMOOD, ZENTA, OptMsg, Lutains, 2026 Year in Code, Rex by Superlogical.
+Không phải mô hình affiliate (2): CybeDefend (reseller), CreateOS (partner SI).
+Ngừng hoạt động (1): Revyoo.
+Không phải công cụ AI (7): Cafy, Q-My-Trade, TourSyncer, Resaas, Claritee, FlowMail Studio, SaaS Path.
+Không có chương trình affiliate (15): Mira, PandaProbe, Spyfolio, Human Required, Ultramock, SixWings, Clipjack, Writer Mode, ROOTKey MCP, finerd split, Otari, Propello, Mikama, athletedata MCP, Dark Studio.
 
-Em đã lưu 43 dòng vào lịch sử.
+Em đã lưu 61 dòng vào lịch sử.
