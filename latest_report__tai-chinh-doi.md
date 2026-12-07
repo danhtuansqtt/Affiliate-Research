@@ -1,18 +1,22 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 06/12/2026: hôm nay không có chương trình nào đạt. Em xét sâu 20 domain mới, giữ 0, loại 20.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 07/12/2026: hôm nay không có chương trình nào đạt. Em xét 19 ứng viên mới, giữ 0, loại 19. Ứng viên nào mới, đủ tuổi và có affiliate thì đều cấm bid thương hiệu hoặc không công bố hoa hồng.
 
-Các hướng em đã tìm: toàn bộ sitemap Partnero List (284 chương trình, 13 chương trình tài chính đều đã có trong lịch sử); Dub marketplace mục FinTech (6 chương trình, đều là sản phẩm cũ như TradeZella, Kick, Carry, Unusual Whales); App Store Search API (us/gb/ca/au, 20 từ khóa, app Finance/Business phát hành từ 06/2025: 620 domain, 552 domain chưa xét, em quét trang chủ và các đường dẫn /affiliate, /partners, /referral của cả 552); Show HN từ 25/11 (384 domain); 12 truy vấn WebSearch tiếng Anh, Việt, Tây Ban Nha, Bồ Đào Nha, Indonesia (Kavout, Danelfin, Tickeron, Fold, Global66, SuperMoney... đều đã có trong lịch sử).
+Hôm nay em đi các hướng chưa quét nhiều: Affitor marketplace, Insert Affiliate và Lemon Squeezy (qua affiliatehunting.com), openaffiliate.dev, quét Awin merchant ID 131600–132700, Tradedoubler mục Finance/Insurance, Refgrow Partner Network, prop firm mới 2026 theo PropFirmTrader/PropFirmMap, di chúc online Canada/UK, thị trường Brazil/Nam Phi/Ý/Đức/LATAM. Khoảng 60 domain khác tìm được đã có trong lịch sử nên em bỏ qua (vd. zypper.com, wealthwiseos.com, coinhubfunded.com, optionspilot.app).
 
-Ứng viên đào sâu đáng chú ý:
-<b>AlgoIndex (algoindex.com)</b> có affiliate chính chủ khá hấp dẫn: 40% 3 tháng đầu rồi 25% tới tháng 12, cookie 90 ngày, ngưỡng $50 sau thời gian giữ 45 ngày. Nhưng em loại vì sản phẩm bán tín hiệu AI cho options SPY và chiến lược options tự động thực thi (cùng nhóm QuantCrawler đã loại 05/12, dễ dính chính sách sản phẩm tài chính đầu cơ của Google Ads); domain đăng ký 2021, app iOS 30/07/2026 nên chưa xác minh được ngày ra mắt; trang Affiliate Program Agreement render bằng JS em chưa đọc được.
-<b>CreditNest (creditnest.ca)</b>: so sánh cash advance và vay ngắn hạn ở Canada, trả "up to $300+" mỗi lead qua LeadScout nhưng mọi điều khoản phải thỏa thuận trước, và Google Ads hạn chế quảng cáo vay cá nhân/cash advance.
-<b>GameStock (gamestock.com)</b>: chia 10% phí vào cửa giải đấu chứng khoán/crypto ăn tiền thật, gần dạng contest trả phí nên Google Ads hạn chế; domain từ 2000.
-<b>YoPips (yopips.com)</b>: Refer &amp; Earn chỉ cộng $5 credit ví, ghi rõ không rút được tiền mặt.
-<b>Uno (uno.global)</b>: Ambassador dạng "build your team", thưởng theo đội kiểu đa cấp.
-<b>My Bujji (mybujji.com)</b>: chỉ trả phí cố định theo bài cho creator, không có hoa hồng.
-<b>TradeAviator (usetradeaviator.com)</b>: chỉ ghi "referral commissions", không có tỷ lệ hay điều khoản.
+Ứng viên đào sâu:
+<b>Moedux (moedux.com)</b>: app chẩn đoán tài chính cá nhân ở Brazil, 30% recurring 12 tháng, cookie 30 ngày, nhưng trang /parceiros cấm bid từ khóa "Moedux".
+<b>Tradeify FX (tradeifyfx.co)</b>: prop firm forex mới 2026, 12% đến 20% trên khách mới tùy tier, nhưng điều khoản cấm mọi từ khóa "Tradeify" và biến thể trên quảng cáo trả phí.
+<b>Tradeify Perps (tradeifyperps.co)</b>: cùng công ty Tradeify FX LLC, áp dụng chung thỏa thuận cấm từ khóa "Tradeify".
+<b>Market Reflex (marketreflex.app)</b>: nhật ký giao dịch mới 03/2026, affiliate qua Insert Affiliate nhưng không công bố hoa hồng và cookie.
+<b>Zpayab (zpayab.com)</b>: affiliate Lemon Squeezy tới $7/đơn, nhưng domain đăng ký 12/2023, không xác minh được ngày ra mắt từ 2025.
 
-Loại vì không đủ mới: The Better Traders (domain 2019), GoShorty (2022), Breakout Prop (2023), app iOS mới chỉ là app phụ của dịch vụ đã chạy. 10 domain mới đủ tuổi nhưng không có chương trình affiliate: AERRO, FutureFlow, Perksply, Instant Tally, Payout, OfferBee, Penny, Whalor, BackTrader, impause.
+Loại vì không đủ mới: <b>Stocknear (stocknear.com)</b> domain 2023, <b>StopLossTracker (stoplosstracker.com)</b> 2014, <b>AccuWill UK (accuwill.co.uk)</b> có từ 2024, <b>Insure Your Life (insure-your-life.co.uk)</b> 2019, <b>Pagsim (pagsim.com)</b> 2013. Chương trình Awin/Tradedoubler mới lên nhưng sản phẩm đã chạy từ trước.
+Loại vì là sản phẩm B2B: <b>Finperks (finperks.com)</b>, <b>Finoya.ai (finoya.ai)</b>.
+Đủ tuổi nhưng không có affiliate: <b>Willfinity (willfinity.ca)</b>, <b>Squirrel Away (squirrelaway.co.za)</b>, <b>Strike Price (strikeprice.app)</b>, <b>Tradr (tradr.cloud)</b>.
+Trùng lịch sử: <b>Q-My-Trade (qmytrade.com)</b> đã xét ở chủ đề AI hôm nay; <b>Maple Budget Canada (maplebudgetcanada.ca)</b> chuyển hướng sang waypointbudget.com đã loại 01/10.
+HeyCash (app khảo sát đổi điểm, Daisycon từ 09/2024) em loại vì không đủ mới và không phải sản phẩm tài chính; chưa có domain chính thức nên em không ghi vào lịch sử.
 
-Hạn chế mạng: producthunt.com và marketstory.com trả 403, một số truy vấn iTunes gb/ca trả 403, nên em không quét được Product Hunt hôm nay.
+Hướng tìm lần sau: các mạng affiliate nhỏ mới (Insert Affiliate, Refgrow) có nhiều app tài chính mới nhưng thường không công bố hoa hồng; em sẽ thử thêm danh mục Finance của Impact, CJ, Partnerize, các app iOS/Android tài chính ra mắt từ 10/2026 có trang /affiliate, và prop firm mới ở PropFirmMatch.
 
-Em đã lưu 20 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Hạn chế mạng: proxy chặn hn.algolia.com (không quét được Show HN) và web.archive.org/cdx, nên em dùng RDAP (rdap.org) và Wayback "available" để xác minh tuổi domain thay thế.
+
+Em đã lưu 18 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
