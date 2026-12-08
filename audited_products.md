@@ -829,3 +829,12 @@ Dùng chung cho mọi lần chạy skill "tóm tắt" — domain đã có ở đ
 | leiferss.com | Leiferss | 2026-11-11 | AR14567350391567024129 |
 | biemmaoiy.com | Biemmaoiy | 2026-11-11 | AR14567350391567024129 |
 | cefoody.com | Cefoody | 2026-11-11 | AR14567350391567024129 |
+| adguard.com | AdGuard | 2026-12-08 | AR02342793093897519105 |
+| tradesyncer.com | TradeSyncer | 2026-12-08 | AR02342793093897519105 |
+| meetalfred.com | Meet Alfred | 2026-12-08 | AR02342793093897519105 |
+| vidiq.com | vidIQ | 2026-12-08 | AR02342793093897519105 |
+| banahosting.com | BanaHosting | 2026-12-08 | AR02342793093897519105 |
+| seranking.com | SE Ranking | 2026-12-08 | AR02342793093897519105 |
+| directorist.com | Directorist | 2026-12-08 | AR02342793093897519105 |
+| planetdesert.com | Planet Desert | 2026-12-08 | AR02342793093897519105 |
+| shakaguide.com | Shaka Guide | 2026-12-08 | AR02342793093897519105 |
