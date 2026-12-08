@@ -1,22 +1,24 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 07/12/2026: hôm nay không có chương trình nào đạt. Em xét 19 ứng viên mới, giữ 0, loại 19. Ứng viên nào mới, đủ tuổi và có affiliate thì đều cấm bid thương hiệu hoặc không công bố hoa hồng.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 08/12/2026. Hôm nay em rà 17 ứng viên mới (khoảng 80 domain khác đã có trong lịch sử nên bỏ qua), giữ 2 để đào sâu và chọn được 1 chương trình.
 
-Hôm nay em đi các hướng chưa quét nhiều: Affitor marketplace, Insert Affiliate và Lemon Squeezy (qua affiliatehunting.com), openaffiliate.dev, quét Awin merchant ID 131600–132700, Tradedoubler mục Finance/Insurance, Refgrow Partner Network, prop firm mới 2026 theo PropFirmTrader/PropFirmMap, di chúc online Canada/UK, thị trường Brazil/Nam Phi/Ý/Đức/LATAM. Khoảng 60 domain khác tìm được đã có trong lịch sử nên em bỏ qua (vd. zypper.com, wealthwiseos.com, coinhubfunded.com, optionspilot.app).
+<b>Intaj (intaj.shop)</b>
+• Tính năng: Hóa đơn, sổ thu chi, template Notion và dashboard ngân sách/net worth cho freelancer và người tự kinh doanh
+• Giá bán: Intaj Invoice Free; Pro $9/tháng, $49/năm hoặc $99 trọn đời; Personal Finance Dashboard $19/lần (Wealth $29); Freelancer OS $29; Intaj Books Pro $29; Template Bundle $59 (chính chủ)
+• Hoa hồng affiliate: 30% một lần (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 09/2026
+• Cookie: 30 ngày (mặc định Gumroad)
+• Độ đầy đủ: 5/6
 
-Ứng viên đào sâu:
-<b>Moedux (moedux.com)</b>: app chẩn đoán tài chính cá nhân ở Brazil, 30% recurring 12 tháng, cookie 30 ngày, nhưng trang /parceiros cấm bid từ khóa "Moedux".
-<b>Tradeify FX (tradeifyfx.co)</b>: prop firm forex mới 2026, 12% đến 20% trên khách mới tùy tier, nhưng điều khoản cấm mọi từ khóa "Tradeify" và biến thể trên quảng cáo trả phí.
-<b>Tradeify Perps (tradeifyperps.co)</b>: cùng công ty Tradeify FX LLC, áp dụng chung thỏa thuận cấm từ khóa "Tradeify".
-<b>Market Reflex (marketreflex.app)</b>: nhật ký giao dịch mới 03/2026, affiliate qua Insert Affiliate nhưng không công bố hoa hồng và cookie.
-<b>Zpayab (zpayab.com)</b>: affiliate Lemon Squeezy tới $7/đơn, nhưng domain đăng ký 12/2023, không xác minh được ngày ra mắt từ 2025.
+Em chọn vì sản phẩm mới (chứng chỉ TLS đầu tiên 12/09/2026), có affiliate công khai qua Gumroad (https://intajstudio.gumroad.com/affiliates), cần người bán duyệt, tiền trả sau 7 ngày, đơn hoàn tiền bị thu hồi. Ô thiếu duy nhất là Google Ads: intaj.shop/terms và form Gumroad không có điều khoản PPC hay brand nên độ tin thấp, anh nên email support@intaj.shop hỏi có được bid từ khóa "Intaj" không trước khi chạy. Lưu ý hoa hồng thấp (mỗi đơn khoảng 5-27 USD trước phí Gumroad) và sản phẩm thiên template/hóa đơn, chỉ Personal Finance Dashboard là tài chính cá nhân; Terms ghi template không phải lời khuyên tài chính nên không quảng cáo như tư vấn tài chính.
 
-Loại vì không đủ mới: <b>Stocknear (stocknear.com)</b> domain 2023, <b>StopLossTracker (stoplosstracker.com)</b> 2014, <b>AccuWill UK (accuwill.co.uk)</b> có từ 2024, <b>Insure Your Life (insure-your-life.co.uk)</b> 2019, <b>Pagsim (pagsim.com)</b> 2013. Chương trình Awin/Tradedoubler mới lên nhưng sản phẩm đã chạy từ trước.
-Loại vì là sản phẩm B2B: <b>Finperks (finperks.com)</b>, <b>Finoya.ai (finoya.ai)</b>.
-Đủ tuổi nhưng không có affiliate: <b>Willfinity (willfinity.ca)</b>, <b>Squirrel Away (squirrelaway.co.za)</b>, <b>Strike Price (strikeprice.app)</b>, <b>Tradr (tradr.cloud)</b>.
-Trùng lịch sử: <b>Q-My-Trade (qmytrade.com)</b> đã xét ở chủ đề AI hôm nay; <b>Maple Budget Canada (maplebudgetcanada.ca)</b> chuyển hướng sang waypointbudget.com đã loại 01/10.
-HeyCash (app khảo sát đổi điểm, Daisycon từ 09/2024) em loại vì không đủ mới và không phải sản phẩm tài chính; chưa có domain chính thức nên em không ghi vào lịch sử.
+Ứng viên đào sâu bị loại:
+<b>Amaltash (amaltash.com)</b>: nền tảng đầu tư AI, tối đa 30% phí tư vấn, nhưng FAQ affiliate cấm nguyên văn "buy search ads on the word "Amaltash"". Yêu cầu pháp lý: Amaltash Advisors LLC đăng ký SEC (CRD 341060), affiliate là "promoter" theo SEC Marketing Rule, bắt buộc KYC (giấy tờ, địa chỉ, SSN/TIN), ký promoter agreement, nội dung phải duyệt trước và ghi "paid partner", cấm đăng số liệu hiệu suất/backtest.
 
-Hướng tìm lần sau: các mạng affiliate nhỏ mới (Insert Affiliate, Refgrow) có nhiều app tài chính mới nhưng thường không công bố hoa hồng; em sẽ thử thêm danh mục Finance của Impact, CJ, Partnerize, các app iOS/Android tài chính ra mắt từ 10/2026 có trang /affiliate, và prop firm mới ở PropFirmMatch.
+Không có affiliate: <b>Fikata (fikata.com)</b>, <b>Moat Daily (moatdaily.com)</b>, <b>Beluga (beluga.financial)</b>, <b>WiseNest (getwisenest.com)</b>, <b>CreditDisputeCo (creditdisputeco.com)</b>, <b>Blacklitt (blacklitt.com)</b> (tư vấn SEBI, hạn chế trả tiền giới thiệu), <b>fxgnosis (fxgnosis.com)</b>, <b>CryptoCardex (cryptocardex.com)</b> (thẻ crypto không nêu pháp nhân phát hành).
+Thiếu dữ liệu: <b>Covered Years (coveredyears.com)</b> trang chủ trả 403.
+Không phù hợp (B2B hoặc không phải tài chính tiêu dùng): <b>RedClaimer ES (redclaimer.es)</b>, <b>JustLedger (justledger.us)</b>, <b>Got Loyalty (gotloyalty.app)</b>, <b>Vaticin (vaticin.ai)</b>.
+Không đủ mới: <b>super.money (super.money)</b> beta 06/2024, <b>ABCD (abcd.capital)</b> ra mắt 12/2024.
 
-Hạn chế mạng: proxy chặn hn.algolia.com (không quét được Show HN) và web.archive.org/cdx, nên em dùng RDAP (rdap.org) và Wayback "available" để xác minh tuổi domain thay thế.
+Hôm nay em quét BetaList, Show HN, Product Hunt, Fazier, list.partnero.com, Dub marketplace, Awin, Tradedoubler, App Store Finance và tìm tiếng Anh, Việt, Bồ Đào Nha, Tây Ban Nha cho nhiều thị trường; nguồn fintech gần như đã cạn. Hạn chế mạng: web.archive.org bị chặn nên em không đọc được nội dung snapshot cũ, chỉ dùng API ngày snapshot và crt.sh để xác minh tuổi.
 
-Em đã lưu 18 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 17 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
