@@ -843,3 +843,20 @@ Dùng chung cho mọi lần chạy skill "tóm tắt" — domain đã có ở đ
 | context.dev | Context.dev | 2026-12-09 | AR08969120289443020801 |
 | aifiesta.ai | AI Fiesta | 2026-12-09 | AR08969120289443020801 |
 | stilla.ai | Stilla | 2026-12-09 | AR08969120289443020801 |
+| emr-tek.com | EMR-TEK | 2026-12-09 | AR10965722629687738369 |
+| cxmys.co | CXM | 2026-12-09 | AR10965722629687738369 |
+| bolt.eu | Bolt for Business | 2026-12-09 | AR10965722629687738369 |
+| mypos.com | myPOS | 2026-12-09 | AR10965722629687738369 |
+| atom.com | Atom | 2026-12-09 | AR10965722629687738369 |
+| nocrm.io | noCRM.io | 2026-12-09 | AR10965722629687738369 |
+| outin.com | OutIn | 2026-12-09 | AR10965722629687738369 |
+| livestorm.co | Livestorm | 2026-12-09 | AR10965722629687738369 |
+| simplybook.me | SimplyBook.me | 2026-12-09 | AR10965722629687738369 |
+| teleparty.com | Teleparty | 2026-12-09 | AR10965722629687738369 |
+| aporro.com | Aporro | 2026-12-09 | AR10965722629687738369 |
+| thewashitapeshop.com | The Washi Tape Shop | 2026-12-09 | AR10965722629687738369 |
+| builtwith.com | BuiltWith | 2026-12-09 | AR10965722629687738369 |
+| wingify.com | Wingify - VWO | 2026-12-09 | AR10965722629687738369 |
+| reportei.com | Reportei | 2026-12-09 | AR10965722629687738369 |
+| totwoo.com | Totwoo | 2026-12-09 | AR10965722629687738369 |
+| fax.plus | Fax.Plus | 2026-12-09 | AR10965722629687738369 |
