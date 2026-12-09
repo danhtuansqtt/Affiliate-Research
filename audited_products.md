@@ -838,3 +838,8 @@ Dùng chung cho mọi lần chạy skill "tóm tắt" — domain đã có ở đ
 | directorist.com | Directorist | 2026-12-08 | AR02342793093897519105 |
 | planetdesert.com | Planet Desert | 2026-12-08 | AR02342793093897519105 |
 | shakaguide.com | Shaka Guide | 2026-12-08 | AR02342793093897519105 |
+| voiceos.com | VoiceOS | 2026-12-09 | AR08969120289443020801 |
+| subscribr.ai | Subscribr | 2026-12-09 | AR08969120289443020801 |
+| context.dev | Context.dev | 2026-12-09 | AR08969120289443020801 |
+| aifiesta.ai | AI Fiesta | 2026-12-09 | AR08969120289443020801 |
+| stilla.ai | Stilla | 2026-12-09 | AR08969120289443020801 |
