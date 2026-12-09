@@ -1,24 +1,18 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 08/12/2026. Hôm nay em rà 17 ứng viên mới (khoảng 80 domain khác đã có trong lịch sử nên bỏ qua), giữ 2 để đào sâu và chọn được 1 chương trình.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 09/12/2026. Hôm nay em rà khoảng 400 mục từ 9 nguồn, xét kỹ 35 domain (34 mới, 1 trùng), nhưng không có chương trình nào đạt đủ 4 điều kiện: ra mắt từ 1/1/2025, có affiliate/CPA công khai, hướng người tiêu dùng và không cấm bid thương hiệu.
 
-<b>Intaj (intaj.shop)</b>
-• Tính năng: Hóa đơn, sổ thu chi, template Notion và dashboard ngân sách/net worth cho freelancer và người tự kinh doanh
-• Giá bán: Intaj Invoice Free; Pro $9/tháng, $49/năm hoặc $99 trọn đời; Personal Finance Dashboard $19/lần (Wealth $29); Freelancer OS $29; Intaj Books Pro $29; Template Bundle $59 (chính chủ)
-• Hoa hồng affiliate: 30% một lần (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 09/2026
-• Cookie: 30 ngày (mặc định Gumroad)
-• Độ đầy đủ: 5/6
-
-Em chọn vì sản phẩm mới (chứng chỉ TLS đầu tiên 12/09/2026), có affiliate công khai qua Gumroad (https://intajstudio.gumroad.com/affiliates), cần người bán duyệt, tiền trả sau 7 ngày, đơn hoàn tiền bị thu hồi. Ô thiếu duy nhất là Google Ads: intaj.shop/terms và form Gumroad không có điều khoản PPC hay brand nên độ tin thấp, anh nên email support@intaj.shop hỏi có được bid từ khóa "Intaj" không trước khi chạy. Lưu ý hoa hồng thấp (mỗi đơn khoảng 5-27 USD trước phí Gumroad) và sản phẩm thiên template/hóa đơn, chỉ Personal Finance Dashboard là tài chính cá nhân; Terms ghi template không phải lời khuyên tài chính nên không quảng cáo như tư vấn tài chính.
-
+Hướng đã tìm: Show HN (05-09/12, 13 từ khóa tài chính), BetaList 10 topic tài chính, Fazier, Product Hunt RSS, Awin, Tradedoubler, FlexOffers "New Affiliate Programs", Dub marketplace, và WebSearch tiếng Anh, Việt, Tây Ban Nha, Bồ Đào Nha, Ả Rập (prop firm, credit builder, thẻ crypto, app thuế AI).
 Ứng viên đào sâu bị loại:
-<b>Amaltash (amaltash.com)</b>: nền tảng đầu tư AI, tối đa 30% phí tư vấn, nhưng FAQ affiliate cấm nguyên văn "buy search ads on the word "Amaltash"". Yêu cầu pháp lý: Amaltash Advisors LLC đăng ký SEC (CRD 341060), affiliate là "promoter" theo SEC Marketing Rule, bắt buộc KYC (giấy tờ, địa chỉ, SSN/TIN), ký promoter agreement, nội dung phải duyệt trước và ghi "paid partner", cấm đăng số liệu hiệu suất/backtest.
+<b>OX212 (ox212.com)</b>: dự báo tâm lý và rủi ro hành vi cho trader, sản phẩm làm từ 2026 (lên Product Hunt 11/2026), hoa hồng 25% trong 12 tháng, nhưng trang affiliate chính chủ cấm bid thương hiệu OX212 trên search ads. Duyệt tay qua email, ngưỡng rút 100 USD. Site tự ghi không phải broker, không tư vấn tài chính.
+<b>Payday Loan Plus (paydayloanplus.com)</b>: lead-gen vay payday ở Canada, mới lên FlexOffers. Không chạy Google Ads được vì chính sách Google cấm quảng cáo khoản vay trả trong 60 ngày trở xuống. FlexOffers trả 17 USD/khoản vay đầu tiên, chỉ khách ở British Columbia, đơn vị vận hành Lineura Canada Inc. Dấu hiệu rủi ro: site WordPress chung, không nêu giấy phép cho vay.
+<b>Conviction (convictiontrade.ai)</b>: YC S25, AI backtest và tự đặt lệnh qua tài khoản môi giới. Chỉ có chương trình Ambassador cho creator quay video, không phải affiliate cho marketer chạy ads. Có Firm Brochure (tư vấn đầu tư đăng ký).
 
-Không có affiliate: <b>Fikata (fikata.com)</b>, <b>Moat Daily (moatdaily.com)</b>, <b>Beluga (beluga.financial)</b>, <b>WiseNest (getwisenest.com)</b>, <b>CreditDisputeCo (creditdisputeco.com)</b>, <b>Blacklitt (blacklitt.com)</b> (tư vấn SEBI, hạn chế trả tiền giới thiệu), <b>fxgnosis (fxgnosis.com)</b>, <b>CryptoCardex (cryptocardex.com)</b> (thẻ crypto không nêu pháp nhân phát hành).
-Thiếu dữ liệu: <b>Covered Years (coveredyears.com)</b> trang chủ trả 403.
-Không phù hợp (B2B hoặc không phải tài chính tiêu dùng): <b>RedClaimer ES (redclaimer.es)</b>, <b>JustLedger (justledger.us)</b>, <b>Got Loyalty (gotloyalty.app)</b>, <b>Vaticin (vaticin.ai)</b>.
-Không đủ mới: <b>super.money (super.money)</b> beta 06/2024, <b>ABCD (abcd.capital)</b> ra mắt 12/2024.
+Không có chương trình affiliate: <b>TREDONO (tredono.com)</b>, <b>Fundedlytics (fundedlytics.com)</b>, <b>ccdeck (ccdeck.com)</b>, <b>Free Bank Money (freebankmoney.com)</b> (publisher so sánh), <b>Busybee (busybee.money)</b>, <b>Where to Retire (wheretoretire.app)</b>, <b>Stonks FM (stonksfm.com)</b>, <b>Stackdues (radishkit.dev)</b>, <b>Explain My Bill (explainmybillai.com)</b>, <b>PocketBuddy (pocketbuddy.org)</b>, <b>Overseer (getoverseer.app)</b>, <b>BankConverter (bankconverter.io)</b>, <b>EveryCalc (everycalc.xyz)</b>, <b>CalcBloc (calcbloc.com)</b>.
+Không phù hợp (B2B hoặc không phải tài chính tiêu dùng): <b>Poly (polyhelper.ai)</b>, <b>GroceryGret (grocerygret.com)</b>, <b>Helvetly (helvetly.com)</b>, <b>OverdueNudge (overduenudge.com)</b>, <b>VCXplore (vcxplore.com)</b>, <b>Hydromancer (hydromancer.xyz)</b>, <b>CostLoop (costloop.app)</b>, <b>Spendbase (spendbase.co)</b>.
+Chưa ra mắt: <b>tash (trytash.com)</b> mới có waitlist.
+Không đủ mới (sản phẩm ra trước 2025): <b>CardPointers (cardpointers.com)</b> app có từ 2021 (Product Hunt bản 8); chương trình mới trên FlexOffers nhưng sản phẩm cũ: <b>HelloPrenup (helloprenup.com)</b> 2018, <b>The Credit People (thecreditpeople.com)</b> 1999, <b>AutoQuote Guide (autoquoteguide.com)</b> 08/2024.
+Không xác minh được ngày ra mắt: <b>payb.io (payb.io)</b> (thanh toán bằng crypto, 1.6% doanh số), <b>Prestamon (prestamon.es)</b> (vay ở Tây Ban Nha phải qua xác minh dịch vụ tài chính của Google), <b>Minicredit PL (minicredit.pl)</b>, <b>Coverd FR (coverd.co)</b>.
+Trùng lịch sử: <b>Gaus (joingaus.com)</b> chuyển hướng sang astor.app, đã loại ngày 20/10.
 
-Hôm nay em quét BetaList, Show HN, Product Hunt, Fazier, list.partnero.com, Dub marketplace, Awin, Tradedoubler, App Store Finance và tìm tiếng Anh, Việt, Bồ Đào Nha, Tây Ban Nha cho nhiều thị trường; nguồn fintech gần như đã cạn. Hạn chế mạng: web.archive.org bị chặn nên em không đọc được nội dung snapshot cũ, chỉ dùng API ngày snapshot và crt.sh để xác minh tuổi.
+Lưu ý tuân thủ: các offer vay tiêu dùng mới trên FlexOffers (Canada, Tây Ban Nha 8.40 USD/lead, Ba Lan 19.73 USD/lead) đều vướng chính sách dịch vụ tài chính của Google Ads, anh nên tránh nếu chưa có xác minh nhà quảng cáo. Product Hunt trang sản phẩm, Reddit, IndieHackers, Peerlist, Microlaunch trả 403.
 
-Em đã lưu 17 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 35 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
