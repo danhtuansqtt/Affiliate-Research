@@ -860,3 +860,4 @@ Dùng chung cho mọi lần chạy skill "tóm tắt" — domain đã có ở đ
 | reportei.com | Reportei | 2026-12-09 | AR10965722629687738369 |
 | totwoo.com | Totwoo | 2026-12-09 | AR10965722629687738369 |
 | fax.plus | Fax.Plus | 2026-12-09 | AR10965722629687738369 |
+| magnific.com | Magnific | 2026-12-09 | AR02342793093897519105 |
