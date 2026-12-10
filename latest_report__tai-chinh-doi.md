@@ -1,18 +1,30 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 09/12/2026. Hôm nay em rà khoảng 400 mục từ 9 nguồn, xét kỹ 35 domain (34 mới, 1 trùng), nhưng không có chương trình nào đạt đủ 4 điều kiện: ra mắt từ 1/1/2025, có affiliate/CPA công khai, hướng người tiêu dùng và không cấm bid thương hiệu.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 10/12/2026. Hôm nay em xét 27 domain (25 mới, 2 biến thể trùng), chọn được 2 chương trình nhưng đều là prop firm rủi ro cao, cột Google Ads chưa xác minh. Nguồn: PropFirmMap, FXStreet, Finance Magnates, FinTech Futures, BetaList, Dub, PartnerStack, FlexOffers và WebSearch tiếng Anh, Việt, Tây Ban Nha, Indonesia.
 
-Hướng đã tìm: Show HN (05-09/12, 13 từ khóa tài chính), BetaList 10 topic tài chính, Fazier, Product Hunt RSS, Awin, Tradedoubler, FlexOffers "New Affiliate Programs", Dub marketplace, và WebSearch tiếng Anh, Việt, Tây Ban Nha, Bồ Đào Nha, Ả Rập (prop firm, credit builder, thẻ crypto, app thuế AI).
-Ứng viên đào sâu bị loại:
-<b>OX212 (ox212.com)</b>: dự báo tâm lý và rủi ro hành vi cho trader, sản phẩm làm từ 2026 (lên Product Hunt 11/2026), hoa hồng 25% trong 12 tháng, nhưng trang affiliate chính chủ cấm bid thương hiệu OX212 trên search ads. Duyệt tay qua email, ngưỡng rút 100 USD. Site tự ghi không phải broker, không tư vấn tài chính.
-<b>Payday Loan Plus (paydayloanplus.com)</b>: lead-gen vay payday ở Canada, mới lên FlexOffers. Không chạy Google Ads được vì chính sách Google cấm quảng cáo khoản vay trả trong 60 ngày trở xuống. FlexOffers trả 17 USD/khoản vay đầu tiên, chỉ khách ở British Columbia, đơn vị vận hành Lineura Canada Inc. Dấu hiệu rủi ro: site WordPress chung, không nêu giấy phép cho vay.
-<b>Conviction (convictiontrade.ai)</b>: YC S25, AI backtest và tự đặt lệnh qua tài khoản môi giới. Chỉ có chương trình Ambassador cho creator quay video, không phải affiliate cho marketer chạy ads. Có Firm Brochure (tư vấn đầu tư đăng ký).
+<b>Minta Capital (mintacapital.com)</b>
+• Tính năng: Prop firm thử thách vốn mô phỏng FX, kim loại, crypto (1-Step, 2-Step, Instant), split đến 95%
+• Giá bán: 2-Step $5K $39/lần; 2-Step $100K $489/lần; 1-Step $5K $45/lần; 1-Step $100K $525/lần (chính chủ)
+• Hoa hồng affiliate: 10% mỗi đơn (15% từ 76 referral, 20% từ 201) (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không có điều khoản affiliate công khai)
+• Năm ra đời: 2026 (domain 07/2026)
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
+Thiếu Google Ads: form đăng ký chỉ hỏi anh có chạy Google Ads không, chưa phải câu cho phép, anh cần đọc điều khoản trong dashboard app.mintacapital.com/referrals hoặc hỏi affiliate manager trước khi chi tiền. Thiếu Cookie: hỏi affiliate manager. Cảnh giác: PropFirmMap hạng D (High Risk), Trust 14/100, Trustpilot 0 đánh giá; pháp nhân Minta Capital Ventures FZE ở UAE nhưng lại cấm khách UAE (cùng Israel, Nga, Iran…). Trả 2 tuần/lần qua USDT, BTC hoặc chuyển khoản.
 
-Không có chương trình affiliate: <b>TREDONO (tredono.com)</b>, <b>Fundedlytics (fundedlytics.com)</b>, <b>ccdeck (ccdeck.com)</b>, <b>Free Bank Money (freebankmoney.com)</b> (publisher so sánh), <b>Busybee (busybee.money)</b>, <b>Where to Retire (wheretoretire.app)</b>, <b>Stonks FM (stonksfm.com)</b>, <b>Stackdues (radishkit.dev)</b>, <b>Explain My Bill (explainmybillai.com)</b>, <b>PocketBuddy (pocketbuddy.org)</b>, <b>Overseer (getoverseer.app)</b>, <b>BankConverter (bankconverter.io)</b>, <b>EveryCalc (everycalc.xyz)</b>, <b>CalcBloc (calcbloc.com)</b>.
-Không phù hợp (B2B hoặc không phải tài chính tiêu dùng): <b>Poly (polyhelper.ai)</b>, <b>GroceryGret (grocerygret.com)</b>, <b>Helvetly (helvetly.com)</b>, <b>OverdueNudge (overduenudge.com)</b>, <b>VCXplore (vcxplore.com)</b>, <b>Hydromancer (hydromancer.xyz)</b>, <b>CostLoop (costloop.app)</b>, <b>Spendbase (spendbase.co)</b>.
-Chưa ra mắt: <b>tash (trytash.com)</b> mới có waitlist.
-Không đủ mới (sản phẩm ra trước 2025): <b>CardPointers (cardpointers.com)</b> app có từ 2021 (Product Hunt bản 8); chương trình mới trên FlexOffers nhưng sản phẩm cũ: <b>HelloPrenup (helloprenup.com)</b> 2018, <b>The Credit People (thecreditpeople.com)</b> 1999, <b>AutoQuote Guide (autoquoteguide.com)</b> 08/2024.
-Không xác minh được ngày ra mắt: <b>payb.io (payb.io)</b> (thanh toán bằng crypto, 1.6% doanh số), <b>Prestamon (prestamon.es)</b> (vay ở Tây Ban Nha phải qua xác minh dịch vụ tài chính của Google), <b>Minicredit PL (minicredit.pl)</b>, <b>Coverd FR (coverd.co)</b>.
-Trùng lịch sử: <b>Gaus (joingaus.com)</b> chuyển hướng sang astor.app, đã loại ngày 20/10.
+<b>Capital Mint Markets (capitalmintmarkets.com)</b>
+• Tính năng: Prop firm CFD mô phỏng (Forex, chỉ số, hàng hóa, crypto) trên Platform 5 và Match Trader, split 90%
+• Giá bán: Mint Ascend $5K $36/lần; Mint Ascend $100K $559/lần; Mint Vault $5K $39/lần; Minty Flash $2.5K $9.99/lần (nguồn phụ)
+• Hoa hồng affiliate: 10% mỗi đơn (15% từ 11 referral/tháng, 20% từ 31) (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không có điều khoản affiliate công khai)
+• Năm ra đời: 2026 (domain 04/2026)
+• Cookie: chỉ xem sau khi đăng ký (dashboard.capitalmintmarkets.com)
+• Độ đầy đủ: 4/6
+Thiếu Google Ads và Cookie: anh đăng ký dashboard rồi đọc điều khoản affiliate trước khi chạy ads. Đây là thương hiệu chị em của Capital Mint (capitalmint.io), cùng FNX Capital FZCO (Dubai) vận hành; em chưa xác minh được ngày ra mắt của capitalmint.io. Giá lấy từ PropFirmMap vì trang chủ render bằng JS. PropFirmMap Safety C, Trust 34/100. Rút hoa hồng không ngưỡng tối thiểu.
 
-Lưu ý tuân thủ: các offer vay tiêu dùng mới trên FlexOffers (Canada, Tây Ban Nha 8.40 USD/lead, Ba Lan 19.73 USD/lead) đều vướng chính sách dịch vụ tài chính của Google Ads, anh nên tránh nếu chưa có xác minh nhà quảng cáo. Product Hunt trang sản phẩm, Reddit, IndieHackers, Peerlist, Microlaunch trả 403.
+Lưu ý tuân thủ chung: cả 2 firm đều không có giấy phép tài chính và không nhận khách ở nước thuộc danh sách FATF/trừng phạt. Chính sách Google Ads về "Complex speculative financial products" có thể chặn quảng cáo prop firm ở một số nước, anh nên chạy thử nhỏ và kiểm tra trạng thái duyệt.
 
-Em đã lưu 35 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Bị loại vì cấm brand bidding hoặc paid ads: <b>Daycano (daycano.com)</b> (cấm bid "Daycano", chỉ nhận partner ở Séc/Slovakia/Ba Lan), <b>FundMyTrading (fundmytrading.eu)</b>, <b>18th Street Trading (trade18th.com)</b>, <b>Funded Traders Pro (fundedtraderspro.com)</b>, <b>FundedCobra (fundedcobra.com)</b>, <b>TradePath Funding (tradepathfunding.com)</b>, <b>Veridium Trading (veridiumtrading.com)</b>.
+Không có affiliate: <b>KAIS (quinotaurfx.com)</b>, <b>FundedCove (fundedcove.com)</b>, <b>Prop Hub (prop-hub.pro)</b>, <b>NEDOXE (nedoxe.com)</b>, <b>AtmosTraders (atmostraders.com)</b>, <b>Propify (propifyfunded.com)</b>, <b>Odola (odola.com)</b>, <b>PsyFi (psyfiapp.com)</b>, <b>Vera (veramoney.com)</b>.
+Không phù hợp: <b>Velaris Markets (velarismarkets.com)</b> broker CFD không giấy phép, Google không cho quảng cáo; <b>TerraTrade (terratrade.io)</b> B2B; <b>THE LIST (thelist.app)</b> không phải tài chính.
+Khác: <b>Prime Perps (primeperps.co)</b> ẩn danh, không rõ ngày ra mắt; <b>Rinder Trade (rindertrade.com)</b> có từ 2017; <b>Yoshi (yoshi.ai)</b> mới có waitlist; <b>TradeLens (tradelens.ai)</b> domain đang parking; trùng lịch sử: <b>Goat Funded Perps (goatfundedperps.com)</b>, <b>unflat (unflat.xyz)</b>.
+
+Em đã lưu 27 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
