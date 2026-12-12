@@ -1,22 +1,14 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 11/12/2026. Hôm nay em ghi 74 domain vào lịch sử và chọn được 1 chương trình. Đây là prop firm rủi ro cao, cột Google Ads chưa xác minh. Nguồn: BetaList, revshare.so, Partnero, Dub, PropFirmMap, theGodFunded, Finance Magnates và WebSearch tiếng Anh, Việt, Tây Ban Nha.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 12/12/2026. Hôm nay không có chương trình nào đạt. Em đã đối chiếu khoảng 170 domain với lịch sử, bỏ qua khoảng 75 domain đã xét, rồi xét kỹ 17 ứng viên mới: giữ 0, loại 17.
 
-<b>Athena Edge (athena-edge.com)</b>
-• Tính năng: Prop firm forex/CFD mô phỏng (1 Step, 2 Step, FlexPass, Instant), quỹ tới $300K, chia lợi nhuận tới 90%
-• Giá bán: 1 Step $5K $35/lần; 1 Step $25K $190/lần; 1 Step $100K $750/lần; 1 Step $200K $1500/lần; 2 Step $25K $125/lần (chính chủ)
-• Hoa hồng affiliate: 20% một lần (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (trang Affiliate không có câu nào về PPC hay brand, ToS trống)
-• Năm ra đời: 2025 (chính chủ)
-• Cookie: 30 ngày (chính chủ)
-• Độ đầy đủ: 5/6
-Thiếu Google Ads: anh đăng ký tại athena-edge.com/en/affiliate-registration rồi đọc điều khoản trong dashboard, hoặc hỏi support@propsuite.com trước khi chi tiền. Trả hoa hồng hằng tháng qua ngân hàng hoặc crypto, ngưỡng rút không công bố. Rủi ro: đây là white-label của Propsuite Commercial Broker FZCO và footer tự ghi "Propsuite is not a licensed broker". Các trang Terms, Refund, Disclaimer chỉ có tiêu đề, không có nội dung. PropFirmMap xếp hạng C (Trust 44/100). Địa chỉ ghi "London, UK" trong khi pháp nhân là FZCO ở UAE.
+Nguồn em đã quét: Dub marketplace (finance) và partners.dub.co, Product Hunt (fintech, personal finance), OpenAffiliate, Affonso, Involve Asia (Malaysia, Philippines), Ecomobi, Accesstrade, Fintel Connect, tin fintech UAE, Brazil, Mỹ Latinh, châu Phi, Ấn Độ; thêm các nhóm credit builder, AI credit repair, thuế AI, vàng số, prediction market, thẻ stablecoin.
 
-Lưu ý tuân thủ: prop firm bán thử thách CFD/forex thuộc chính sách "Financial services" của Google Ads. Nhiều nước yêu cầu chứng nhận của Google và giấy phép của cơ quan tài chính địa phương. Athena Edge không công bố giấy phép, nên quảng cáo có thể bị từ chối. Anh nên chạy thử ngân sách nhỏ và theo dõi trạng thái duyệt.
+Mới (ra mắt 2025–2026) nhưng không có affiliate: <b>budJet (budjetnow.app)</b> (không mở được trang chủ, PH không nhắc affiliate), <b>Cashual (cashual.app)</b>, <b>Cashtaq (cashtaq.com)</b> (đang beta), <b>Wallori (wallori.web.app)</b>, <b>BudgetZen (byrsateam.github.io)</b>. Đều là app ngân sách indie, không có trang affiliate.
+Không có chương trình cho marketer: <b>Pointalize (pointalize.com)</b> bản thân là publisher affiliate thẻ tín dụng, /affiliate chỉ là trang disclosure; <b>RewardsWise (rewardswise.com)</b> (domain 2018); <b>Sure (sure.am)</b> là app mã nguồn mở.
+Không mới: <b>Mezzi (mezzi.com)</b> (12/2023, chỉ hợp tác riêng), <b>NVSTly (nvstly.com)</b> (2023), <b>LevelFields (levelfields.ai)</b> (2020), <b>getquin (getquin.com)</b> (2019), <b>HoneyCoin (honeycoin.app)</b> (2020, partner network có tuyển chọn), <b>Versa (versa.com.my)</b> (2021, có CPA trên Involve Asia), <b>Bitybank (bitybank.com.br)</b> (2018, Bity Creators R$25–R$100/đăng ký), <b>CreditStrong (creditstrong.com)</b> (2006/2019, $35/giới thiệu).
+Chưa rõ ngày ra mắt: <b>Finbro (finbro.ph)</b>, cho vay online Philippines, có CPA trên Involve Asia nhưng RDAP .ph và trang Involve Asia không cho biết năm.
 
-Bị loại vì cấm brand bidding: <b>WhitePips (whitepips.com)</b>. ToS 21.4 cấm dùng tên WhitePips trong quảng cáo khi chưa có văn bản cho phép. Đây là ToS chung nên độ tin cậy trung bình. Hoa hồng 10–25% CFD, cookie 30 ngày.
-Thiếu bằng chứng: <b>TrueFund (truefund.io)</b> có pháp nhân ẩn danh và giá "LIVE" giả; <b>Planet4Funded (planet4funded.com)</b> không công bố pháp nhân; <b>PropexOne</b>, <b>WeFundTraders</b>, <b>StealthTrader</b> không xác định được site.
-Không mới: <b>ZoneX</b> (2018), <b>Upcomers</b>, <b>Sure Leverage Funding</b>, <b>Funded Elite</b> (2023), 21 chương trình trên FlexOffers (TradeStation, Zacks, TheStreet, Titan, thẻ Continental Finance…), Investing.com, Yotepresto, YouMoney, Yra, các dự án bất động sản Hà Lan.
-Chưa rõ ngày ra mắt: 15 site môi giới vay trên revshare.so (Zaimoo, Wandoo, Welp, Zapo…), Investabl, Swiss FirmUp, SecondFi.
-Không phù hợp: <b>YeNo Markets (yeno.trade)</b> là prediction market crypto không có giấy phép; WoMoney và Zaymer ở Nga; theGodFunded, UPS, Wood Profits, Finviar không phải sản phẩm tài chính thương mại.
-Không có affiliate: AceTrader, Plata. Trùng lịch sử: SafeBrok, Uome, Budget Smart AI (domain biến thể).
+Lưu ý tuân thủ nếu sau này xét lại: Finbro thuộc chính sách cho vay cá nhân của Google Ads, và ở Philippines nhà quảng cáo cho vay phải được Google xác minh. Bitybank là sàn crypto nên quảng cáo trên Google Ads cần chứng nhận crypto. Hai cái này anh đừng chạy ads khi chưa kiểm tra giấy phép.
 
-Em đã lưu 74 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Gợi ý lần sau: nhóm SaaS tài chính tiếng Anh trên Dub, Tolt, Rewardful, OpenAffiliate gần như đã quét hết. Em đề xuất chuyển sang (1) các mạng CPA khu vực theo dõi trang "new offers" (Involve Asia, Accesstrade, Admitad) và lọc theo năm ra mắt, (2) fintech B2B mới (kế toán AI, hóa đơn, payroll cho SMB) có trang /partners, (3) PartnerStack và Impact mục finance, (4) Product Hunt lọc sản phẩm có trang "Affiliates" ngay từ đầu.
+
+Em đã lưu 17 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
