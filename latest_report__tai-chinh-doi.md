@@ -1,27 +1,13 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 13/12/2026. Em đã đối chiếu khoảng 95 domain với lịch sử, bỏ qua khoảng 70 domain đã xét, rồi xét kỹ 18 ứng viên mới: giữ 1, loại 17.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 14/12/2026. Hôm nay không có chương trình nào đạt. Em đã đối chiếu khoảng 150 domain với lịch sử, bỏ qua hơn 60 domain đã xét, rồi xét kỹ 17 ứng viên mới: giữ 0, loại 17.
 
-<b>PetCoverage.ai (petcoverage.ai)</b>
-• Tính năng: So sánh báo giá và soát hợp đồng bảo hiểm thú cưng bằng AI cho chủ nuôi ở Mỹ, có môi giới cấp phép
-• Giá bán: Miễn phí cho người dùng; phí bảo hiểm do hãng định theo thú cưng và bang (chính chủ)
-• Hoa hồng affiliate: $50/hợp đồng khách mua, kèm thưởng tháng không công bố mức (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký cổng đối tác: petcoverage.ai/referral)
-• Năm ra đời: 2025 (ToS hiệu lực 14/05/2025, ra mắt toàn quốc 13/08/2025)
-• Cookie: không công bố
-• Độ đầy đủ: 4/6
-
-Còn thiếu 2 ô: Google Ads chỉ xem sau khi đăng ký portal, anh đăng ký tại https://petcoverage.ai/referral (chỉ cần email) rồi đọc điều khoản trong portal; Cookie không công bố, anh hỏi support@petcoverage.ai. Em chọn vì sản phẩm mới (2025), trả $50 cố định mỗi hợp đồng, đăng ký mở, không cần duyệt hồ sơ trên trang. Ngưỡng rút, lịch trả và cổng thanh toán đều không công bố; không có số liệu traffic.
-
-Rủi ro anh cần cân nhắc kỹ:
-- Chương trình viết cho người làm nghề thú cưng (pet sitter, thú y, trại cứu hộ, hiệp hội NAPPS, IBPSA), không có điều khoản riêng nói marketer thường có được nhận tiền không.
-- Pháp lý: đây là phí giới thiệu bảo hiểm, chỉ trả khi khách mua hợp đồng. Một số bang ở Mỹ hạn chế loại phí này cho người không có giấy phép: Washington chỉ cho phép nếu phí không phụ thuộc việc mua, North Carolina cấm trả hoa hồng cho người không giấy phép chào mời bảo hiểm, Texas và Alaska cũng yêu cầu phí không dựa vào việc bán được. Chạy ads có nói về quyền lợi hay giá hợp đồng có thể bị xem là chào mời bảo hiểm.
-- Độ tin cậy: nguồn báo chí duy nhất là thông cáo PR trả phí trên PR.com; Terms of Service còn để trống "[Insert State]" ở mục luật áp dụng. Bù lại có số NPN 21556911 và giấy phép từng bang kiểm chứng được.
-- Google Ads: quảng cáo bảo hiểm có thể phải qua xác minh dịch vụ tài chính của Google.
-Em khuyên anh email support@petcoverage.ai hỏi rõ marketer có được tham gia, có được chạy Google Ads và có giới hạn bang nào không, trước khi chi tiền ads.
+Em đã tìm ở Mỹ (AI sửa điểm tín dụng, thuế AI, hưu trí, nhật ký giao dịch, công cụ quyền chọn, BNPL), Ấn Độ (vàng số, điểm tín dụng), Indonesia, Việt Nam (AccessTrade, ngân hàng số), UAE (bất động sản token hóa), Ai Cập (ví, đầu tư), Mỹ Latinh và châu Phi, bằng tiếng Anh, Việt, Tây Ban Nha, Bồ Đào Nha, Indonesia; nguồn gồm FlexOffers, Awin, Indoleads, CPAlead, Involve Asia, Product Hunt và thông cáo báo chí 2025–2026. Các nhóm hay có affiliate (AI phân tích cổ phiếu, nhật ký giao dịch, sửa điểm tín dụng, thẻ stablecoin, prop firm, neobank) các lượt trước đã xét gần hết. Ứng viên mới lần này hoặc chỉ có giới thiệu bạn bè cho người dùng, hoặc là đổi tên/sản phẩm của công ty cũ, hoặc không có website chính thức.
 
 Bị loại:
-Mới nhưng không có affiliate: <b>Fintello (fintello.app)</b>, <b>Finbos (finbosai.com)</b>, <b>BudgetFox</b> (chỉ có App Store), <b>Vepay (vepayhq.com)</b>, <b>AI Advisors (aiadvisor.com)</b>.
-Không phải affiliate cho marketer: <b>BMONI (bmoni.com)</b> (chỉ Ambassador), <b>Send App (send.flutterwave.com)</b> (referral người dùng, cũng có từ trước 2025).
-Không mới: <b>Triggator (triggator.com)</b> (2019), <b>Insuranceopedia (insuranceopedia.com)</b> (2013), <b>Musaffa (musaffa.com)</b> (2017), <b>Wahed (wahed.com)</b> (2015), <b>FlyFin (flyfin.tax)</b> (2020), <b>Sav (sav.money)</b> (2022), <b>Finhay (finhay.com.vn)</b> (2017), <b>TOPI (topi.vn)</b> (2022).
-Thiếu dữ liệu: <b>YOL1 (yol1.com)</b> (chưa xác nhận đã ra mắt), <b>Avvio</b> (chưa tìm được website chính thức).
+Không mới (ra mắt trước 2025 hoặc là thương hiệu/sản phẩm của công ty cũ): <b>Bolt (bolt.com)</b> (siêu app 09/2025 nhưng nằm trên domain của Bolt Financial, chỉ có giới thiệu P2P), <b>Oolka (oolka.in)</b> (2024, có CPA trên CPAlead), <b>Krom (krom.id)</b> (02/2024, có CPI trên CPAlead), <b>VCBNeo (vcbneo.com.vn)</b> (đổi tên ngân hàng cũ 05/2025, chỉ khuyến mại khách mới), <b>JioFinance (jfs.in)</b> (2024), <b>Kiwe (kiweapp.com)</b> (domain 2018), <b>Thndr (thndr.app)</b> (trước 2024, chỉ khuyến mại tiền gửi).
+Không có affiliate: <b>PRYPCO Mint (mint.prypco.com)</b> (05/2025, chỉ cho cư dân UAE, chỉ có điểm giới thiệu), <b>CoFinur (cofinur.com)</b> (2026, trang chủ và /pricing không có affiliate/partner).
+Không phải affiliate cho marketer: <b>Dreamcash (dreamcash.xyz)</b> (chỉ referral tính điểm; perps crypto cần chứng nhận crypto của Google).
+Không phù hợp: <b>Flexxbuy (flexxbuy.com)</b> (nền tảng B2B cho merchant, domain 2012).
+Không xác minh được ngày ra mắt: <b>Rewiser (rewiser.io)</b> (Product Hunt 07/2025 nhưng app có thể từ 2024, domain đang parked), <b>Finnect (finnect.app)</b> (Product Hunt 11/2025 nhưng domain đăng ký 01/2024, không mở được trang chủ).
+Thiếu dữ liệu: <b>Kuberjee Gold</b> (chỉ có App Store, quảng cáo "lãi 15%/năm" cho vàng số, cần cảnh giác), <b>EG Payment</b> (chỉ có thông cáo PR trả phí), <b>Trevi</b> (ví Ai Cập, không tìm được website), <b>StratPilot AI</b> (chỉ có deal trên StackSocial, không xác định được domain chính thức).
 
-Em đã lưu 18 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em đã lưu 17 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
