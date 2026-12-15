@@ -1,13 +1,26 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 14/12/2026. Hôm nay không có chương trình nào đạt. Em đã đối chiếu khoảng 150 domain với lịch sử, bỏ qua hơn 60 domain đã xét, rồi xét kỹ 17 ứng viên mới: giữ 0, loại 17.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 15/12/2026. Em đã rà khoảng 95 tên/domain (WebSearch nhiều ngôn ngữ, BetaList, Launch Archive, Dub, FlexOffers, Partnero, Affililist), bỏ qua khoảng 70 domain đã xét, còn 22 ứng viên mới: chọn 1, loại 21.
 
-Em đã tìm ở Mỹ (AI sửa điểm tín dụng, thuế AI, hưu trí, nhật ký giao dịch, công cụ quyền chọn, BNPL), Ấn Độ (vàng số, điểm tín dụng), Indonesia, Việt Nam (AccessTrade, ngân hàng số), UAE (bất động sản token hóa), Ai Cập (ví, đầu tư), Mỹ Latinh và châu Phi, bằng tiếng Anh, Việt, Tây Ban Nha, Bồ Đào Nha, Indonesia; nguồn gồm FlexOffers, Awin, Indoleads, CPAlead, Involve Asia, Product Hunt và thông cáo báo chí 2025–2026. Các nhóm hay có affiliate (AI phân tích cổ phiếu, nhật ký giao dịch, sửa điểm tín dụng, thẻ stablecoin, prop firm, neobank) các lượt trước đã xét gần hết. Ứng viên mới lần này hoặc chỉ có giới thiệu bạn bè cho người dùng, hoặc là đổi tên/sản phẩm của công ty cũ, hoặc không có website chính thức.
+<b>Income Refinery (incomerefinery.com)</b>
+• Tính năng: Theo dõi cổ tức và thu nhập thụ động so với mục tiêu tự do tài chính, cho nhà đầu tư FIRE
+• Giá bán: Free; Pro $49/lần (trọn đời, giá giới thiệu) (chính chủ)
+• Hoa hồng affiliate: 20% một lần ($9.80/sale qua Lemon Squeezy) (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; Rules of Engagement của Lemon Squeezy chỉ xem sau khi đăng ký)
+• Năm ra đời: 05/2026 (nguồn phụ: domain đăng ký 08/05/2026)
+• Cookie: 30 ngày (mặc định Lemon Squeezy)
+• Độ đầy đủ: 5/6
 
-Bị loại:
-Không mới (ra mắt trước 2025 hoặc là thương hiệu/sản phẩm của công ty cũ): <b>Bolt (bolt.com)</b> (siêu app 09/2025 nhưng nằm trên domain của Bolt Financial, chỉ có giới thiệu P2P), <b>Oolka (oolka.in)</b> (2024, có CPA trên CPAlead), <b>Krom (krom.id)</b> (02/2024, có CPI trên CPAlead), <b>VCBNeo (vcbneo.com.vn)</b> (đổi tên ngân hàng cũ 05/2025, chỉ khuyến mại khách mới), <b>JioFinance (jfs.in)</b> (2024), <b>Kiwe (kiweapp.com)</b> (domain 2018), <b>Thndr (thndr.app)</b> (trước 2024, chỉ khuyến mại tiền gửi).
-Không có affiliate: <b>PRYPCO Mint (mint.prypco.com)</b> (05/2025, chỉ cho cư dân UAE, chỉ có điểm giới thiệu), <b>CoFinur (cofinur.com)</b> (2026, trang chủ và /pricing không có affiliate/partner).
-Không phải affiliate cho marketer: <b>Dreamcash (dreamcash.xyz)</b> (chỉ referral tính điểm; perps crypto cần chứng nhận crypto của Google).
-Không phù hợp: <b>Flexxbuy (flexxbuy.com)</b> (nền tảng B2B cho merchant, domain 2012).
-Không xác minh được ngày ra mắt: <b>Rewiser (rewiser.io)</b> (Product Hunt 07/2025 nhưng app có thể từ 2024, domain đang parked), <b>Finnect (finnect.app)</b> (Product Hunt 11/2025 nhưng domain đăng ký 01/2024, không mở được trang chủ).
-Thiếu dữ liệu: <b>Kuberjee Gold</b> (chỉ có App Store, quảng cáo "lãi 15%/năm" cho vàng số, cần cảnh giác), <b>EG Payment</b> (chỉ có thông cáo PR trả phí), <b>Trevi</b> (ví Ai Cập, không tìm được website), <b>StratPilot AI</b> (chỉ có deal trên StackSocial, không xác định được domain chính thức).
+Còn thiếu 1 ô. Google Ads: chưa có câu nào cho phép hay cấm PPC/bid thương hiệu; điều khoản Lemon Squeezy bắt mọi hình thức search marketing phải được duyệt trước theo Rules of Engagement (chỉ xem sau khi đăng ký), nên anh cần xin duyệt hoặc email hello@incomerefinery.com hỏi về Google Ads và từ khóa "Income Refinery" trước khi chi tiền. Cookie 30 ngày là mức mặc định của Lemon Squeezy (mỗi chương trình tự chỉnh được), Income Refinery chưa xác nhận riêng; Refer a Friend theo dõi bằng mã giảm giá nên không có cookie.
 
-Em đã lưu 17 dòng vào lịch sử reported_programs__tai-chinh-doi.md.
+Em chọn vì sản phẩm mới (2026), hướng người tiêu dùng, Pro bán đứt không hoàn tiền nên ít rủi ro đảo hoa hồng. Sản phẩm có 2 chương trình: (1) Refer a Friend tại incomerefinery.com/refer/: $10/lượt mua, người mua giảm $10, không xét duyệt, không cookie, trả PayPal tuần đầu tháng sau, không ngưỡng rút, nhưng tự nhận là "refer-a-friend, not an influencer partnership"; (2) affiliate hub Lemon Squeezy (link chính em ghi vào lịch sử: https://incomerefinery.lemonsqueezy.com/affiliates): tới $9.80/sale, ngưỡng rút $10, trả NET30, phí rút 1%, tracking đang chạy trên trang /pro nhưng site chính không đặt link tới hub.
+
+Rủi ro: Lemon Squeezy đã ngừng nhận đăng ký mới và sẽ đóng 31/3/2027, nên có thể không vào được hub, và dù vào được thì chương trình chỉ chạy tới ngày đó; khi đó chỉ còn Refer a Friend. Sản phẩm do một người làm (Darren C.), chưa có traffic công khai, theo Indie Hackers 06/2026 thì chưa có doanh thu. Pháp lý: nộp W-9 (người ngoài Mỹ có thể cần W-8BEN), tuân thủ CAN-SPAM, công bố quan hệ affiliate theo FTC, không trình bày công cụ như tư vấn tài chính hay hứa hẹn thu nhập, Marketing Efforts cần Lemon Squeezy duyệt trước; cấm tự mua bằng mã của mình, cấm bán/chuyển nhượng mã.
+
+Bị loại (21):
+Không mới: KardoAI (kardo.ai, 2024), Pie Tax (pie.tax, 2023), OptionStrat (optionstrat.com, 2020), Snoop (snoop.app, 2018), Young Platform (youngplatform.com, thương hiệu cũ), Cushion (cushion.ai, 2017, chương trình đã đóng).
+Không có affiliate: Matana Labs (matanalabs.com), Hisably (hisably.purnimai.com), Snappi (snappibank.com), RewardPoints.Club (rewardpoints.club).
+Không phải mô hình affiliate: iPredicta (ipredicta.com, bản thân là site so sánh ăn hoa hồng).
+B2B, không hợp: FinCENShield (fincenshield.com), Finfare Money (chưa rõ domain).
+Thiếu dữ liệu: BullPen Invest (bullpeninvest.com, 429), FreelanceBooks (yourfreelancebooks.com, SPA), PurelyInvoices (purelyinvoices.com, 502), Stand (stand.trade, SPA, prediction market bị Google Ads hạn chế), MFT Prop (mftprop.com, 502), Tiger Circle và Bytepe (không có website).
+Thiếu bằng chứng tin cậy: VANTIR (vantir.com, nhiều tố cáo không trả tiền trên Trustpilot).
+
+Em đã lưu đủ 22 dòng vào reported_programs__tai-chinh-doi.md.
