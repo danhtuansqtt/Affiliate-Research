@@ -1,45 +1,31 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 14/12/2026: em rà 5 nguồn (PartnerStack, Affililist, TapRefer, Partnero, Reditus), xét kỹ 39 ứng viên: chọn 3, thêm 2 chương trình đạt sàng lọc nhưng chỉ lưu lịch sử, loại 29, để dự phòng 5 cho lượt sau.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 15/12/2026: em rà Klibon, Affililist, Dub Marketplace, zplatform.ai, Uneed và vài trang launch, xét kỹ 37 ứng viên mới: chọn 2, loại 35.
 
-<b>ShortPurify (shortpurify.com)</b>
-• Tính năng: AI cắt video dài thành clip dọc 9:16 có phụ đề, chấm điểm viral, đăng lên 9 nền tảng, cho creator và agency
-• Giá bán: Starter $0; Pro Creator $24/tháng; Agency $79/tháng (chính chủ)
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 03/2026 (chính chủ)
-• Cookie: 180 ngày (chính chủ)
-• Độ đầy đủ: 5/6
+<b>Lead The Tale (leadthetale.com)</b>
+• Tính năng: AI biến 1-3 ảnh của trẻ thành nhân vật chính trong phim hoạt hình 90 giây, cho phụ huynh và người tặng quà
+• Giá bán: Phim US$34.99/lần (CA$39.99 tại Canada); Thêm 3 bản vẽ US$1.99/lần (chính chủ)
+• Hoa hồng affiliate: 20% một lần (mạng affiliate)
+• Google Ads: Không Cấm (Promotion rules chỉ ghi "Keep it friendly", Terms không nói về quảng cáo affiliate)
+• Năm ra đời: 2026 (RDAP + chính chủ)
+• Cookie: 60 ngày (mạng affiliate)
+• Độ đầy đủ: 6/6
 
-Ô thiếu: Google Ads — trang affiliate chỉ ghi "share anywhere", không có điều khoản chương trình riêng, điều khoản trên cổng Creem chỉ xem sau khi đăng nhập; anh đăng ký affiliates.creem.io/join/shortpurify rồi hỏi founder trước khi bid tên "ShortPurify". Duyệt tay trong khoảng 24 giờ, trả 2 lần/tháng qua chuyển khoản hoặc USDC. Mô tả trên cổng Creem có câu "12 months", em chốt trọn đời theo trang chính chủ.
+AI là lõi sản phẩm (Terms: "The characters and clips are made by AI models"). Đăng ký qua Klibon, duyệt tay; giữ hoa hồng 30 ngày, rút tối thiểu $50, khoảng US$7-CA$8/đơn nên cần khoảng 8 đơn (khách ngoài Canada) mới rút được. Rủi ro: Google Ads độ tin cậy trung bình vì rule quá ngắn, anh nên hỏi merchant khi xin duyệt; ngày ra mắt chỉ dựa trên domain đăng ký 28/09/2026, Terms 02/10/2026 và lên Uneed 26/11/2026, không có tin ra mắt chính thức. Traffic không công bố.
 
-<b>GitClips (gitclips.com)</b>
-• Tính năng: AI tạo video ngắn faceless theo niche (kịch bản, hình, giọng, phụ đề) và tự đăng lên TikTok, Reels, Shorts, cho creator
-• Giá bán: Creator $19/tháng; Plus $39/tháng; Pro $69/tháng (chính chủ)
-• Hoa hồng affiliate: 20% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 04/2026 (chính chủ)
-• Cookie: 60 ngày (chính chủ)
-• Độ đầy đủ: 5/6
+<b>MakeCount (makecount.roleglow.com)</b>
+• Tính năng: AI đối chiếu CV với mô tả công việc, chỉ ra chỗ thiếu bằng chứng và gợi ý sửa trung thực, cho người tìm việc
+• Giá bán: Xem trước miễn phí; Full report $9.99/lần (chính chủ)
+• Hoa hồng affiliate: 50% một lần (mạng affiliate)
+• Google Ads: Không Cấm (Promotion rules chỉ cấm hứa ATS/việc làm, testimonial giả, mạo danh, tin nhắn hàng loạt)
+• Năm ra đời: 2026 (RDAP + chính chủ)
+• Cookie: 60 ngày (mạng affiliate)
+• Độ đầy đủ: 6/6
 
-Ô thiếu: Google Ads — GitClips không có điều khoản affiliate riêng, ToS không nhắc quảng cáo; anh hỏi qua form đăng ký trên gitclips.com/affiliate trước khi chạy ads, tránh bid "GitClips". Duyệt ngay, ngưỡng rút $20, Net-15 qua PayPal. Rủi ro: bản HTML tĩnh cùng trang ghi 30%/90 ngày, em chốt theo phần hiển thị 20%/60 ngày.
+Khoảng $5/đơn, duyệt tay trên Klibon, giữ 30 ngày, rút tối thiểu $50. Rủi ro: trang chủ có banner "Contact the author for a 90% off code", khách dùng mã chỉ trả $1 thì hoa hồng còn khoảng $0.50; rule chỉ liệt kê kênh nội dung và cấm mạo danh, nên quảng cáo không được trông như của chính chủ (độ tin cậy trung bình). Ngày ra mắt dựa trên roleglow.com đăng ký 25/07/2026 và sitemap sớm nhất 21/08/2026. Traffic không công bố.
 
-<b>BerryViral (berryviral.com)</b>
-• Tính năng: AI chấm điểm thumbnail YouTube thang 0-10, giải thích và sửa theo góp ý, gợi ý tiêu đề, cho YouTuber
-• Giá bán: Free 3 lượt review; Starter Kit $15/tháng; Creator+ $30/tháng; Creator Pro $60/tháng (chính chủ)
-• Hoa hồng affiliate: 40% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Affonso)
-• Năm ra đời: 2025 (nguồn phụ)
-• Cookie: 60 ngày (chính chủ)
-• Độ đầy đủ: 5/6
+Bị loại (35):
+Cấm bid thương hiệu (13): xpost, HookBandit, ClipFlux, StrictJSON, Vozarra, BrandGEO, Sumly, xpeli, ShortClipp, Draftbase, PDFabrik, Guitar Harmony, Nail Excel.
+Không phải công cụ AI (15): <b>RolePocket (rolepocket.com)</b> lõi là tracker đơn ứng tuyển, AI chỉ trích xuất tin, hoa hồng 30% chỉ cho gói quý; Stacq, Breach by OffSeq, Rupamotion, Outlayr, Klocka, Kinduty, Podcast Lookup, ActivitySmith, Corenna, AgentClick, Candidate Falcon, FichaSync, PocketUI, PDFRevamp.
+Thiếu dữ liệu (3): Wisdom, Airbin, PeekChess. Không mới (2): Highseat (2003), Fernand (2018). Không xác minh được ngày ra mắt (1): GoPod. Không có chương trình affiliate (1): DailyTube Digest.
+Phoenix Upscaler (getphoenixlabs.com) trùng với phoenixlabs.space đã loại ngày 12/11, em ghi trùng.
 
-Ô thiếu: Google Ads — anh đăng ký berryviral.affonso.io rồi đọc mục "Allowed Marketing Methods" (có ô Paid Search / Brand Bidding) trước khi chi tiền. Hoa hồng cao nhất trong 3; trả qua PayPal, Wise, Wire, Bitcoin, ngưỡng rút chưa công bố.
-
-Đạt sàng lọc nhưng chỉ lưu lịch sử (mỗi ngày chọn tối đa 3): <b>Keyvello (keyvello.com)</b> 25% trọn đời, cookie 30 ngày; <b>Prompt Zaddy (promptzaddy.com)</b> 30% trọn đời theo TapRefer, cổng Rewardful bị Cloudflare chặn.
-
-Bị loại (29):
-Cấm bid thương hiệu (6): <b>ytZolo (ytzolo.com)</b> Program Terms mục 5 cấm brand bidding; <b>Nudgera (nudgera.com)</b> Terms 8.4 cấm bid từ khóa thương hiệu trên paid search; <b>Cramberry (cramberry.study)</b> FAQ cấm bid "Cramberry" trên paid search; AIQINITY, Amplifiles, SEOSpace.
-Không có chương trình affiliate (6): PR Megaphone (cổng Rewardful "no longer active"), HypeCaster, BuyerSignals, Caseworth, DiscMeet, ReplyRight.
-Không xác minh được ngày ra mắt (11): TrustOffice (ghi "Founded in 2024" nhưng domain 2026), Implentio, Plansom, BetterTracker, Modge, ExpertEx, Thinkbuddy, Uwear.ai, NumberPad, FelixTalk, AI SVG Generator.
-Không mới (3): Daniks.AI, Bread &amp; Butter, Zenzap.
-Khác (3): Ampere.sh (chương trình chưa mở), PostClaw (site đã ngừng), Setup OpenClaw (dịch vụ, không phải công cụ AI).
-
-Em đã lưu 34 dòng vào lịch sử.
+Em đã lưu 38 dòng vào lịch sử.
