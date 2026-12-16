@@ -1,31 +1,43 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 15/12/2026: em rà Klibon, Affililist, Dub Marketplace, zplatform.ai, Uneed và vài trang launch, xét kỹ 37 ứng viên mới: chọn 2, loại 35.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 16/12/2026: em rà Fazier, Microlaunch, LaunchIgniter, Twelve Tools, xét 59 ứng viên mới: 7 qua cổng (đều 5/6 vì Google Ads chưa xác minh), chọn 3, loại 52.
 
-<b>Lead The Tale (leadthetale.com)</b>
-• Tính năng: AI biến 1-3 ảnh của trẻ thành nhân vật chính trong phim hoạt hình 90 giây, cho phụ huynh và người tặng quà
-• Giá bán: Phim US$34.99/lần (CA$39.99 tại Canada); Thêm 3 bản vẽ US$1.99/lần (chính chủ)
-• Hoa hồng affiliate: 20% một lần (mạng affiliate)
-• Google Ads: Không Cấm (Promotion rules chỉ ghi "Keep it friendly", Terms không nói về quảng cáo affiliate)
-• Năm ra đời: 2026 (RDAP + chính chủ)
-• Cookie: 60 ngày (mạng affiliate)
-• Độ đầy đủ: 6/6
+<b>OctaDezx (octadezx.com)</b>
+• Tính năng: Agent AI chăm sóc khách hàng và bán hàng đa kênh (web, WhatsApp, Instagram, email, điện thoại), 50+ ngôn ngữ, cho doanh nghiệp và SaaS
+• Giá bán: Starter $29/tháng; Pro $99/tháng; Advanced $199/tháng; Enterprise từ $499/tháng; trial 3 ngày (chính chủ)
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2026 (nguồn phụ)
+• Cookie: 180 ngày (chính chủ)
+• Độ đầy đủ: 5/6
 
-AI là lõi sản phẩm (Terms: "The characters and clips are made by AI models"). Đăng ký qua Klibon, duyệt tay; giữ hoa hồng 30 ngày, rút tối thiểu $50, khoảng US$7-CA$8/đơn nên cần khoảng 8 đơn (khách ngoài Canada) mới rút được. Rủi ro: Google Ads độ tin cậy trung bình vì rule quá ngắn, anh nên hỏi merchant khi xin duyệt; ngày ra mắt chỉ dựa trên domain đăng ký 28/09/2026, Terms 02/10/2026 và lên Uneed 26/11/2026, không có tin ra mắt chính thức. Traffic không công bố.
+Hoa hồng trọn đời và cookie dài nhất lô (gói năm chỉ 15%). Đăng ký, duyệt và chi trả qua Creem, không nêu ngưỡng rút. Thiếu Google Ads: trang affiliate, terms và docs Creem không có câu nào về quảng cáo, anh hỏi affiliate manager trước khi bid brand. Domain đăng ký 10/2025, sản phẩm ra mắt 2026 theo Product Hunt.
 
-<b>MakeCount (makecount.roleglow.com)</b>
-• Tính năng: AI đối chiếu CV với mô tả công việc, chỉ ra chỗ thiếu bằng chứng và gợi ý sửa trung thực, cho người tìm việc
-• Giá bán: Xem trước miễn phí; Full report $9.99/lần (chính chủ)
-• Hoa hồng affiliate: 50% một lần (mạng affiliate)
-• Google Ads: Không Cấm (Promotion rules chỉ cấm hứa ATS/việc làm, testimonial giả, mạo danh, tin nhắn hàng loạt)
-• Năm ra đời: 2026 (RDAP + chính chủ)
-• Cookie: 60 ngày (mạng affiliate)
-• Độ đầy đủ: 6/6
+<b>Synthiabot (synthiabot.com)</b>
+• Tính năng: Agent AI hỗ trợ khách hàng 24/7 cho shop Shopify, WooCommerce: tra đơn, đổi trả, trả lời đa ngôn ngữ
+• Giá bán: Starter $29/tháng; Growth $79/tháng; Scale $199/tháng; trial 14 ngày (chính chủ)
+• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 08/2026
+• Cookie: 60 ngày (chính chủ)
+• Độ đầy đủ: 5/6
 
-Khoảng $5/đơn, duyệt tay trên Klibon, giữ 30 ngày, rút tối thiểu $50. Rủi ro: trang chủ có banner "Contact the author for a 90% off code", khách dùng mã chỉ trả $1 thì hoa hồng còn khoảng $0.50; rule chỉ liệt kê kênh nội dung và cấm mạo danh, nên quảng cáo không được trông như của chính chủ (độ tin cậy trung bình). Ngày ra mắt dựa trên roleglow.com đăng ký 25/07/2026 và sitemap sớm nhất 21/08/2026. Traffic không công bố.
+Cookie last-click, trial 14 ngày không cần thẻ dễ chuyển đổi. Phải tạo tài khoản Synthiabot rồi lấy link ở dashboard; không công bố ngưỡng rút, lịch trả. Thiếu Google Ads (không công bố), anh hỏi affiliate manager. Đơn vị vận hành ở Hải Khẩu, Trung Quốc.
 
-Bị loại (35):
-Cấm bid thương hiệu (13): xpost, HookBandit, ClipFlux, StrictJSON, Vozarra, BrandGEO, Sumly, xpeli, ShortClipp, Draftbase, PDFabrik, Guitar Harmony, Nail Excel.
-Không phải công cụ AI (15): <b>RolePocket (rolepocket.com)</b> lõi là tracker đơn ứng tuyển, AI chỉ trích xuất tin, hoa hồng 30% chỉ cho gói quý; Stacq, Breach by OffSeq, Rupamotion, Outlayr, Klocka, Kinduty, Podcast Lookup, ActivitySmith, Corenna, AgentClick, Candidate Falcon, FichaSync, PocketUI, PDFRevamp.
-Thiếu dữ liệu (3): Wisdom, Airbin, PeekChess. Không mới (2): Highseat (2003), Fernand (2018). Không xác minh được ngày ra mắt (1): GoPod. Không có chương trình affiliate (1): DailyTube Digest.
-Phoenix Upscaler (getphoenixlabs.com) trùng với phoenixlabs.space đã loại ngày 12/11, em ghi trùng.
+<b>ClippingPilot (clippingpilot.com)</b>
+• Tính năng: AI cắt video dài thành shorts dọc 9:16 có phụ đề, chấm điểm hook từng clip, cho podcaster và creator
+• Giá bán: Free $0 (1 video); Basic $9/tháng; Pro $19/tháng (chính chủ)
+• Hoa hồng affiliate: 35% recurring 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 11/2026
+• Cookie: 30 ngày (chính chủ)
+• Độ đầy đủ: 5/6
 
-Em đã lưu 38 dòng vào lịch sử.
+Mức 35% áp dụng từ 27/11/2026, giữ 30 ngày, rút từ $50, duyệt qua Google Form. Thiếu Google Ads (không công bố luật PPC); terms cấm "unauthorized use of the ClippingPilot name", có thể bị áp vào việc bid hoặc dùng tên trong quảng cáo (bị treo tài khoản, giữ hoa hồng), anh email support xin phép bằng văn bản trước khi bid brand; khách phải tự bấm ghi nhận cho affiliate nên traffic ads có thể không được tính.
+
+Đạt nhưng không vào top 3 (vẫn lưu reported): <b>SocialShot (socialshot.co)</b> 40% trọn đời nhưng chạy trên Lemon Squeezy, nền tảng này đóng chương trình affiliate ngày 31/03/2027, sau đó lượt giới thiệu không được ghi nhận; <b>AskBok (askbok.com)</b> 20% 12 tháng, cookie 60 ngày; <b>Revise AI (revise.net)</b> 20% chỉ 3 lần thanh toán đầu; <b>Dola AI (dolai.video)</b> 20% trọn đời nhưng tên trùng app "Dola" của ByteDance (hơn 10 triệu DAU), bid "Dola" sẽ tốn tiền vào traffic sai ý định.
+
+Bị loại (52):
+Cấm bid thương hiệu (2): Bravio (cấm quảng cáo trên từ "Bravio" và lỗi chính tả trên Google, Bing, Meta), Kite.
+Không mới (2): Hyper3D Rodin (2024), HumanizeAI.pro (2024).
+Không có chương trình affiliate (48): SHAKE, TolkBot, StaticBox, AgentCenter, RiseMe, Draftout, Loopthink, Lemon, RailCall, Ultrascale, Actionbook, OpenClips, MelpApp, flux31video, Cueston, Cited Lens, Skaler, ReviewRecency, Pulse Dispatch, Zgadka, Tavuno, SimpleQuizMaker, WatermarkRemoverAI, Dubtitle, Hypercritica, Baby AI Photoshoot, omni video, Dinoctor, Vouch, Voxily, Prowlo, PavoAI, AI Answer Ready, TheySaid, ShillRadar, Saundarya AI, Super Agent, Animate Image, Kiwi, IdeaCheck, HypeFox, Comic Book Maker, BillionSend, Lionrapid, TranscribeNext, Calibracall, Continua AI, AppGoat.
+
+Em đã lưu 59 dòng vào lịch sử.
