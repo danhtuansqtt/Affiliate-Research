@@ -1,26 +1,47 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 15/12/2026. Em đã rà khoảng 95 tên/domain (WebSearch nhiều ngôn ngữ, BetaList, Launch Archive, Dub, FlexOffers, Partnero, Affililist), bỏ qua khoảng 70 domain đã xét, còn 22 ứng viên mới: chọn 1, loại 21.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 16/12/2026. Em rà WebSearch nhiều ngôn ngữ, Product Hunt, GlobeNewswire và app Finance mới trên App Store (285 seller domain), bỏ qua khoảng 45 domain đã xét, còn 24 ứng viên mới: chọn 3, loại 21.
 
-<b>Income Refinery (incomerefinery.com)</b>
-• Tính năng: Theo dõi cổ tức và thu nhập thụ động so với mục tiêu tự do tài chính, cho nhà đầu tư FIRE
-• Giá bán: Free; Pro $49/lần (trọn đời, giá giới thiệu) (chính chủ)
-• Hoa hồng affiliate: 20% một lần ($9.80/sale qua Lemon Squeezy) (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; Rules of Engagement của Lemon Squeezy chỉ xem sau khi đăng ký)
-• Năm ra đời: 05/2026 (nguồn phụ: domain đăng ký 08/05/2026)
-• Cookie: 30 ngày (mặc định Lemon Squeezy)
-• Độ đầy đủ: 5/6
+<b>Remora (heyremora.com)</b>
+• Tính năng: Nền tảng options income có AI (screener covered call/CSP, spread, theo dõi wheel, MCP cho Claude), cho trader options cá nhân
+• Giá bán: Free trial; Trader $129/tháng; Professional $199/tháng; Ultimate $299/tháng (chính chủ)
+• Hoa hồng affiliate: 25% recurring 12 tháng, lên tới 40% theo số khách + $100/khách cho 10 khách đầu (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 06/2026
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
 
-Còn thiếu 1 ô. Google Ads: chưa có câu nào cho phép hay cấm PPC/bid thương hiệu; điều khoản Lemon Squeezy bắt mọi hình thức search marketing phải được duyệt trước theo Rules of Engagement (chỉ xem sau khi đăng ký), nên anh cần xin duyệt hoặc email hello@incomerefinery.com hỏi về Google Ads và từ khóa "Income Refinery" trước khi chi tiền. Cookie 30 ngày là mức mặc định của Lemon Squeezy (mỗi chương trình tự chỉnh được), Income Refinery chưa xác nhận riêng; Refer a Friend theo dõi bằng mã giảm giá nên không có cookie.
+Thiếu Google Ads và Cookie: /earn và /terms không nhắc PPC hay cookie, anh nên email support@heyremora.com xin xác nhận bằng văn bản trước khi bid "Remora". Mở cho mọi người, không cần duyệt; gói tháng chỉ xác nhận payout sau tháng thứ 3 của khách. Cờ: thông cáo ra mắt là PR trả tiền (GlobeNewswire paid placement), trang không nêu pháp nhân, trang giá có câu "99%+ win rate" tuyệt đối không chép vào quảng cáo.
 
-Em chọn vì sản phẩm mới (2026), hướng người tiêu dùng, Pro bán đứt không hoàn tiền nên ít rủi ro đảo hoa hồng. Sản phẩm có 2 chương trình: (1) Refer a Friend tại incomerefinery.com/refer/: $10/lượt mua, người mua giảm $10, không xét duyệt, không cookie, trả PayPal tuần đầu tháng sau, không ngưỡng rút, nhưng tự nhận là "refer-a-friend, not an influencer partnership"; (2) affiliate hub Lemon Squeezy (link chính em ghi vào lịch sử: https://incomerefinery.lemonsqueezy.com/affiliates): tới $9.80/sale, ngưỡng rút $10, trả NET30, phí rút 1%, tracking đang chạy trên trang /pro nhưng site chính không đặt link tới hub.
+<b>Rhea Charts (rheacharts.com)</b>
+• Tính năng: Biểu đồ orderflow cho trader futures CME: footprint, heatmap sổ lệnh, MBO, GEX, replay tick, journal tự động
+• Giá bán: $59/tháng; $159/quý; $564/năm (chưa gồm data feed) (chính chủ)
+• Hoa hồng affiliate: 25% recurring trọn đời (mức tối đa "up to 25%") (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký)
+• Năm ra đời: 2026
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
 
-Rủi ro: Lemon Squeezy đã ngừng nhận đăng ký mới và sẽ đóng 31/3/2027, nên có thể không vào được hub, và dù vào được thì chương trình chỉ chạy tới ngày đó; khi đó chỉ còn Refer a Friend. Sản phẩm do một người làm (Darren C.), chưa có traffic công khai, theo Indie Hackers 06/2026 thì chưa có doanh thu. Pháp lý: nộp W-9 (người ngoài Mỹ có thể cần W-8BEN), tuân thủ CAN-SPAM, công bố quan hệ affiliate theo FTC, không trình bày công cụ như tư vấn tài chính hay hứa hẹn thu nhập, Marketing Efforts cần Lemon Squeezy duyệt trước; cấm tự mua bằng mã của mình, cấm bán/chuyển nhượng mã.
+Thiếu Google Ads và Cookie: điều khoản chỉ đưa sau khi duyệt, anh nộp đơn ở rheacharts.com/partnership và hỏi luôn về brand bidding, cookie, bậc hoa hồng. Pháp nhân Rhea Charts s.r.o. (Séc), có hợp tác dxFeed; vừa đổi tên từ XF Charts (11/2026) nên từ khóa còn ít lượt tìm.
+
+<b>Akinda (akinda.io)</b>
+• Tính năng: Sàng lọc cổ phiếu/ETF halal theo Shariah, danh mục mẫu, AI phân tích, tính zakat, cho nhà đầu tư Hồi giáo
+• Giá bán: Free screener; Standard $7/tháng; Premium $9/tháng; Investor $20/tháng (nguồn phụ)
+• Hoa hồng affiliate: 15% một lần (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 04/2025
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
+
+Thiếu Google Ads và Cookie: referral tự host, không có terms riêng, anh hỏi Akinda trước khi chạy ads. Hoa hồng thấp (gói năm $180 ra $27/khách), chưa rõ có tính lần gia hạn không. Terms loại trừ Cuba, Iran, Triều Tiên, Nga, Syria, Venezuela (site có bản tiếng Nga nhưng Nga bị loại), nên không target các nước này.
+
+Lưu ý pháp lý chung: Google Ads dịch vụ tài chính yêu cầu xác minh/giấy phép ở một số nước (vd Anh cần FCA), affiliate không có giấy phép thì tránh các nước đó. Options (Remora) và futures (Rhea) là phái sinh rủi ro cao: landing page phải có disclaimer rủi ro, quảng cáo không hứa lợi nhuận hay win rate, không ngụ ý tư vấn đầu tư.
 
 Bị loại (21):
-Không mới: KardoAI (kardo.ai, 2024), Pie Tax (pie.tax, 2023), OptionStrat (optionstrat.com, 2020), Snoop (snoop.app, 2018), Young Platform (youngplatform.com, thương hiệu cũ), Cushion (cushion.ai, 2017, chương trình đã đóng).
-Không có affiliate: Matana Labs (matanalabs.com), Hisably (hisably.purnimai.com), Snappi (snappibank.com), RewardPoints.Club (rewardpoints.club).
-Không phải mô hình affiliate: iPredicta (ipredicta.com, bản thân là site so sánh ăn hoa hồng).
-B2B, không hợp: FinCENShield (fincenshield.com), Finfare Money (chưa rõ domain).
-Thiếu dữ liệu: BullPen Invest (bullpeninvest.com, 429), FreelanceBooks (yourfreelancebooks.com, SPA), PurelyInvoices (purelyinvoices.com, 502), Stand (stand.trade, SPA, prediction market bị Google Ads hạn chế), MFT Prop (mftprop.com, 502), Tiger Circle và Bytepe (không có website).
-Thiếu bằng chứng tin cậy: VANTIR (vantir.com, nhiều tố cáo không trả tiền trên Trustpilot).
+Cấm bid thương hiệu: NetWorth+ (getnetworthplus.com, "Do not bid on the NetWorth+ name in paid search"), Tyche Trades (tychetrades.com, cấm bid "Tyche Trades", chỉ US/CA, rủi ro cao), WSDT (wsdt.com, cấm cả Google Ads).
+Không mới: XBTFX (xbtfx.com, 2019).
+Không phải mô hình affiliate: Mary &amp; Pip (chỉ tặng quà), QuantWheel (trả credit), Sum (sum.sg, phí cố định/video), FXfolder (chỉ cho mentor).
+Không áp dụng: Ourmonee (B2B Nigeria, PR trả tiền).
+Không có affiliate: Chest (joinchest.com), Wallace Finance, TradersIQ, PerformanceLens, Trackfirm.
+Thiếu dữ liệu: MoneyAngel, Ghost Prop (site chặn), Profinance AI, BeeMint, TraderTrak (không rõ domain).
+Trùng đã xét nhưng có thông tin mới: CreditRefresh (creditrefresh.ai) nay đã mở affiliate $25/khách + $10/tháng, nhưng Google Ads hạn chế credit repair ở Mỹ; TIC (ticai.io) nay có affiliate 30% recurring, ngày ra mắt vẫn chưa xác minh. Anh muốn xét lại thì báo em.
 
-Em đã lưu đủ 22 dòng vào reported_programs__tai-chinh-doi.md.
+Em đã lưu đủ 24 dòng vào reported_programs__tai-chinh-doi.md.
