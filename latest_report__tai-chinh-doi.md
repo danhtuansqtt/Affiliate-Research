@@ -1,27 +1,51 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 17/12/2026. Em rà WebSearch nhiều ngôn ngữ (EN, VI, NL, DE, ES, PL), Product Hunt và các thư mục FlexOffers, Daisycon, Partnero, bỏ qua khoảng 45 domain đã xét, còn 36 ứng viên mới: đào sâu 4, chọn 1, loại 35. Thư mục affiliate gần như đã quét hết ở các lượt trước nên hôm nay ít ứng viên đạt.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 18/12/2026. Em rà danh mục Finance &amp; Insurance của Affilitizer (45 trang, lọc ngày đăng ký domain), Awin, Dub/Partnero/Affonso và WebSearch nhiều ngôn ngữ, bỏ qua hơn 150 domain đã xét, còn 21 ứng viên mới: đào sâu 7, chọn 3, loại 18. Cả 3 chương trình được chọn đạt 4/6, vừa đủ ngưỡng: Google Ads và Cookie chỉ đọc được sau khi đăng nhập Adtraction.
 
-<b>MyTradersEdge (mytradersedge.com)</b>
-• Tính năng: Nhật ký giao dịch có AI coach cho trader futures/prop firm: nhập CSV, dashboard P&amp;L, phân tích hành vi, theo dõi đánh giá prop firm
-• Giá bán: Trial 7 ngày; Monthly $39/tháng; Annual $390/năm (chính chủ)
-• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2026
-• Cookie: 30 ngày (chính chủ)
-• Độ đầy đủ: 5/6
+<b>Bankscore (bankscore.no)</b>
+• Tính năng: Công cụ miễn phí đăng nhập BankID xem điểm tín dụng, tổng nợ, định giá nhà, tiềm năng tiết kiệm, cho người Na Uy
+• Giá bán: Miễn phí cho người dùng (chính chủ)
+• Hoa hồng affiliate: NOK 200/khách (lead) (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Adtraction)
+• Năm ra đời: 05/2026
+• Cookie: chỉ xem sau khi đăng ký (Adtraction)
+• Độ đầy đủ: 4/6
 
-Thiếu Google Ads: /partner và /terms không có câu nào về PPC hay brand bidding, anh nên ghi "Google Ads search" vào ô "How do you plan to promote" trong form /partner và xin chủ chương trình xác nhận bằng văn bản trước khi bid tên "MyTradersEdge". Em chọn vì sản phẩm rất mới (domain 04/2026), hoa hồng 30% suốt 12 tháng không giới hạn, trả ngày 1 hằng tháng qua PayPal/Wise, ngưỡng rút $50; cần duyệt hồ sơ. Cookie 30 ngày em đọc từ mã nguồn trang (lưu bằng localStorage). Rủi ro: chương trình tự host nên tracking phụ thuộc hãng, không nêu pháp nhân. Khi chạy ads anh tránh từ khóa và mẫu quảng cáo về forex/CFD, tập trung "trading journal"; landing page ghi rõ không phải tư vấn tài chính, chỉ cho người 18+, không hứa lợi nhuận hay tỷ lệ pass prop firm, tuân thủ chính sách Financial services của Google.
+Sambla Group ra mắt 21/05/2026, chương trình Adtraction NO mở 12/2026; chưa rõ NOK 200 là CPL hay CPA. Pháp lý Na Uy: quảng cáo vay phải kèm ví dụ effektiv rente và tổng chi phí, không nhấn mạnh vay dễ/nhanh; Adtraction từ chối publisher vi phạm quy định tiếp thị tín dụng.
 
-Bị loại sau khi đào sâu (3):
-<b>Tradonite (tradonite.com)</b>: cấm bid thương hiệu, điều khoản affiliate cấm "Tradonite brand trademarked terms in paid ads without permission"; hoa hồng lại thấp (10% recurring, cookie 30 ngày, ngưỡng rút $200).
-<b>UpToMore (uptomore.com)</b>: không mới, hãng ghi hoạt động tại Hà Lan từ cuối 2024; hôm nay site lỗi 522 và trang chiến dịch Daisycon trả 404; Daisycon cấm brand bidding; khoản €25 là thưởng cho khách chứ không cho publisher.
-<b>Snappy Gold (snappy.gold)</b>: cấm bid thương hiệu và direct linking theo điều khoản chung FlexOffers. Kèm dấu hiệu đáng ngờ: băng "appraisal trực tiếp" là danh sách tĩnh lặp lại, nhãn "A+ BBB" không xác minh được, pháp nhân DW5 LLC khác đầu mối Florida Gold Traders trong thông cáo.
+<b>Elekti (elekti.fi)</b>
+• Tính năng: So sánh khoản vay tiêu dùng và gộp nợ, một hồ sơ nhận đề nghị từ 13 ngân hàng, cho người vay ở Phần Lan
+• Giá bán: Miễn phí cho người vay (chính chủ)
+• Hoa hồng affiliate: 2.7% một lần (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Adtraction)
+• Năm ra đời: 03/2025
+• Cookie: chỉ xem sau khi đăng ký (Adtraction)
+• Độ đầy đủ: 4/6
 
-Loại từ vòng scout (32):
-Cấm bid thương hiệu: TradingSFX (tradingsfx.com).
-Không có affiliate: Silo Journal, ReziFX, TradeReality, The Firm, Tradebuddi, FyndrWealth.
-Không phải mô hình affiliate: TradeTally (mã nguồn mở).
-Thiếu dữ liệu: TrackEdge, SPS Revenue Recovery, Divent, Traddoo.
-Không mới: EA Analyzer, Forex Trendsetter, WealthBee, Koena Journal, Tradiry, Scorector, WalletHub, SoFi, Monarch Money, Credit Repair Associates, 50kloans, Walbi, WunderTrading, Kashmi, FatakPay, Moneyview, MaxLend, Loan Hub.
-Không áp dụng (B2B): Bizcap, Faktura.pl.
+Elekti Oy đăng ký trung gian tín dụng với Finanssivalvonta; 2.7% nhiều khả năng tính trên khoản vay giải ngân, chưa xác minh. Rủi ro: Terms ghi lãi tới khoảng 20%, vượt trần 15% của Phần Lan, anh đừng dùng con số này; quảng cáo phải nêu ví dụ todellinen vuosikorko (KSL ch.7).
 
-Em đã lưu đủ 36 dòng vào reported_programs__tai-chinh-doi.md.
+<b>Credanta (credanta.com)</b>
+• Tính năng: Lead-gen so sánh khoản vay cá nhân, form ngắn rồi chuyển tới đối tác cho vay, ở NL, ES và 15 nước khác
+• Giá bán: Miễn phí cho người dùng (chính chủ)
+• Hoa hồng affiliate: €10/khách (lead, Credanta NL) (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Adtraction)
+• Năm ra đời: 06/2025
+• Cookie: chỉ xem sau khi đăng ký (Adtraction)
+• Độ đầy đủ: 4/6
+
+Rủi ro Hà Lan: Credanta không công bố số giấy phép AFM/KvK dù môi giới tín dụng cần giấy phép AFM, và blog nhắm "zonder BKR toetsing", "snel geld lenen"; anh tránh các thông điệp này, mọi quảng cáo phải có câu "Let op! Geld lenen kost geld".
+
+Việc anh cần làm với cả 3: đăng ký Adtraction (link trong Sheet), đọc mô tả từng chương trình xem có cấm bid tên thương hiệu không và cookie bao nhiêu ngày rồi mới chi tiền ads. Cả 3 là khoản vay nên chịu chính sách Financial services của Google Ads: landing phải nêu APR, kỳ hạn, giấy phép, và có thể phải xác minh nhà quảng cáo tài chính.
+
+Loại sau khi đào sâu (4):
+<b>EvriLend (evrilend.com)</b>: cấm bid thương hiệu theo điều khoản chung FlexOffers mục 4.9 (tin cậy trung bình, chưa đọc điều khoản riêng).
+<b>AutoCoin (autocoin.ai)</b>: Cuelinks ghi cấm PPC/Google Ads, chỉ US. Kèm dấu hiệu lừa đảo: pháp nhân mâu thuẫn BVI/Delaware, công ty giữ USDC của khách, ăn chia 30% lợi nhuận, partner kiểu MLM, đòn bẩy 3x.
+<b>zagg.money</b>: không mới, là app Rio UPI đổi tên (ra mắt 18/11/2024).
+<b>Bull Topa+ (bullcredtech.com)</b>: thiếu dữ liệu, không có hoa hồng công khai, điều khoản sau đăng nhập dgmax; đáng xem lại sau khi đăng ký dgmax.
+
+Loại từ vòng scout (14):
+Cấm bid thương hiệu: Times Future.
+Chỉ có referral: Ulys.
+Thiếu dữ liệu: Budget Bae, QuoteCompareNow.
+Không phải tài chính: Balance Recovery, Wingman Wallet, Paylow, Rewards Kingdom.
+Không mới: Inbox Pays, Coinlooting, Okida, Kredittkorttest, Goldie, Is My Bill Fair.
+
+Em đã lưu đủ 21 dòng vào reported_programs__tai-chinh-doi.md.
