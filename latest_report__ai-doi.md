@@ -1,47 +1,36 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 18/12/2026: em quét khoảng 2.415 domain mới, xét kỹ 74 sản phẩm AI mới có trang affiliate: 7 chương trình đạt (gửi chi tiết 3 cái tốt nhất), loại 50, để dành 12 cho lần sau.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 19/12/2026: em rà 63 domain mới (Product Hunt 08–18/12, Open Launch, Dub, thư mục Affonso), giữ 10 để đào sâu, chọn 2 chương trình dưới đây. Cả 2 chạy trên Affonso, nơi mọi chương trình đều mang cờ mặc định "Restricted: Brand Bidding", nên Google Ads em để Chưa xác minh: anh chỉ nên bid từ khóa không chứa tên thương hiệu cho tới khi đọc được quy định trong dashboard.
 
-<b>Adwize (adwize.ai)</b>
-• Tính năng: Agent AI tạo, chạy, tối ưu và báo cáo chiến dịch quảng cáo Meta từ một prompt, cho chủ shop, marketer, agency
-• Giá bán: Start €49/tháng; Pro €89/tháng; Ultra €159/tháng (chính chủ)
-• Hoa hồng affiliate: 40% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Tolt: https://adwize.tolt.io)
-• Năm ra đời: 06/2026 (nguồn phụ)
-• Cookie: 90 ngày (chính chủ)
-• Độ đầy đủ: 5/6
-
-Hoa hồng trọn đời cao nhất lượt này, vào Tolt không cần duyệt, rút từ $50 qua PayPal/Wise/crypto trong 15 ngày. Giá lệch theo nước: bảng giá em mở được là bản EU (€49/€89/€159), còn metadata của chính trang ghi giá Mỹ Starter $99/tháng, Growth $339/tháng. Thiếu Google Ads: site không có điều khoản affiliate, anh đăng ký Tolt rồi đọc mục terms trong cổng trước khi bid brand.
-
-<b>Rocketito (rocketito.com)</b>
-• Tính năng: Agent SEO tự viết, đăng 31 bài/tháng và theo dõi mức được ChatGPT/Perplexity/Gemini nhắc tới, cho doanh nghiệp địa phương và SMB
-• Giá bán: Trial 3 ngày miễn phí; Monthly $79/tháng; Annual $47/tháng (chính chủ)
-• Hoa hồng affiliate: 25% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; đã đọc /affiliate-program, FAQ, /terms)
-• Năm ra đời: 03/2026 (chính chủ)
+<b>Lejr (lejr.app)</b>
+• Tính năng: Kế toán kép cho doanh nghiệp nhỏ và freelancer, ra lệnh bằng câu cho trợ lý AI, có bank feed, hóa đơn, báo cáo
+• Giá bán: Trial 30 ngày miễn phí; gói duy nhất $30/tháng (3 user); thêm user $10/tháng (chính chủ)
+• Hoa hồng affiliate: 30% recurring 24 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; /affiliates và /legal/terms không nhắc paid ads)
+• Năm ra đời: 04/2026 (domain đăng ký 22/04/2026)
 • Cookie: 60 ngày (chính chủ)
 • Độ đầy đủ: 5/6
 
-Hoa hồng lên 30% từ khách thứ 5 và 35% từ khách thứ 15, duyệt tự động, trả hằng tháng qua PayPal/chuyển khoản từ $50. Thiếu Google Ads: chương trình in-house, không có điều khoản affiliate riêng, FAQ chỉ ghi "Any channel where you can share a link works"; anh email hỏi trước khi bid tên.
+Tự duyệt, rút từ $50 qua ACH/PayPal, mỗi khách mang về tối thiểu $216 hoa hồng. Thiếu Google Ads: anh đăng ký https://lejr.affonso.io rồi đọc dashboard hoặc email hỏi Lejr trước khi bid tên; trong lúc đó chỉ chạy từ khóa chung kiểu "AI bookkeeping software".
 
-<b>AppGrowKit (appgrowkit.com)</b>
-• Tính năng: AI tạo ảnh chụp màn hình App Store, nghiên cứu từ khóa ASO, theo dõi thứ hạng, cho indie developer và studio nhỏ
-• Giá bán: Starter $9/tháng; Pro $19/tháng (trial 3 ngày); Growth $39/tháng (chính chủ)
-• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Affonso: https://appgrowkit.affonso.io)
-• Năm ra đời: 05/2026 (nguồn phụ)
-• Cookie: 30 ngày (chính chủ)
+<b>Narrareach (narrareach.com)</b>
+• Tính năng: AI viết theo giọng người dùng và lên lịch đăng bài cho Substack, Medium, LinkedIn, X, WordPress, Ghost, cho người viết newsletter
+• Giá bán: Trial 7 ngày; Audience Builder $19.99/tháng; Revenue Writer $39/tháng; Full Agentic Mode $89/tháng (chính chủ)
+• Hoa hồng affiliate: 40% recurring trọn đời (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; site không có trang affiliate công khai, /terms không nhắc)
+• Năm ra đời: 10/2025 (chính chủ)
+• Cookie: 30 ngày (mạng affiliate)
 • Độ đầy đủ: 5/6
 
-Trước tên là Ryplix Studio, đổi domain 06/2026. Có duyệt hồ sơ, trả hằng tháng từ $25 sau 30 ngày giữ, không tính khách free/trial. Thiếu Google Ads: Affonso có mục Restrictions (Paid Search, Brand Bidding) nhưng chỉ hiện sau khi đăng nhập, anh đăng ký rồi xem tab đó.
+Hoa hồng trọn đời cao nhất lượt này, trang chủ cũng ghi "Earn 40% as an affiliate"; giữ 30 ngày, rút từ $8 qua PayPal/Wise/wire, trang chủ ghi 2,478+ users. Thiếu Google Ads: anh đăng ký https://narrareach.affonso.io rồi đọc dashboard hoặc hỏi founder; tạm thời chỉ bid từ khóa không chứa "Narrareach".
 
-Đạt nhưng không gửi chi tiết: <b>VoiceMoat</b> (20% 12 tháng, cookie 30 ngày, hạng thấp hơn); <b>Bolqan</b> (50% chỉ lần đầu, sản phẩm đăng clip hàng loạt); <b>theStacc</b> (ToS cấm dùng tên theStacc trong marketing nếu chưa có văn bản cho phép); <b>OpenScout</b> (thực tế 40% năm đầu rồi 15% trọn đời, không phải 60%; đăng bài từ tài khoản Reddit "nuôi sẵn", rủi ro chính sách Google).
+Chưa chọn lượt này (đã lưu, chưa loại hẳn): Glasstone (30%, thời hạn chỉ xem sau khi đăng ký), Emberu (30%, tương tự), Judiie AI (thị trường Úc), AhaMuse (10%).
 
-Bị loại:
-- <b>InterviewAce</b>: cho chạy search ads nhưng tự quảng bá "invisible to your interviewer", rủi ro cao chính sách Google Ads về hành vi gian lận
-- Cấm bid thương hiệu/PPC: AgentReel, SocialDesk, LATW, Plot Party, SerpX, SVGMaker, Wisprs, TrendsFox, Clipy, Pepys, RewriteAI, Exemplary AI, EverXCloud, AdGateScore, Kitaphone, Tidy My Mac
-- Không đủ mới: Auto Poster AI, DimeADozen, Arvow, Botconsole, Changeflow, Vizard, Pixelcut, Photoroom
-- Không có chương trình affiliate: Mogul, BrandBird (đã đóng), codeyy, NexiaTools, CourtRules, PODVerdict, easyopti
-- Không phải công cụ AI: Copper Supply, Polish Perfect, SuperFast, NotchOwl, Brandzy, GroupBlaster, GeckoStats, GoAnyAPI, Posting Dude, FeatureShark, Stylokit, Propal
-- Không phù hợp Google Ads: SeedVideo (dùng tên Seedance), Signal Bots, DeepSwapFace, FitPlanPro
-- Thiếu dữ liệu/ngày ra mắt: AFF AI, Glitter AI
+Loại:
+- Cấm bid thương hiệu: Cutscript (trang /earn-money ghi "Do not bid on “Cutscript” or misspellings of it in paid search."), ShootEngineAI (chủ chương trình tự chỉnh cài đặt Affonso, chỉ giữ Brand Bidding ở mục hạn chế), Vocci, Sonura, Makelead, Build &amp; Operate, FluxNote
+- Trùng lịch sử, đã loại trước đây vì cấm bid thương hiệu: BSV, Flux Render, Dadan
+- Trùng lịch sử, từng loại chỉ vì cờ mặc định Brand Bidding của Affonso: Otorank (20% trọn đời, quy định paid-ad chỉ có trong dashboard), UNFOLD ($35/gói năm). Anh muốn xét lại nhóm này thì báo em.
+- Không phải mô hình affiliate: Tickabee, Magic Patterns, SparrowCRM, Gleap
+- Chưa ra mắt: The Tone; không hợp Google Ads: Thomas Market Alerts (tín hiệu trading); chưa rõ ngày ra mắt: LoveGifts
+- Không có chương trình affiliate: 36 sản phẩm (Lenz, Vevos, Mina, Kea, Weaver…)
+- Không phải công cụ AI: Cra, Texthyper
 
-Em đã lưu lịch sử 57 ứng viên vào reported_programs__ai-doi.md.
+Em đã lưu lịch sử 63 ứng viên vào reported_programs__ai-doi.md.
