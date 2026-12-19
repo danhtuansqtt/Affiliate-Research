@@ -1,51 +1,22 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 18/12/2026. Em rà danh mục Finance &amp; Insurance của Affilitizer (45 trang, lọc ngày đăng ký domain), Awin, Dub/Partnero/Affonso và WebSearch nhiều ngôn ngữ, bỏ qua hơn 150 domain đã xét, còn 21 ứng viên mới: đào sâu 7, chọn 3, loại 18. Cả 3 chương trình được chọn đạt 4/6, vừa đủ ngưỡng: Google Ads và Cookie chỉ đọc được sau khi đăng nhập Adtraction.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 19/12/2026. Hôm nay không có chương trình nào đạt. Em rà Affilitizer (Finance &amp; Insurance, 45 program live năm 2026 trên LeadGid, Paysale, Adtraction, FlexOffers, Rakuten), Awin (merchant ID 131800–133600), Daisycon (2.297 program có ngày bắt đầu), Dub mục Finance và WebSearch tiếng Anh, Việt, Tây Ban Nha. Được 57 ứng viên: giữ 1 để đào sâu rồi cũng loại, loại 56 ngay từ vòng scout.
 
-<b>Bankscore (bankscore.no)</b>
-• Tính năng: Công cụ miễn phí đăng nhập BankID xem điểm tín dụng, tổng nợ, định giá nhà, tiềm năng tiết kiệm, cho người Na Uy
-• Giá bán: Miễn phí cho người dùng (chính chủ)
-• Hoa hồng affiliate: NOK 200/khách (lead) (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Adtraction)
-• Năm ra đời: 05/2026
-• Cookie: chỉ xem sau khi đăng ký (Adtraction)
-• Độ đầy đủ: 4/6
+<b>CashMASTERI Loans US (cashmasteri.com)</b>: loại sau khi đào sâu. Lead-gen khoản vay cá nhân ở Mỹ (trừ NY), độc quyền trên Paysale, 80% RevShare, domain đăng ký 07/2026. Lý do loại:
+• Không công bố pháp nhân, địa chỉ hay giấy phép, chỉ có email liên hệ.
+• Funnel còn sót câu nháp của template: "Verify lender-network relationships, eligibility, advertised APR… before publishing".
+• Danh sách đối tác gồm các bên cho vay payday và tribal (Advance America, CashNetUSA, Spotloan…); Terms có mục Tribal Lender Disclosure.
+• Ví dụ APR tính sai: trang ghi $180.17/tháng cho khoản $5,000, 36 tháng, 19.9%, tính đúng là $185.56.
+• Trang Rates &amp; Fees ghi kỳ hạn từ 60 ngày, dưới ngưỡng 61 ngày của Google; landing lại ghi tối thiểu 91 ngày, tự mâu thuẫn.
+• Chưa xác minh được offer 13886 có cho traffic Search/PPC không. Hai offer anh em cùng đợt trên Paysale (Authorityloan, ProvideLoan) chỉ cho Email.
 
-Sambla Group ra mắt 21/05/2026, chương trình Adtraction NO mở 12/2026; chưa rõ NOK 200 là CPL hay CPA. Pháp lý Na Uy: quảng cáo vay phải kèm ví dụ effektiv rente và tổng chi phí, không nhấn mạnh vay dễ/nhanh; Adtraction từ chối publisher vi phạm quy định tiếp thị tín dụng.
+Loại từ vòng scout (56):
+Payday, kỳ hạn ≤60 ngày, Google Ads cấm (4): <b>AskWhaley Loans (askwhaleyloans.com)</b>, Blink Finance ZA, Southern Finance ZA, Finpug VN.
+Thị trường Nga, Google Ads không phục vụ từ 03/2022 (9): Займ завод, Микро Кредит, ВБ Банк, ПСБ, Cashiro, Деньги Сразу, Лотос Мани, GreenMoney, СКБ.
+Không xác minh được ngày ra mắt (6): Finance 27, Finpug MY, Zaim-kz, Viva Credit RO, Finpay MX, Let's Invest. Không tra được RDAP .co.za/.my/.kz/.ro/.mx/.eu, trang chỉ ghi "© 2026".
+Không mới, sản phẩm có từ trước 2025 (28): gồm Authorityloan, ProvideLoan, Heart Paydays, CashUSA, BadCreditLoans, 5kFunds, Red Arrow Loans, IRA Financial, Oversluiten.nl, Santander MX, Lendio MX, Crezu PE, LeLynx, Banc Sabadell, SteuerGo, Lohnsteuer kompakt và 12 domain khác.
+Không phù hợp (6): Lotteria Italia (xổ số), Agg Market và PredictBay (prediction market crypto, chỉ có referral người dùng), Orus (bảo hiểm B2B), Columnam (app tập trung, không phải tài chính), Masteri Insurance (advertorial chỉ dùng làm host cho funnel CashMASTERI).
+Không có chương trình affiliate (1): <b>Boost Money (boostmoney.com)</b> của Upgrade, ra mắt 03/2026. Sản phẩm mới, đáng xét lại khi có affiliate.
+Trùng (2): Kredanta (kredanta.de), đã xét ngày 20/10/2026; NAGA (naga.com), đã xét ngày 21/11/2026.
 
-<b>Elekti (elekti.fi)</b>
-• Tính năng: So sánh khoản vay tiêu dùng và gộp nợ, một hồ sơ nhận đề nghị từ 13 ngân hàng, cho người vay ở Phần Lan
-• Giá bán: Miễn phí cho người vay (chính chủ)
-• Hoa hồng affiliate: 2.7% một lần (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Adtraction)
-• Năm ra đời: 03/2025
-• Cookie: chỉ xem sau khi đăng ký (Adtraction)
-• Độ đầy đủ: 4/6
+Lưu ý pháp lý cho nhóm khoản vay: ở Mỹ, Google chỉ cho quảng cáo khoản vay cá nhân có APR dưới 36% và kỳ hạn từ 61 ngày. Trang đích phải nêu kỳ hạn tối thiểu và tối đa, APR tối đa và ví dụ tổng chi phí khoản vay, và người chạy ads phải qua xác minh dịch vụ tài chính của Google. Các site lead-gen thu SSN và số tài khoản ngân hàng, hoặc chuyển hồ sơ cho bên cho vay tribal, có rủi ro pháp lý (luật lãi suất từng bang, TCPA) rơi cả lên người dẫn traffic. Anh nên tránh loại offer này kể cả khi hoa hồng cao.
 
-Elekti Oy đăng ký trung gian tín dụng với Finanssivalvonta; 2.7% nhiều khả năng tính trên khoản vay giải ngân, chưa xác minh. Rủi ro: Terms ghi lãi tới khoảng 20%, vượt trần 15% của Phần Lan, anh đừng dùng con số này; quảng cáo phải nêu ví dụ todellinen vuosikorko (KSL ch.7).
-
-<b>Credanta (credanta.com)</b>
-• Tính năng: Lead-gen so sánh khoản vay cá nhân, form ngắn rồi chuyển tới đối tác cho vay, ở NL, ES và 15 nước khác
-• Giá bán: Miễn phí cho người dùng (chính chủ)
-• Hoa hồng affiliate: €10/khách (lead, Credanta NL) (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Adtraction)
-• Năm ra đời: 06/2025
-• Cookie: chỉ xem sau khi đăng ký (Adtraction)
-• Độ đầy đủ: 4/6
-
-Rủi ro Hà Lan: Credanta không công bố số giấy phép AFM/KvK dù môi giới tín dụng cần giấy phép AFM, và blog nhắm "zonder BKR toetsing", "snel geld lenen"; anh tránh các thông điệp này, mọi quảng cáo phải có câu "Let op! Geld lenen kost geld".
-
-Việc anh cần làm với cả 3: đăng ký Adtraction (link trong Sheet), đọc mô tả từng chương trình xem có cấm bid tên thương hiệu không và cookie bao nhiêu ngày rồi mới chi tiền ads. Cả 3 là khoản vay nên chịu chính sách Financial services của Google Ads: landing phải nêu APR, kỳ hạn, giấy phép, và có thể phải xác minh nhà quảng cáo tài chính.
-
-Loại sau khi đào sâu (4):
-<b>EvriLend (evrilend.com)</b>: cấm bid thương hiệu theo điều khoản chung FlexOffers mục 4.9 (tin cậy trung bình, chưa đọc điều khoản riêng).
-<b>AutoCoin (autocoin.ai)</b>: Cuelinks ghi cấm PPC/Google Ads, chỉ US. Kèm dấu hiệu lừa đảo: pháp nhân mâu thuẫn BVI/Delaware, công ty giữ USDC của khách, ăn chia 30% lợi nhuận, partner kiểu MLM, đòn bẩy 3x.
-<b>zagg.money</b>: không mới, là app Rio UPI đổi tên (ra mắt 18/11/2024).
-<b>Bull Topa+ (bullcredtech.com)</b>: thiếu dữ liệu, không có hoa hồng công khai, điều khoản sau đăng nhập dgmax; đáng xem lại sau khi đăng ký dgmax.
-
-Loại từ vòng scout (14):
-Cấm bid thương hiệu: Times Future.
-Chỉ có referral: Ulys.
-Thiếu dữ liệu: Budget Bae, QuoteCompareNow.
-Không phải tài chính: Balance Recovery, Wingman Wallet, Paylow, Rewards Kingdom.
-Không mới: Inbox Pays, Coinlooting, Okida, Kredittkorttest, Goldie, Is My Bill Fair.
-
-Em đã lưu đủ 21 dòng vào reported_programs__tai-chinh-doi.md.
+Em đã lưu đủ 57 dòng vào reported_programs__tai-chinh-doi.md.
