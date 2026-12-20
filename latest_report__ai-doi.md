@@ -1,36 +1,23 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 19/12/2026: em rà 63 domain mới (Product Hunt 08–18/12, Open Launch, Dub, thư mục Affonso), giữ 10 để đào sâu, chọn 2 chương trình dưới đây. Cả 2 chạy trên Affonso, nơi mọi chương trình đều mang cờ mặc định "Restricted: Brand Bidding", nên Google Ads em để Chưa xác minh: anh chỉ nên bid từ khóa không chứa tên thương hiệu cho tới khi đọc được quy định trong dashboard.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 20/12/2026: lượt này không có chương trình nào đạt. Em rà 32 domain mới (khoảng 90 domain khác từ cùng nguồn đã có trong lịch sử nên bỏ qua), không ứng viên nào đủ cả 3 điều kiện: ra mắt từ 1/1/2025, có affiliate công khai, không cấm quảng cáo trả phí.
 
-<b>Lejr (lejr.app)</b>
-• Tính năng: Kế toán kép cho doanh nghiệp nhỏ và freelancer, ra lệnh bằng câu cho trợ lý AI, có bank feed, hóa đơn, báo cáo
-• Giá bán: Trial 30 ngày miễn phí; gói duy nhất $30/tháng (3 user); thêm user $10/tháng (chính chủ)
-• Hoa hồng affiliate: 30% recurring 24 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; /affiliates và /legal/terms không nhắc paid ads)
-• Năm ra đời: 04/2026 (domain đăng ký 22/04/2026)
-• Cookie: 60 ngày (chính chủ)
-• Độ đầy đủ: 5/6
+Các hướng em đã tìm: Product Hunt daily 14–19/12 và weekly 51, Open Launch (hôm nay, hôm qua, tốt nhất tháng), thư mục Affonso, zplatform.ai, frankx.ai, Tapfiliate (AI agent), PartnerStack AI 2026, danh sách AEO của getairefs, và WebSearch các trang affiliate chạy trên Tolt/Dub/Rewardful. Sản phẩm mới trên Product Hunt tháng 12 gần như đều chưa có affiliate; còn các chương trình affiliate công khai trong thư mục thì thuộc sản phẩm ra mắt trước 2025 hoặc đã có trong lịch sử.
 
-Tự duyệt, rút từ $50 qua ACH/PayPal, mỗi khách mang về tối thiểu $216 hoa hồng. Thiếu Google Ads: anh đăng ký https://lejr.affonso.io rồi đọc dashboard hoặc email hỏi Lejr trước khi bid tên; trong lúc đó chỉ chạy từ khóa chung kiểu "AI bookkeeping software".
+Ứng viên em đào sâu:
+- <b>OtterlyAI (otterly.ai)</b>: theo dõi hiển thị thương hiệu trên ChatGPT, Perplexity, Google AI Mode, hoa hồng 20% trong 12 tháng, nhưng FAQ trang otterly.ai/referral ghi "No, we do not allow to use any form of paid ads to generate leads", tức cấm mọi quảng cáo trả phí nên không chạy Google Ads được.
+- <b>Superlines (superlines.io)</b>: ra mắt Product Hunt từ 09/2022, công ty thành lập 2020, quá cũ.
+- <b>DFIRST (dfirst.ai)</b>: mới lên Product Hunt 14/12/2026 và trả 30%, nhưng AppSumo ghi công ty thành lập 2021, cùng thương hiệu và domain, nên loại vì không mới.
+- <b>Vidu AI (vidu.com)</b>: model video ra mắt 07/2024, chỉ có chương trình cho creator.
+- <b>Flipped.Chat (flipped.chat)</b>: tối đa 30% trọn đời, nhưng ra mắt Product Hunt 10/2024.
+- <b>ZeroTell (zerotell.com)</b>: bộ công cụ AI humanizer/detector, thành lập 10/2026 (trang About), cổng Tolt partners.zerotell.com trả 30% (6 tháng theo nguồn phụ), cookie 30 ngày. Loại vì ZeroTell không có điều khoản riêng nên áp điều khoản chung của Tolt, mục 4 cấm traffic từ quảng cáo trả phí (PPC, paid search). Độ tin cậy trung bình: nếu muốn chạy ads, anh hỏi support@zerotell.com xin xác nhận bằng văn bản trước.
+- <b>A2E (a2e.ai)</b>: video avatar AI, có trang a2e.ai/join-affiliate, nhưng chỉ một nguồn phụ ghi ra mắt 2023, chưa có nguồn chính thức.
+Nếu anh muốn, A2E có thể xét lại khi xác minh được năm ra mắt.
 
-<b>Narrareach (narrareach.com)</b>
-• Tính năng: AI viết theo giọng người dùng và lên lịch đăng bài cho Substack, Medium, LinkedIn, X, WordPress, Ghost, cho người viết newsletter
-• Giá bán: Trial 7 ngày; Audience Builder $19.99/tháng; Revenue Writer $39/tháng; Full Agentic Mode $89/tháng (chính chủ)
-• Hoa hồng affiliate: 40% recurring trọn đời (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố; site không có trang affiliate công khai, /terms không nhắc)
-• Năm ra đời: 10/2025 (chính chủ)
-• Cookie: 30 ngày (mạng affiliate)
-• Độ đầy đủ: 5/6
+Loại nhanh:
+- Ra mắt trước 2025: Mammouth AI (06/2024), CopyCopter (04/2024, chương trình affiliate đã đóng)
+- Chỉ có chương trình đối tác B2B/agency: QA.tech, Scrunch
+- Không có chương trình affiliate: 14 sản phẩm (Cognizo, own.page, Agentrail, Swytchcode, Helix GTM, Botato, PerfAI, Filament, Instinct, Lumier, Pixloo, MountChief, Seeddance, Same)
+- Thiếu dữ liệu: Mocha (proxy trả 502, không mở được site)
+- Không phải công cụ AI: polystatus.dev, Ginnel, VeoNano (domain nay là cửa hàng phụ kiện), Microcompany (gói 4 SaaS chung một chương trình)
+- Trùng lịch sử qua chuyển hướng: tiun.ai → tiun.io, freeapi.so → monid.ai (đã loại vì cấm bid thương hiệu)
 
-Hoa hồng trọn đời cao nhất lượt này, trang chủ cũng ghi "Earn 40% as an affiliate"; giữ 30 ngày, rút từ $8 qua PayPal/Wise/wire, trang chủ ghi 2,478+ users. Thiếu Google Ads: anh đăng ký https://narrareach.affonso.io rồi đọc dashboard hoặc hỏi founder; tạm thời chỉ bid từ khóa không chứa "Narrareach".
-
-Chưa chọn lượt này (đã lưu, chưa loại hẳn): Glasstone (30%, thời hạn chỉ xem sau khi đăng ký), Emberu (30%, tương tự), Judiie AI (thị trường Úc), AhaMuse (10%).
-
-Loại:
-- Cấm bid thương hiệu: Cutscript (trang /earn-money ghi "Do not bid on “Cutscript” or misspellings of it in paid search."), ShootEngineAI (chủ chương trình tự chỉnh cài đặt Affonso, chỉ giữ Brand Bidding ở mục hạn chế), Vocci, Sonura, Makelead, Build &amp; Operate, FluxNote
-- Trùng lịch sử, đã loại trước đây vì cấm bid thương hiệu: BSV, Flux Render, Dadan
-- Trùng lịch sử, từng loại chỉ vì cờ mặc định Brand Bidding của Affonso: Otorank (20% trọn đời, quy định paid-ad chỉ có trong dashboard), UNFOLD ($35/gói năm). Anh muốn xét lại nhóm này thì báo em.
-- Không phải mô hình affiliate: Tickabee, Magic Patterns, SparrowCRM, Gleap
-- Chưa ra mắt: The Tone; không hợp Google Ads: Thomas Market Alerts (tín hiệu trading); chưa rõ ngày ra mắt: LoveGifts
-- Không có chương trình affiliate: 36 sản phẩm (Lenz, Vevos, Mina, Kea, Weaver…)
-- Không phải công cụ AI: Cra, Texthyper
-
-Em đã lưu lịch sử 63 ứng viên vào reported_programs__ai-doi.md.
+Em đã lưu lịch sử 32 ứng viên vào reported_programs__ai-doi.md.
