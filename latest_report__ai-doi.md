@@ -1,47 +1,46 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 22/12/2026: lượt này có 3 chương trình đạt. Em xét 52 ứng viên mới: 8 đào sâu, 38 loại, 6 để dành lượt sau.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 23/12/2026: lượt này có 3 chương trình được chọn. Em xét 45 ứng viên: 8 đào sâu, 29 loại nhanh, 8 để dành lượt sau.
 
-<b>TurboPentest (turbopentest.com)</b>
-• Tính năng: AI agent cùng 14 công cụ bảo mật tự pentest website, API, cloud, trả báo cáo và thư chứng nhận, cho startup và SaaS
-• Giá bán: Audit-Ready $99/lần; Threat-Hunt $299/lần; Adversarial-Depth $699/lần; Monthly pentest $99/tháng
-• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (site chặn truy cập: 403)
-• Năm ra đời: 02/2026
-• Cookie: 60 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì giá trị đơn cao, nhận link ngay không cần duyệt, trả hằng tháng qua Wise, giữ 30 ngày, không có ngưỡng rút. Thiếu Google Ads: trang affiliate và ToS không có câu cấm, nhưng điều khoản riêng trên Rewardful chặn em. <b>Anh tự mở https://turbopentest.getrewardful.com/terms đọc trước khi chi tiền ads.</b>
-
-<b>AgentClara (agentclara.ai)</b>
-• Tính năng: Lễ tân AI trả lời điện thoại, SMS, WhatsApp, web chat 24/7 và đặt lịch cho doanh nghiệp dịch vụ nhỏ ở Anh
-• Giá bán: Starter £97/tháng; Growth £297/tháng; Scale £497/tháng
-• Hoa hồng affiliate: 20% recurring trọn đời, tăng tới 30% theo số khách trả tiền (chính chủ)
+<b>Magistry (magistry.io)</b>
+• Tính năng: AI agent vận hành cửa hàng Shopify: quảng cáo, chăm sóc khách, sản phẩm, theo dõi lợi nhuận, cho chủ shop và agency
+• Giá bán: Launch Free; Starter $99/tháng; Growth $249/tháng; Scale $499/tháng
+• Hoa hồng affiliate: 20% recurring 24 tháng, lên 25% từ 10 store trả phí (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2025
+• Năm ra đời: 06/2026
+• Cookie: 90 ngày
+• Độ đầy đủ: 5/6
+Em chọn vì giá cao, cookie dài, tự đăng ký không cần có store. Ngưỡng rút $50, giữ 30 ngày, trả qua PayPal, Wise hoặc bank; phải nộp mẫu thuế trước lần rút đầu. Thiếu Google Ads: em đọc hết điều khoản partner, không thấy câu nào về ads. <b>Chưa xác minh, anh tự đọc điều khoản</b> và hỏi hãng trước khi chi tiền; mẫu quảng cáo không được trông như của chính Magistry.
+
+<b>Mentiohunt (mentiohunt.com)</b>
+• Tính năng: AI agent tìm cơ hội backlink, tìm người liên hệ, gửi email outreach và follow-up, cho founder và agency nhỏ
+• Giá bán: Trial 7 ngày; Pro $49/tháng; Growth $99/tháng; Agency $119/tháng
+• Hoa hồng affiliate: 40% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 05/2026
 • Cookie: 30 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì hoa hồng trọn đời trên gói giá cao, ai cũng tham gia được. Thiếu Google Ads: anh hỏi hãng có cho chạy ads và bid tên thương hiệu không. Trả hằng tháng, giữ 30 ngày; em chưa thấy ngưỡng rút. Hai trang của hãng lệch nhau: trang giới thiệu ghi 20% và 30 ngày, trang đăng ký ghi 20-30% theo số khách, cộng 40% phí cài đặt, nhớ click 90 ngày; anh hỏi hãng xác nhận. Chỉ hợp chạy thị trường Anh.
+Em chọn vì hoa hồng cao nhất trong nhóm chọn. Thiếu Google Ads: <b>chưa xác minh, anh tự đọc điều khoản</b> và hỏi chủ chương trình trước. Rủi ro lớn: mạng Endorsely gắn cờ nghi gian lận cho mọi chuyển đổi từ quảng cáo trả phí, hoa hồng có thể bị từ chối. Sản phẩm còn nhỏ, mới 9 thuê bao (TrustMRR). Số cookie lấy từ cổng Endorsely; ngưỡng rút không công bố. Đến 06/01 hãng giảm 40% trong 3 tháng đầu (hoặc 50% khi trả năm), nên hoa hồng thời gian đầu thấp hơn.
 
-<b>Amarkos (amarkos.com)</b>
-• Tính năng: Đội AI agent làm backlink, mention, audit SEO và theo dõi thương hiệu trên ChatGPT, Gemini, Claude, Perplexity, cho founder và agency
-• Giá bán: Solo $79/tháng/site; Growth $149/tháng/site; Agency $119/tháng/site (từ 5 site)
-• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 11/2026
-• Cookie: 60 ngày
+<b>ManualFig AI (manualfig.ai)</b>
+• Tính năng: AI biến ảnh sản phẩm, ảnh chụp CAD thành hình minh họa hướng dẫn sử dụng, cho nhà sản xuất và người viết tài liệu
+• Giá bán: Free 20 credits; Starter $30/tháng; Pro $60/tháng; Business $120/tháng
+• Hoa hồng affiliate: 20% recurring gồm cả gia hạn (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký)
+• Năm ra đời: 05/2026
+• Cookie: 30 ngày
 • Độ đầy đủ: 5/6
-Thiếu Google Ads: anh khai rõ kế hoạch chạy ads trong đơn và hỏi luôn. Rủi ro: duyệt tay, chỉ tính khách trả tiền lần đầu sau khi anh được duyệt; chưa duyệt thì chỉ được tháng miễn phí, không có tiền. Nguồn phụ ghi công ty thành lập 2024, còn dấu vết nền tảng chỉ từ 11/2026, nên ngày ra mắt là em suy ra. Ngưỡng rút không công bố.
+Em chọn vì ngách hẹp, điều kiện trả rõ: ngưỡng $50, giữ 30 ngày, trả hằng tháng. Thiếu Google Ads: <b>chưa xác minh, anh tự đọc điều khoản</b> sau khi đăng ký tại https://manualfig.affonso.io/auth. Trang đang giảm 67% khi trả năm nên hoa hồng thực nhận có thể thấp hơn; changelog dừng từ 05/2026.
 
 Đào sâu nhưng không chọn:
-- <b>Vox (voxcharmai.com)</b>: loại, điều khoản affiliate chung của Freemius cấm bid từ khóa thương hiệu.
-- <b>Moventa (moventa.sicena.com)</b>: 25% một lần, chỉ trả tiền mặt cho người xuất được hóa đơn.
-- <b>RenamerX (renamerx.com)</b>: 50% nhưng chỉ $18/đơn.
-- <b>AgentKey (agentkey.app)</b>: khởi điểm 10% trong 6 tháng, trả USDT, cookie không công bố.
-- <b>Two Rings (tworingspro.com)</b>: mới 10 ngày tuổi, cookie không công bố, đăng ký qua email.
+- <b>Doppler (askdoppler.com)</b>: 30%, nhưng site không thấy cập nhật 12 tháng, cổng đăng ký có chỗ ghi 20%; cũng qua Endorsely.
+- <b>AgentReacher (agentreacher.com)</b>: 30% trong 12 tháng, không công bố cookie và cách trả tiền.
+- <b>Dynamite Docs (dynamitedocs.com)</b>: 30%, chưa rõ có recurring không, xin duyệt qua email.
+- <b>Balzac (hirebalzac.ai)</b>: loại, điều khoản chung của Tolt cấm PPC và paid search.
+- <b>Authoric AI (authoricai.com)</b>: loại, theo mã công khai thì hệ thống ghi nhận giới thiệu có vẻ hỏng; em chưa đăng nhập thử.
 
-Loại nhanh (38):
-- Cấm bid thương hiệu (29): BetterClaw, SalesBullet, MimikFlow, NotFair, Hackaiz, 10 chương trình qua Affitor…
-- Không phù hợp để chạy ads (5): Stealthified, EndSchool, TapTalk, BonDossier, AI Girls
-- Không phải công cụ AI (2): TailoredWebsite, CreatorPing
-- Trả bằng credit (1): Cheaper Inference
-- Ra mắt trước 2025 (1): Phrasly
-
-Em đã lưu 46 ứng viên (8 đào sâu + 38 loại) vào reported_programs__ai-doi.md; 6 ứng viên để dành chưa ghi vào lịch sử.
+Loại nhanh (29):
+- Cấm bid thương hiệu hoặc cấm ads (22): RedditMaster, PrompTessor, ASO Studio, Larven, Showtello…
+- Chương trình không còn hoặc chưa có (3): LaraCopilot, Listnr Studio, Fylia
+- Ra mắt trước 2025 (2): Dreamly, EcomEye
+- Cá cược (1): SportBot AI
+- Đã xét trước đây (1): Referent
+Em đã lưu 37 ứng viên (8 đào sâu + 29 loại) vào reported_programs__ai-doi.md; 8 ứng viên để dành chưa ghi vào lịch sử.
