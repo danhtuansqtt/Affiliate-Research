@@ -1,46 +1,49 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 23/12/2026: lượt này có 3 chương trình được chọn. Em xét 45 ứng viên: 8 đào sâu, 29 loại nhanh, 8 để dành lượt sau.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 24/12/2026: lượt này có 3 chương trình được chọn. Em xét 40 ứng viên: 8 đào sâu, 32 loại nhanh.
 
-<b>Magistry (magistry.io)</b>
-• Tính năng: AI agent vận hành cửa hàng Shopify: quảng cáo, chăm sóc khách, sản phẩm, theo dõi lợi nhuận, cho chủ shop và agency
-• Giá bán: Launch Free; Starter $99/tháng; Growth $249/tháng; Scale $499/tháng
-• Hoa hồng affiliate: 20% recurring 24 tháng, lên 25% từ 10 store trả phí (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 06/2026
-• Cookie: 90 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì giá cao, cookie dài, tự đăng ký không cần có store. Ngưỡng rút $50, giữ 30 ngày, trả qua PayPal, Wise hoặc bank; phải nộp mẫu thuế trước lần rút đầu. Thiếu Google Ads: em đọc hết điều khoản partner, không thấy câu nào về ads. <b>Chưa xác minh, anh tự đọc điều khoản</b> và hỏi hãng trước khi chi tiền; mẫu quảng cáo không được trông như của chính Magistry.
-
-<b>Mentiohunt (mentiohunt.com)</b>
-• Tính năng: AI agent tìm cơ hội backlink, tìm người liên hệ, gửi email outreach và follow-up, cho founder và agency nhỏ
-• Giá bán: Trial 7 ngày; Pro $49/tháng; Growth $99/tháng; Agency $119/tháng
-• Hoa hồng affiliate: 40% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 05/2026
+<b>Eloqra (eloqra.app)</b>
+• Tính năng: Live chat AI cho website, tự học nội dung trang để trả lời khách, cho founder và nhóm nhỏ
+• Giá bán: Free 1 website (không có AI trả lời); Pro $29.99/tháng; Team $79/tháng
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Affonso)
+• Năm ra đời: 2026
 • Cookie: 30 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì hoa hồng cao nhất trong nhóm chọn. Thiếu Google Ads: <b>chưa xác minh, anh tự đọc điều khoản</b> và hỏi chủ chương trình trước. Rủi ro lớn: mạng Endorsely gắn cờ nghi gian lận cho mọi chuyển đổi từ quảng cáo trả phí, hoa hồng có thể bị từ chối. Sản phẩm còn nhỏ, mới 9 thuê bao (TrustMRR). Số cookie lấy từ cổng Endorsely; ngưỡng rút không công bố. Đến 06/01 hãng giảm 40% trong 3 tháng đầu (hoặc 50% khi trả năm), nên hoa hồng thời gian đầu thấp hơn.
+Em chọn vì hoa hồng trọn đời, giá hợp nhóm nhỏ. Thiếu Google Ads: <b>anh phải tự đọc điều khoản</b> sau khi đăng ký tại https://eloqra.affonso.io, vì cổng Affonso cho phép hãng từ chối hoa hồng từ quảng cáo trả phí. Số cookie em đọc từ mã theo dõi trên site; ngưỡng rút chỉ xem được sau khi đăng ký.
 
-<b>ManualFig AI (manualfig.ai)</b>
-• Tính năng: AI biến ảnh sản phẩm, ảnh chụp CAD thành hình minh họa hướng dẫn sử dụng, cho nhà sản xuất và người viết tài liệu
-• Giá bán: Free 20 credits; Starter $30/tháng; Pro $60/tháng; Business $120/tháng
-• Hoa hồng affiliate: 20% recurring gồm cả gia hạn (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký)
-• Năm ra đời: 05/2026
+<b>Sloane (hi-sloane.com)</b>
+• Tính năng: Lễ tân AI trả lời điện thoại 24/7, đặt lịch, ghi thông tin khách, cho doanh nghiệp nhỏ
+• Giá bán: Starter $0/tháng; Essentials $19/tháng; Growth $49/tháng; Pro $99/tháng
+• Hoa hồng affiliate: $100/khách (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2025
 • Cookie: 30 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì ngách hẹp, điều kiện trả rõ: ngưỡng $50, giữ 30 ngày, trả hằng tháng. Thiếu Google Ads: <b>chưa xác minh, anh tự đọc điều khoản</b> sau khi đăng ký tại https://manualfig.affonso.io/auth. Trang đang giảm 67% khi trả năm nên hoa hồng thực nhận có thể thấp hơn; changelog dừng từ 05/2026.
+Em chọn vì mức thưởng cao so với giá gói. Nguồn mâu thuẫn: phần hiển thị ghi $100 mỗi khách trả phí, còn FAQ ẩn trong mã cùng trang ghi 25% trọn thời gian khách dùng. Anh nên hỏi support@hi-sloane.com xác nhận mức $100 trước. Thiếu Google Ads: <b>anh phải tự đọc điều khoản</b> trong cổng đối tác hoặc hỏi hãng. Cần duyệt hồ sơ, trả hằng tháng, ngưỡng rút không công bố.
+
+<b>Chronoid (chronoid.app)</b>
+• Tính năng: App macOS tự ghi thời gian làm việc, xuất hóa đơn, có AI Insights và MCP, cho freelancer
+• Giá bán: Trial 7 ngày; Basic $59/lần; Personal $99/lần; Lifetime $149/lần; Monthly $15/tháng
+• Hoa hồng affiliate: 50% recurring trọn đời (mạng affiliate)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 07/2025
+• Cookie: 180 ngày
+• Độ đầy đủ: 5/6
+Em chọn vì hoa hồng 50%, cookie dài, không cần duyệt (theo dữ liệu công khai của cổng Creem). Gói mua một lần chỉ trả hoa hồng một lần; đang giảm 40% đến 31/12 nên hoa hồng thấp hơn. Creem trả từ 50 USD/EUR. Thiếu Google Ads: không thấy điều khoản affiliate riêng, <b>anh phải tự đọc điều khoản</b> và hỏi hãng trước khi chi tiền.
+
+<b>Cảnh báo Tolt:</b> điều khoản chung của Tolt (bản 28/10/2026) cấm traffic quảng cáo trả phí, gồm PPC, nên các chương trình Tolt từng chọn như adwize.ai, groas.com, modellix.ai cần soát lại trước khi chạy ads.
 
 Đào sâu nhưng không chọn:
-- <b>Doppler (askdoppler.com)</b>: 30%, nhưng site không thấy cập nhật 12 tháng, cổng đăng ký có chỗ ghi 20%; cũng qua Endorsely.
-- <b>AgentReacher (agentreacher.com)</b>: 30% trong 12 tháng, không công bố cookie và cách trả tiền.
-- <b>Dynamite Docs (dynamitedocs.com)</b>: 30%, chưa rõ có recurring không, xin duyệt qua email.
-- <b>Balzac (hirebalzac.ai)</b>: loại, điều khoản chung của Tolt cấm PPC và paid search.
-- <b>Authoric AI (authoricai.com)</b>: loại, theo mã công khai thì hệ thống ghi nhận giới thiệu có vẻ hỏng; em chưa đăng nhập thử.
+- <b>TakesAI (takesai.app)</b>: loại vì chạy trên Tolt, dính lệnh cấm trên.
+- <b>Clay (clay.site)</b>: gói €6/tháng nên hoa hồng quá nhỏ, trùng tên clay.com.
+- <b>SocialKit (socialkit.dev)</b>: cổng Lemon Squeezy đã đóng đăng ký mới, ngừng hẳn 31/03/2027.
+- <b>Love Tales (lovetales.ai)</b>: đang ngưng nhận đơn từ EU, không công bố cookie.
+- <b>TikAlyzer (tiktokalyzer.ai)</b>: đã chuyển sang tikalyzer.com, rủi ro nhãn hiệu TikTok.
 
-Loại nhanh (29):
-- Cấm bid thương hiệu hoặc cấm ads (22): RedditMaster, PrompTessor, ASO Studio, Larven, Showtello…
-- Chương trình không còn hoặc chưa có (3): LaraCopilot, Listnr Studio, Fylia
-- Ra mắt trước 2025 (2): Dreamly, EcomEye
-- Cá cược (1): SportBot AI
-- Đã xét trước đây (1): Referent
-Em đã lưu 37 ứng viên (8 đào sâu + 29 loại) vào reported_programs__ai-doi.md; 8 ứng viên để dành chưa ghi vào lịch sử.
+Loại nhanh (32):
+- Cấm bid thương hiệu (22): JobTailor, Felvero, Imagera, Rank.ai, SendKit…
+- Không phù hợp (3): Tendrify, XAUVORA, ClipKeeper
+- Thiếu thông tin chương trình (3): MySummaries, CatDoes, GetMeLeads
+- Chưa rõ ngày ra mắt (2): Versabot, Bloggers Tools
+- Chương trình chưa mở (1): 10xhuman
+- Không phải AI (1): Proxmint
+Em đã lưu cả 40 ứng viên vào reported_programs__ai-doi.md.
