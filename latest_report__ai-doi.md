@@ -1,49 +1,49 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 24/12/2026: lượt này có 3 chương trình được chọn. Em xét 40 ứng viên: 8 đào sâu, 32 loại nhanh.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 25/12/2026: lượt này có 3 chương trình được chọn. Em xét 36 ứng viên: 8 đào sâu, 28 loại nhanh.
 
-<b>Eloqra (eloqra.app)</b>
-• Tính năng: Live chat AI cho website, tự học nội dung trang để trả lời khách, cho founder và nhóm nhỏ
-• Giá bán: Free 1 website (không có AI trả lời); Pro $29.99/tháng; Team $79/tháng
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+<b>Lưu ý chung:</b> cả 3 chương trình đều chưa xác minh được chính sách Google Ads. Em không thấy câu cấm, nhưng cũng không thấy câu cho phép. Anh hỏi hãng bằng văn bản về quảng cáo trả phí và bid từ khóa thương hiệu trước khi chi tiền.
+
+<b>Vonsel (vonsel.com)</b>
+• Tính năng: AI tìm khách hàng doanh nghiệp địa phương từ Google Maps kèm email, điện thoại, cho agency và đội bán hàng
+• Giá bán: Free 20 leads; Starter €29.99/tháng; Pro €49.99/tháng; Agency €99.99/tháng; Company €249.99/tháng
+• Hoa hồng affiliate: 20% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2025 (nguồn phụ)
+• Cookie: 60 ngày
+• Độ đầy đủ: 5/6
+Em chọn vì hoa hồng trọn đời, lên 25% từ khách thứ 6 và 30% từ khách thứ 21. Rút từ €100, trả hằng tháng. Trang affiliate còn ghi tên gói và giá cũ, em lấy theo trang giá hiện tại. Thiếu Google Ads: anh hỏi affiliates@vonsel.com, hoặc khai rõ sẽ chạy Google Ads trong form đăng ký tại https://vonsel.com/affiliates.
+
+<b>BrandGEO (brandgeo.co)</b>
+• Tính năng: Đo cách ChatGPT, Claude, Gemini, Grok, DeepSeek nói về thương hiệu, cho agency và doanh nghiệp
+• Giá bán: Trial 7 ngày; Starter $79/tháng; Business $149/tháng; Agency $349/tháng
+• Hoa hồng affiliate: 20% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2026
+• Cookie: 60 ngày
+• Độ đầy đủ: 5/6
+Em chọn vì giá gói cao và hoa hồng trọn đời. <b>Phải có 2 người đăng ký qua link rồi anh mới được nộp đơn xin duyệt</b>, nên anh có thể tốn tiền ads mà chưa chắc được duyệt. Rút từ $50. Thiếu Google Ads: anh hỏi contact@brandgeo.co. Đăng ký tại https://brandgeo.co/affiliate-program.
+
+<b>BeMusic AI (bemusic.ai)</b>
+• Tính năng: AI tạo bài hát, nhạc nền, lời, video nhạc và tách stem từ mô tả, cho creator và nhạc sĩ
+• Giá bán: Free 20 credits/ngày trong 3 ngày; Creator $15/tháng; Pro $30/tháng; Unlimited $120/tháng
+• Hoa hồng affiliate: 20% recurring 12 tháng (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Affonso)
 • Năm ra đời: 2026
 • Cookie: 30 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì hoa hồng trọn đời, giá hợp nhóm nhỏ. Thiếu Google Ads: <b>anh phải tự đọc điều khoản</b> sau khi đăng ký tại https://eloqra.affonso.io, vì cổng Affonso cho phép hãng từ chối hoa hồng từ quảng cáo trả phí. Số cookie em đọc từ mã theo dõi trên site; ngưỡng rút chỉ xem được sau khi đăng ký.
-
-<b>Sloane (hi-sloane.com)</b>
-• Tính năng: Lễ tân AI trả lời điện thoại 24/7, đặt lịch, ghi thông tin khách, cho doanh nghiệp nhỏ
-• Giá bán: Starter $0/tháng; Essentials $19/tháng; Growth $49/tháng; Pro $99/tháng
-• Hoa hồng affiliate: $100/khách (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2025
-• Cookie: 30 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì mức thưởng cao so với giá gói. Nguồn mâu thuẫn: phần hiển thị ghi $100 mỗi khách trả phí, còn FAQ ẩn trong mã cùng trang ghi 25% trọn thời gian khách dùng. Anh nên hỏi support@hi-sloane.com xác nhận mức $100 trước. Thiếu Google Ads: <b>anh phải tự đọc điều khoản</b> trong cổng đối tác hoặc hỏi hãng. Cần duyệt hồ sơ, trả hằng tháng, ngưỡng rút không công bố.
-
-<b>Chronoid (chronoid.app)</b>
-• Tính năng: App macOS tự ghi thời gian làm việc, xuất hóa đơn, có AI Insights và MCP, cho freelancer
-• Giá bán: Trial 7 ngày; Basic $59/lần; Personal $99/lần; Lifetime $149/lần; Monthly $15/tháng
-• Hoa hồng affiliate: 50% recurring trọn đời (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 07/2025
-• Cookie: 180 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì hoa hồng 50%, cookie dài, không cần duyệt (theo dữ liệu công khai của cổng Creem). Gói mua một lần chỉ trả hoa hồng một lần; đang giảm 40% đến 31/12 nên hoa hồng thấp hơn. Creem trả từ 50 USD/EUR. Thiếu Google Ads: không thấy điều khoản affiliate riêng, <b>anh phải tự đọc điều khoản</b> và hỏi hãng trước khi chi tiền.
-
-<b>Cảnh báo Tolt:</b> điều khoản chung của Tolt (bản 28/10/2026) cấm traffic quảng cáo trả phí, gồm PPC, nên các chương trình Tolt từng chọn như adwize.ai, groas.com, modellix.ai cần soát lại trước khi chạy ads.
+Em chọn vì sản phẩm dễ quảng bá cho creator. Mức 20% áp dụng cho gói tháng, còn gói năm chỉ 10%. Rút từ $50 qua PayPal, giữ 30 ngày. Số cookie em đọc từ mã theo dõi trên site. Thiếu Google Ads: anh đăng ký tại https://bemusicai.affonso.io rồi đọc điều khoản trong cổng.
 
 Đào sâu nhưng không chọn:
-- <b>TakesAI (takesai.app)</b>: loại vì chạy trên Tolt, dính lệnh cấm trên.
-- <b>Clay (clay.site)</b>: gói €6/tháng nên hoa hồng quá nhỏ, trùng tên clay.com.
-- <b>SocialKit (socialkit.dev)</b>: cổng Lemon Squeezy đã đóng đăng ký mới, ngừng hẳn 31/03/2027.
-- <b>Love Tales (lovetales.ai)</b>: đang ngưng nhận đơn từ EU, không công bố cookie.
-- <b>TikAlyzer (tiktokalyzer.ai)</b>: đã chuyển sang tikalyzer.com, rủi ro nhãn hiệu TikTok.
+- <b>Wandura AI (wandura.ai)</b>: chưa mở rút tiền.
+- <b>Zens AI (zens.ai)</b>: hoa hồng chỉ 6 tháng.
+- <b>Spacevo (spacevo.io)</b>: chỉ trả đơn đầu, giữ tiền 45 ngày.
+- <b>Fuu AI (fuu.ai)</b>: cổng affiliate đứng tên DokieAI, mà Dokie cấm bid thương hiệu.
+- <b>WThumb (wthumb.co)</b>: chương trình còn đang xây dựng.
 
-Loại nhanh (32):
-- Cấm bid thương hiệu (22): JobTailor, Felvero, Imagera, Rank.ai, SendKit…
-- Không phù hợp (3): Tendrify, XAUVORA, ClipKeeper
-- Thiếu thông tin chương trình (3): MySummaries, CatDoes, GetMeLeads
-- Chưa rõ ngày ra mắt (2): Versabot, Bloggers Tools
-- Chương trình chưa mở (1): 10xhuman
-- Không phải AI (1): Proxmint
-Em đã lưu cả 40 ứng viên vào reported_programs__ai-doi.md.
+Loại nhanh (28):
+- Cấm bid thương hiệu (15): JRNEY, SpringBrand, Dokie AI, Ascynd…
+- Thiếu thông tin chương trình (7): 60dB, LimePulse, Textiaa…
+- Không phù hợp (3): Crun AI, APIPASS, CloudGPU
+- Chỉ trả bằng credit (1): Grokified
+- Chương trình chưa mở (1): FindLeadEmails
+- Ra mắt trước 2025 (1): INFLU
+Em đã lưu cả 36 ứng viên vào reported_programs__ai-doi.md.
