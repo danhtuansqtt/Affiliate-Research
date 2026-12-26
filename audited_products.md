@@ -861,3 +861,8 @@ Dùng chung cho mọi lần chạy skill "tóm tắt" — domain đã có ở đ
 | totwoo.com | Totwoo | 2026-12-09 | AR10965722629687738369 |
 | fax.plus | Fax.Plus | 2026-12-09 | AR10965722629687738369 |
 | magnific.com | Magnific | 2026-12-09 | AR02342793093897519105 |
+| deel.com | Deel | 2026-12-26 | AR03307200735761924097 |
+| gohighlevel.com | HighLevel | 2026-12-26 | AR03307200735761924097 |
+| brevo.com | Brevo | 2026-12-26 | AR03307200735761924097 |
+| sedo.com | Sedo | 2026-12-26 | AR03307200735761924097 |
+| koddos.net | KoDDoS | 2026-12-26 | AR03307200735761924097 |
