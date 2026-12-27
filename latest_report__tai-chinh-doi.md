@@ -1,48 +1,45 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 26/12/2026. Em xét kỹ 22 ứng viên: chọn 1, loại 21. Chương trình được chọn là lựa chọn yếu, anh đừng chi tiền trước khi hãng trả lời.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 27/12/2026. Em xét 25 ứng viên: chọn 1, loại 24. Anh đừng chi tiền quảng cáo trước khi hãng duyệt và trả lời về Google Ads.
 
-<b>InsiderTradeAlerts (insidertradealerts.com)</b>
-• Tính năng: Cảnh báo giao dịch nội bộ từ hồ sơ SEC Form 4 qua email và Telegram, cho nhà đầu tư cổ phiếu Mỹ
-• Giá bán: Dùng thử 10 ngày giao dịch; Standard $19.99/tháng hoặc $199.99/năm; Premium $29.99/tháng hoặc $249.99/năm (chính chủ)
-• Hoa hồng affiliate: 30% recurring trọn đời (mạng affiliate)
+<b>Autónomo (soyautonomo.mx)</b>
+• Tính năng: App xuất hóa đơn CFDI 4.0, nộp tờ khai thuế SAT và trợ lý thuế AI cho freelancer Mexico chế độ RESICO
+• Giá bán: Emprendedor miễn phí; Autónomo MXN 389/tháng hoặc MXN 3,890/năm (chính chủ)
+• Hoa hồng affiliate: 10% recurring 12 tháng (chính chủ, bậc thấp nhất)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 06/2026
-• Cookie: 90 ngày (mặc định PartnerStack)
-• Độ đầy đủ: 5/6
+• Năm ra đời: 08/2025
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
 
-<b>Vì sao yếu</b>
-• Quy mô rất nhỏ: 5 thuê bao, MRR $122 (TrustMRR, 25/12/2026), một người vận hành.
-• Mức 30% và 90 ngày chưa chắc còn áp dụng. Em lấy từ cổng PartnerStack của hãng, cổng này có 0 đối tác và site không dẫn link tới. Form affiliate trên site thì không ghi hoa hồng, cookie hay điều khoản.
-• Thiếu Google Ads: không thấy điều khoản nào nói về quảng cáo trả phí hay bid tên thương hiệu.
+Em chọn vì sản phẩm mới, bán cho người tiêu dùng, có hoa hồng định kỳ và em không thấy chính sách Google Ads nào cấm loại app này. Giá tính bằng peso Mexico.
 
-<b>Anh cần hỏi admin@insidertradealerts.com</b>
-1. Đang dùng form trên site hay PartnerStack?
-2. 30% và 90 ngày có áp dụng cho form trên site không? Ngưỡng rút bao nhiêu?
-3. Có cho chạy Google Ads và bid tên thương hiệu không?
-Form trên site (không ghi hoa hồng): https://insidertradealerts.com/affiliate/signup/
-Cổng PartnerStack (ghi 30%): https://insidertradealerts.partnerstack.com
+<b>Còn thiếu 2 ô, anh hỏi hola@soyautonomo.mx</b>
+1. Google Ads: có cho chạy ads và bid từ "autónomo" không? Trang affiliate và điều khoản dịch vụ không nhắc tới. Anh xin trả lời bằng văn bản.
+2. Cookie bao nhiêu ngày?
+Anh hỏi thêm ngưỡng rút, và 10% tính trên giá gói hay lợi nhuận, vì trang chỉ ghi "las ganancias".
 
-<b>Tuân thủ</b>
-• ToS mục 28 cấm affiliate thay mặt hãng đưa lời khuyên đầu tư. Đừng viết "nên mua/bán", hứa lợi nhuận hay gợi ý có tin nội bộ; dữ liệu là hồ sơ SEC công khai.
-• Google yêu cầu xác minh dịch vụ tài chính riêng theo từng nước (42 nước, có Anh, Úc, Singapore). Mỹ và Việt Nam chưa có trong danh sách tại ngày 26/12/2026.
+<b>Rủi ro lớn nhất: có thể không được duyệt</b>
+• Hãng duyệt tay 2–3 ngày làm việc và chỉ nhận 3 loại đối tác: người sáng tạo nội dung, kế toán có RFC, cửa hàng đối tác. Người chỉ chạy ads không khớp loại nào, nên anh hỏi trước khi nộp đơn.
+• Bậc 10% ghi cho kênh 10k–30k follower; 12–15% cho 30k–100k; 15–20% cho trên 100k. Dưới 10k thì trang không ghi mức nào.
+• App còn rất nhỏ: Google Play mới ghi hơn 10 lượt tải.
+Form đăng ký: https://soyautonomo.mx/afiliados
 
-<b>Suýt chọn: CCVI (cryptocapitalventure.ai)</b>
-Hoa hồng 20% recurring, cookie 60 ngày, nhưng em loại vì điều khoản chung của PromoteKit cấm bid tên thương hiệu nếu hãng chưa cho phép. Google cũng không cho quảng cáo tín hiệu hay lời khuyên đầu tư crypto, mà trang chủ CCVI gắn nhãn "Strong Buy" cho từng coin. Xin được phép bid tên thì rủi ro này vẫn còn.
+<b>Tuân thủ khi chạy ads</b>
+• Trang đích ghi rõ anh là affiliate, địa chỉ doanh nghiệp, đủ các khoản phí bằng MXN, và đây là công ty tư nhân, không thuộc SAT.
+• Không quảng cáo dịch vụ xin RFC, Constancia de Situación Fiscal hay e.firma. Không dùng tên hoặc logo SAT như trang chính thức.
+• Không tự nhận là kế toán có chứng chỉ, không đưa thông tin thuế sai (hãng cấm).
+• Chỉ nhắm Mexico. "Autónomo" là từ chung, dễ kéo nhầm khách Tây Ban Nha. Mexico hiện chưa nằm trong danh sách Google bắt xác minh dịch vụ tài chính.
 
-<b>Nên xét lại sau</b>
-• tfpartner.trade: công cụ đặt lệnh MT4/MT5, 25% recurring, cookie 30 ngày. Chưa mở bán gói; cấm chạy Google Ads ở MENA nếu không có giấy phép.
-• pierre.finance: trợ lý AI tài chính cá nhân ở Brazil, chưa thấy chương trình affiliate.
-• portfoliodigest.com: AI phân tích danh mục cổ phiếu, chương trình đã đóng theo Affilitizer.
-Ba trang này mới đọc sơ bộ, chưa soát điều khoản kỹ.
+<b>Suýt chọn nhưng loại</b>
+• PolyAlertHub (50% recurring) và TraderSpy (30% recurring): Google Ads không duyệt trang tín hiệu thị trường dự đoán và tín hiệu giao dịch crypto, kể cả trang affiliate.
+• traderinfo.ai (27% gói năm, cookie 90 ngày, ADCELL cho phép SEM): không nguồn nào ghi ngày ra mắt, dấu hiệu nghiêng về trước 2025.
 
-<b>Loại 21</b>
-• Không phù hợp (8): TeleExpense, MoneyCat VN, Letocredit VN, FundoBaba, FundsBull, FundsAhoy, Capital Loans Access, AlemCredit.
-• Không có hoặc đã đóng affiliate (5): Definite, Payday Zap, Portfolio Digest, Pierre, GastoBot.
-• Cấm bid tên thương hiệu (2): CCVI, LandBankSearch.
-• Thiếu dữ liệu điều khoản, rủi ro cao (1): Lendiball.
-• Không mới (3): Kudo, Mitrade, Mortgage Genie.
-• Chưa mở bán (1): TFP. Chưa rõ ngày ra mắt (1): Fri som en fågel.
+<b>21 ứng viên loại còn lại</b>
+• Cấm bid tên thương hiệu (3): Abode Money, CheckFair, ZADIGI.
+• Không phù hợp (4): Chartsy, Scamless, F*ck Subscription, Chart Origin.
+• Không có affiliate (5): Financhle, TapTax, ScanETF, Thrive Financial, Contarito.
+• Thiếu dữ liệu (3): TrueOdds, CreditSensei, Housefinan.
+• Chưa rõ ngày ra mắt (1): Scam Save. Không mới (1): SolusFinance.
+• Chỉ giảm giá, không trả tiền (1): Quantly.
+• Sắp đóng cửa (1): Easy Earnings Tracker. Còn beta kín (1): Fiscalio. Trùng (1): Finta.
+TapTax (khai thuế cho người tự kinh doanh ở Anh) đúng nhóm mình tìm, nên xem lại nếu họ mở affiliate.
 
-<b>Mức độ xác minh</b>
-Em đọc kỹ điều khoản của InsiderTradeAlerts và CCVI; 20 ứng viên còn lại chỉ đọc sơ bộ. Trung Đông và Việt Nam đã tìm riêng, chưa có gì đạt.
-
-Em đã lưu đủ 22 dòng vào reported_programs__tai-chinh-doi.md.
+Em đọc kỹ điều khoản của 4 chương trình: Autónomo, PolyAlertHub, TraderSpy, traderinfo; 21 cái còn lại mới xét sơ bộ. Em đã lưu đủ 25 dòng vào reported_programs__tai-chinh-doi.md.
