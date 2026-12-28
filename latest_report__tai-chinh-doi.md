@@ -1,45 +1,44 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 27/12/2026. Em xét 25 ứng viên: chọn 1, loại 24. Anh đừng chi tiền quảng cáo trước khi hãng duyệt và trả lời về Google Ads.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 28/12/2026. Em xét 34 ứng viên: chọn 1, loại 33. Anh hỏi hãng về Google Ads bằng văn bản trước khi chi tiền quảng cáo nhé.
 
-<b>Autónomo (soyautonomo.mx)</b>
-• Tính năng: App xuất hóa đơn CFDI 4.0, nộp tờ khai thuế SAT và trợ lý thuế AI cho freelancer Mexico chế độ RESICO
-• Giá bán: Emprendedor miễn phí; Autónomo MXN 389/tháng hoặc MXN 3,890/năm (chính chủ)
-• Hoa hồng affiliate: 10% recurring 12 tháng (chính chủ, bậc thấp nhất)
+<b>Sidechair (sidechair.trading)</b>
+• Tính năng: Biểu đồ trên trình duyệt kèm gia sư AI, backtest Pine Script, phát lại phiên, giao dịch giả lập, cho trader tự học
+• Giá bán: Free $0; Pro $22/tháng hoặc $174/năm; Elite $74.50/tháng hoặc $594/năm; dùng thử Pro 7 ngày (chính chủ)
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 08/2025
-• Cookie: không công bố
-• Độ đầy đủ: 4/6
+• Năm ra đời: 11/2026
+• Cookie: 90 ngày (chính chủ)
+• Độ đầy đủ: 5/6
 
-Em chọn vì sản phẩm mới, bán cho người tiêu dùng, có hoa hồng định kỳ và em không thấy chính sách Google Ads nào cấm loại app này. Giá tính bằng peso Mexico.
+Em chọn vì đăng ký mở, tạo tài khoản là có link, không đòi số người theo dõi. Hãng trả hằng tháng qua PayPal hoặc Wise, không ngưỡng rút. Mỗi khách Pro mang về khoảng $6.60/tháng hoặc $52.20/năm, trước khi trừ thuế và hoàn tiền.
+Giá trên đang giảm 50% tới 15/01/2027. Giá thường của Pro là $44/tháng, Elite là $149/tháng.
+Link đăng ký: https://sidechair.trading/partners
 
-<b>Còn thiếu 2 ô, anh hỏi hola@soyautonomo.mx</b>
-1. Google Ads: có cho chạy ads và bid từ "autónomo" không? Trang affiliate và điều khoản dịch vụ không nhắc tới. Anh xin trả lời bằng văn bản.
-2. Cookie bao nhiêu ngày?
-Anh hỏi thêm ngưỡng rút, và 10% tính trên giá gói hay lợi nhuận, vì trang chỉ ghi "las ganancias".
+<b>Còn thiếu 1 ô: Google Ads</b>
+Trang partners, bộ tài liệu đối tác và Terms không có câu nào về quảng cáo trả phí. Không nhắc tới không có nghĩa là được phép. Anh hỏi michael@sidechair.trading: có cho chạy Google Ads không, có được bid tên "Sidechair" không, có được dẫn thẳng về site không.
 
-<b>Rủi ro lớn nhất: có thể không được duyệt</b>
-• Hãng duyệt tay 2–3 ngày làm việc và chỉ nhận 3 loại đối tác: người sáng tạo nội dung, kế toán có RFC, cửa hàng đối tác. Người chỉ chạy ads không khớp loại nào, nên anh hỏi trước khi nộp đơn.
-• Bậc 10% ghi cho kênh 10k–30k follower; 12–15% cho 30k–100k; 15–20% cho trên 100k. Dưới 10k thì trang không ghi mức nào.
-• App còn rất nhỏ: Google Play mới ghi hơn 10 lượt tải.
-Form đăng ký: https://soyautonomo.mx/afiliados
+<b>Rủi ro</b>
+• Domain mới khoảng 5 tuần (đăng ký 19/11/2026), chưa có đánh giá độc lập. Hoa hồng trọn đời chỉ có giá trị nếu hãng còn hoạt động, nên anh thử ngân sách nhỏ trước.
+• Em chưa tra được công ty (Benjamin Capital Ventures LLC) trong sổ đăng ký bang Wyoming.
+• Traffic: không công bố.
 
 <b>Tuân thủ khi chạy ads</b>
-• Trang đích ghi rõ anh là affiliate, địa chỉ doanh nghiệp, đủ các khoản phí bằng MXN, và đây là công ty tư nhân, không thuộc SAT.
-• Không quảng cáo dịch vụ xin RFC, Constancia de Situación Fiscal hay e.firma. Không dùng tên hoặc logo SAT như trang chính thức.
-• Không tự nhận là kế toán có chứng chỉ, không đưa thông tin thuế sai (hãng cấm).
-• Chỉ nhắm Mexico. "Autónomo" là từ chung, dễ kéo nhầm khách Tây Ban Nha. Mexico hiện chưa nằm trong danh sách Google bắt xác minh dịch vụ tài chính.
+• Google bắt xác minh dịch vụ tài chính ở 42 nước và vùng, gồm Anh và phần lớn châu Âu. Mỹ và Canada không nằm trong danh sách, nên anh nhắm hai nước này trước.
+• Không dùng góc crypto, forex hay tín hiệu giao dịch. Không hứa lợi nhuận, không khoe kết quả backtest (hãng cũng cấm hứa kết quả giao dịch).
+• Làm trang đích có nội dung thật, không chỉ chuyển tiếp. Ghi rõ ngay trên trang: đây là link affiliate, nội dung chỉ để học, không phải tư vấn tài chính, giao dịch có thể mất tiền.
 
 <b>Suýt chọn nhưng loại</b>
-• PolyAlertHub (50% recurring) và TraderSpy (30% recurring): Google Ads không duyệt trang tín hiệu thị trường dự đoán và tín hiệu giao dịch crypto, kể cả trang affiliate.
-• traderinfo.ai (27% gói năm, cookie 90 ngày, ADCELL cho phép SEM): không nguồn nào ghi ngày ra mắt, dấu hiệu nghiêng về trước 2025.
+• <b>NorthOS (northos.ca)</b>: 20% trong 12 tháng, cookie 90 ngày, nhưng chỉ dành cho kế toán và người làm sổ sách Canada, form bắt chọn tỉnh bang. Anh muốn thử thì hỏi hello@northos.ca.
+• <b>TQIX (tqixquantum.com)</b>: 25% mỗi lần gia hạn, cookie 60 ngày, nhưng phải có trang nội dung, được mời qua Creem và gửi bài đầu cho hãng duyệt. Mỗi khách chỉ khoảng $1.96/tháng. Anh muốn thử thì hỏi tqix_admin@tqixquantum.com.
+• <b>Vyron OS (vyronos.com)</b>: lời chứng thực đáng ngờ, không tìm ra pháp nhân.
+• <b>Candlr (candlr.xyz)</b>: điều khoản cấm "paid clicks" mà không giải thích, chưa thấy có khách trả tiền.
 
-<b>21 ứng viên loại còn lại</b>
-• Cấm bid tên thương hiệu (3): Abode Money, CheckFair, ZADIGI.
-• Không phù hợp (4): Chartsy, Scamless, F*ck Subscription, Chart Origin.
-• Không có affiliate (5): Financhle, TapTax, ScanETF, Thrive Financial, Contarito.
-• Thiếu dữ liệu (3): TrueOdds, CreditSensei, Housefinan.
-• Chưa rõ ngày ra mắt (1): Scam Save. Không mới (1): SolusFinance.
-• Chỉ giảm giá, không trả tiền (1): Quantly.
-• Sắp đóng cửa (1): Easy Earnings Tracker. Còn beta kín (1): Fiscalio. Trùng (1): Finta.
-TapTax (khai thuế cho người tự kinh doanh ở Anh) đúng nhóm mình tìm, nên xem lại nếu họ mở affiliate.
+<b>29 ứng viên loại còn lại</b>
+• Cấm bid tên thương hiệu (8): Dilutracker, Elite Stock Research, TradeSave+, Backtestic, Nebiq, LPFT, Wheel Strategy Options, MagicVest.
+• Không phù hợp (7): TrainFlow, PrivatePlacement, Clear Formation, Fisklmate, MetaKit, Bitpont, ArbitBit.
+• Không có affiliate (6): AppealDesk, TaxRival, Forex News, WhyStockMove, HoldingsIntel, TallyMsg.
+• Không trả hoa hồng (2): Understand My Policy, Calcupedia.
+• Không mới (2): MetaBacktest, MyATMM.
+• Chưa rõ ngày ra mắt (2): Testfolio, Invertir es Vivir.
+• Chưa phát hành (1): Coin Cat. Thiếu dữ liệu (1): ApexVol.
 
-Em đọc kỹ điều khoản của 4 chương trình: Autónomo, PolyAlertHub, TraderSpy, traderinfo; 21 cái còn lại mới xét sơ bộ. Em đã lưu đủ 25 dòng vào reported_programs__tai-chinh-doi.md.
+Em đã lưu đủ 34 dòng vào reported_programs__tai-chinh-doi.md.
