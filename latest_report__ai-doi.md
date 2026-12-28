@@ -1,48 +1,44 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 27/12/2026: lượt này có 3 chương trình được chọn trong 40 ứng viên đã xét.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 28/12/2026: lượt này có 3 chương trình được chọn trong 40 ứng viên đã xét.
 
-<b>Lưu ý chung:</b> Google Ads của cả 3 đều chưa xác minh. Em không thấy câu cấm, cũng không thấy câu cho phép. Anh hỏi hãng bằng văn bản trước khi chi tiền, và chưa bid tên hãng khi chưa có trả lời.
+<b>Lưu ý chung:</b> không chương trình nào cho phép bằng văn bản việc bid tên thương hiệu. Anh hỏi hãng và chờ trả lời trước khi bid tên.
 
-<b>PixMind (pixmind.io)</b>
-• Tính năng: AI tạo và sửa ảnh, video, âm thanh với hơn 100 mô hình, cho creator, marketer, shop online
-• Giá bán: Free 200 credits; Basic $15.90/tháng; Standard $43/tháng; Professional $86/tháng
-• Hoa hồng affiliate: 20% recurring trọn đời (mạng affiliate)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2026
-• Cookie: 180 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì cookie dài, hoa hồng trọn đời và traffic khoảng 151.746 lượt/tháng (nguồn phụ). Rủi ro: chỉ đơn trả qua Creem được tính hoa hồng, trong khi site còn nhận Waffo, WeChat Pay, Alipay. Hồ sơ cần duyệt và phải xác minh danh tính. Rút từ $50. Thiếu Google Ads: anh khai rõ kênh này khi nộp đơn và hỏi hãng. Đăng ký: https://affiliates.creem.io/join/pixmind
+<b>Hooked (hooked.so)</b>
+• Tính năng: AI tạo video ngắn UGC, avatar nói, slideshow và đăng lên TikTok, Instagram, YouTube, cho người bán hàng và agency
+• Giá bán: Pro $29/tháng; Premium $89/tháng; Ultra $199/tháng; Studio $89/lần
+• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
+• Google Ads: Không Cấm (chỉ được trỏ ads về nội dung của mình, cấm trỏ thẳng về hooked.so)
+• Năm ra đời: 01/2025
+• Cookie: 60 ngày (đo từ cookie site)
+• Độ đầy đủ: 6/6
+<b>Cảnh báo:</b> anh không được trỏ ads thẳng về hooked.so. Hãng chỉ nêu ví dụ đích là "a video or a post", nên anh hỏi trước xem landing page riêng có được tính không. Số cookie 60 là em đo từ cookie site đặt, hãng không công bố bằng văn bản, anh nên hỏi lại. Em chọn vì doanh thu $10,831/30 ngày, tăng 44%, và 21.529 lượt truy cập (TrustMRR). Trả hằng tháng qua PayPal, có thể phải duyệt, ngưỡng rút không công bố. Đăng ký: https://affiliates.hooked.so/register
 
-<b>Humanizer PRO (texthumanizer.pro)</b>
-• Tính năng: AI viết lại bản nháp ChatGPT, Claude, Gemini cho tự nhiên hơn, cho sinh viên, người viết, marketer
-• Giá bán: Free 500 từ; Creator Trial $3/7 ngày; Starter $9.99/tháng; Creator $14.99/tháng; Pro Annual $119.88/năm
+<b>Blort AI (getblort.com)</b>
+• Tính năng: Canvas AI phân tích video TikTok, Instagram, YouTube của mình và đối thủ rồi viết kịch bản, cho người làm nội dung
+• Giá bán: Dùng thử $1/7 ngày; Creator $39/tháng; Creator Pro $59/tháng; Business $399/tháng
 • Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 01/2026 (nguồn phụ)
-• Cookie: 90 ngày
+• Năm ra đời: 01/2025
+• Cookie: 60 ngày (mặc định Rewardful)
 • Độ đầy đủ: 5/6
-Em chọn vì hoa hồng tăng lên 40% từ 26 khách và 50% từ 100 khách; trang không nhắc bước duyệt. Rủi ro lớn: sản phẩm đang được rao bán $40,000 trên TrustMRR, chủ mới có thể đổi hoặc dừng chương trình. Nhóm "humanizer" cũng có thể vướng chính sách Google Ads, anh kiểm tra trước. Rút từ $50 theo trang của hãng (thông cáo 22/12 ghi $100). Thiếu Google Ads: anh hỏi hãng. Đăng ký: https://humanizerpro.promotekit.com
+Em chọn vì hoa hồng trọn đời và doanh thu $6,828/30 ngày, nhưng đang giảm 20,7% (TrustMRR). Rủi ro lớn: sản phẩm đang được rao bán $40,000, chủ mới có thể đổi hoặc dừng chương trình. Cookie riêng của Blort và ngưỡng rút chỉ xem được sau khi đăng ký. Thiếu Google Ads: anh hỏi hãng có cho chạy ads không trước khi chi tiền. Đăng ký: https://blort-ai.getrewardful.com/signup
 
-<b>ScreenWeaver (screenweaver.ai)</b>
-• Tính năng: AI viết kịch bản, vẽ storyboard và tạo video trong một quy trình, cho biên kịch, nhà làm phim
-• Giá bán: Screenwriter $0; Auteur $39.99/tháng; Studio $149.99/tháng
-• Hoa hồng affiliate: 16% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký FirstPromoter)
-• Năm ra đời: 2026
-• Cookie: 60 ngày
+<b>Blipix (blipix.pro)</b>
+• Tính năng: AI biến chủ đề hoặc kịch bản thành video không lộ mặt, tự đăng YouTube, TikTok, Instagram, cho người làm nội dung
+• Giá bán: Free 10 credits; Creator $39/tháng; Pro $69/tháng; Premium $129/tháng
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 02/2025
+• Cookie: 30 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì giá trị đơn cao và traffic khoảng 125.277 lượt/tháng (nguồn phụ). Rủi ro: "brand rules" nằm trong file PDF chỉ mở được sau khi đăng ký. Thiếu Google Ads: anh đăng ký rồi đọc PDF này ở mục Assets trước khi chạy ads. Đăng ký: https://screenweaver.firstpromoter.com
+Em chọn vì điều kiện trả rõ: ngày 5 hằng tháng qua Wise, rút từ $30. Rủi ro: sản phẩm cũng đang được rao bán, doanh thu chỉ còn $703/30 ngày, giảm 45,2% (TrustMRR). Thiếu Google Ads: anh hỏi hãng trước khi chi tiền. Đăng ký: https://blipix.pro/affiliate
 
-Đạt nhưng không chọn (5):
-- <b>Sharpii.ai</b>, <b>gptmelo</b>: traffic rất thấp.
-- <b>HoneyCold</b>: chủ yếu cho thị trường Pháp, cần duyệt.
-- <b>MiPrep AI</b>: quảng bá tính năng ẩn khi chia sẻ màn hình.
-- <b>Ginta</b>: chương trình mời bạn cấm quảng cáo trên tên "Ginta", anh đừng bid tên này.
+Đạt nhưng không chọn (2):
+- <b>Authormity</b>: rất ít traffic, 34 lượt/30 ngày.
+- <b>AI Podcast Generator</b>: mạng Endorsely gắn cờ nghi gian lận cho mọi đơn từ ads; cookie mâu thuẫn, trang hãng ghi 60 ngày, cổng ghi 30.
 
-Loại (32):
-- Cấm bid tên hãng (22): Likeful, Brandy, Prop AI Deals, Cliptalk, DonePages, iSuspect, Pugi, Storatax và 14 tên khác
-- Không phải công cụ AI (5): Clearfield Comps, Repostit, ShipBastion, FlipVane, Swooni
-- Ra mắt trước 2025 (2): Invoice Data Extraction, ClickPilot
-- Không phải affiliate công khai cho một sản phẩm (2): FloGPT, Power CM Partners
-- Không phù hợp (1): unfair.so
+Loại (35):
+- Cấm bid tên hãng (32): Viraloop (theo điều khoản PromoteKit), SyncGTM, AIWriteBook, OpenShorts, Wireflow, ViralSky và 26 tên khác
+- Thiếu dữ liệu (2): RankClips, MyHair.AI
+- Không có chương trình affiliate (1): Notelify
 
 Em đã lưu cả 40 ứng viên vào reported_programs__ai-doi.md.
