@@ -1,44 +1,39 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 28/12/2026: lượt này có 3 chương trình được chọn trong 40 ứng viên đã xét.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 29/12/2026: lượt này có 2 chương trình được chọn trong 51 ứng viên đã xét.
 
-<b>Lưu ý chung:</b> không chương trình nào cho phép bằng văn bản việc bid tên thương hiệu. Anh hỏi hãng và chờ trả lời trước khi bid tên.
+<b>Cảnh báo chung:</b> không chương trình nào cho phép bằng văn bản việc bid tên hãng. Anh hỏi hãng và chờ trả lời trước khi chạy.
 
-<b>Hooked (hooked.so)</b>
-• Tính năng: AI tạo video ngắn UGC, avatar nói, slideshow và đăng lên TikTok, Instagram, YouTube, cho người bán hàng và agency
-• Giá bán: Pro $29/tháng; Premium $89/tháng; Ultra $199/tháng; Studio $89/lần
+<b>ClimbX (climbx.so)</b>
+• Tính năng: AI gợi ý, viết và lên lịch bài đăng trên X theo giọng riêng, cho creator, founder và agency nhỏ
+• Giá bán: Dùng thử $1/7 ngày; Basic $29/tháng; Growth $29/tháng (giá gốc $39); Agency $199/tháng
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 05/2026
+• Cookie: 60 ngày
+• Độ đầy đủ: 5/6
+Em chọn vì hoa hồng trọn đời, ai cũng vào được, rút từ $50 qua PayPal hằng tháng. Doanh thu còn nhỏ: $932/30 ngày, giảm 17,2% (TrustMRR). Thiếu Google Ads: mạng Anderro chỉ cho quảng bá bằng cách hãng đã đồng ý, nên anh hỏi daniel@climbx.so trước. Đăng ký: https://anderro.com/join/climbx
+
+<b>Sight AI (trysight.ai)</b>
+• Tính năng: Theo dõi thương hiệu trên ChatGPT, Gemini, Perplexity và tự viết bài SEO/GEO, cho đội marketing và agency
+• Giá bán: Dùng thử 7 ngày; Core $500/tháng; Enterprise $2,500/tháng
 • Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Không Cấm (chỉ được trỏ ads về nội dung của mình, cấm trỏ thẳng về hooked.so)
-• Năm ra đời: 01/2025
-• Cookie: 60 ngày (đo từ cookie site)
-• Độ đầy đủ: 6/6
-<b>Cảnh báo:</b> anh không được trỏ ads thẳng về hooked.so. Hãng chỉ nêu ví dụ đích là "a video or a post", nên anh hỏi trước xem landing page riêng có được tính không. Số cookie 60 là em đo từ cookie site đặt, hãng không công bố bằng văn bản, anh nên hỏi lại. Em chọn vì doanh thu $10,831/30 ngày, tăng 44%, và 21.529 lượt truy cập (TrustMRR). Trả hằng tháng qua PayPal, có thể phải duyệt, ngưỡng rút không công bố. Đăng ký: https://affiliates.hooked.so/register
-
-<b>Blort AI (getblort.com)</b>
-• Tính năng: Canvas AI phân tích video TikTok, Instagram, YouTube của mình và đối thủ rồi viết kịch bản, cho người làm nội dung
-• Giá bán: Dùng thử $1/7 ngày; Creator $39/tháng; Creator Pro $59/tháng; Business $399/tháng
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 01/2025
-• Cookie: 60 ngày (mặc định Rewardful)
+• Năm ra đời: 06/2025
+• Cookie: 60 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì hoa hồng trọn đời và doanh thu $6,828/30 ngày, nhưng đang giảm 20,7% (TrustMRR). Rủi ro lớn: sản phẩm đang được rao bán $40,000, chủ mới có thể đổi hoặc dừng chương trình. Cookie riêng của Blort và ngưỡng rút chỉ xem được sau khi đăng ký. Thiếu Google Ads: anh hỏi hãng có cho chạy ads không trước khi chi tiền. Đăng ký: https://blort-ai.getrewardful.com/signup
+Em chọn vì gói thấp nhất đã cho $150/khách/tháng, doanh thu $7,930/30 ngày, tăng 8,9%, nhưng MRR $9,857 lại giảm 5,6% (TrustMRR). Rút từ $50, giữ 30 ngày. Rủi ro: giá cao nên khó chốt khách, mới có 34 thuê bao. Thiếu Google Ads: anh hỏi hãng trước khi chi tiền. Đăng ký: https://affiliates.trysight.ai/signup
 
-<b>Blipix (blipix.pro)</b>
-• Tính năng: AI biến chủ đề hoặc kịch bản thành video không lộ mặt, tự đăng YouTube, TikTok, Instagram, cho người làm nội dung
-• Giá bán: Free 10 credits; Creator $39/tháng; Pro $69/tháng; Premium $129/tháng
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 02/2025
-• Cookie: 30 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì điều kiện trả rõ: ngày 5 hằng tháng qua Wise, rút từ $30. Rủi ro: sản phẩm cũng đang được rao bán, doanh thu chỉ còn $703/30 ngày, giảm 45,2% (TrustMRR). Thiếu Google Ads: anh hỏi hãng trước khi chi tiền. Đăng ký: https://blipix.pro/affiliate
+Đạt nhưng không chọn (4):
+- <b>TubeTube</b>: bộ kit affiliate cho dùng trong ads (có sẵn video cho Meta), nhưng hoa hồng chỉ xem được sau khi đăng ký.
+- <b>FlowShorts</b>: 30% mỗi đơn, không rõ có tính gia hạn.
+- <b>VoiceHue</b>: giá trị đơn thấp, gói không tự gia hạn.
+- <b>Client One</b>: doanh thu TrustMRR là số cũ từ 29/07/2026.
 
-Đạt nhưng không chọn (2):
-- <b>Authormity</b>: rất ít traffic, 34 lượt/30 ngày.
-- <b>AI Podcast Generator</b>: mạng Endorsely gắn cờ nghi gian lận cho mọi đơn từ ads; cookie mâu thuẫn, trang hãng ghi 60 ngày, cổng ghi 30.
+Loại (45):
+- Cấm bid tên hãng (26): ProspectZero (điều khoản trên cổng Endorsely), PostPlanify (theo điều khoản PromoteKit), Crush, AutoClip và 22 tên khác
+- Thiếu dữ liệu hoặc quá yếu (7): Zescale, Alchie, Miria…
+- Trùng ngách (5): VidMachine, Cituna…
+- Không phù hợp (4): Superpower for AI (Lemon Squeezy Affiliates đóng 31/03/2027), Sendable…
+- Chương trình đã đóng (2): Natively, FeedGuardians
+- Không có affiliate (1): Landy AI
 
-Loại (35):
-- Cấm bid tên hãng (32): Viraloop (theo điều khoản PromoteKit), SyncGTM, AIWriteBook, OpenShorts, Wireflow, ViralSky và 26 tên khác
-- Thiếu dữ liệu (2): RankClips, MyHair.AI
-- Không có chương trình affiliate (1): Notelify
-
-Em đã lưu cả 40 ứng viên vào reported_programs__ai-doi.md.
+Em đã lưu cả 51 ứng viên vào reported_programs__ai-doi.md.
