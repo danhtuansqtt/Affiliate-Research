@@ -1,44 +1,46 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 28/12/2026. Em xét 34 ứng viên: chọn 1, loại 33. Anh hỏi hãng về Google Ads bằng văn bản trước khi chi tiền quảng cáo nhé.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 29/12/2026. Em xét 30 ứng viên: chọn 2, loại 28. Cả 2 hãng CHƯA cho phép bằng chữ việc chạy Google Ads hay bid tên thương hiệu. Anh hỏi bằng văn bản trước khi chi tiền và tạm không bid tên thương hiệu.
 
-<b>Sidechair (sidechair.trading)</b>
-• Tính năng: Biểu đồ trên trình duyệt kèm gia sư AI, backtest Pine Script, phát lại phiên, giao dịch giả lập, cho trader tự học
-• Giá bán: Free $0; Pro $22/tháng hoặc $174/năm; Elite $74.50/tháng hoặc $594/năm; dùng thử Pro 7 ngày (chính chủ)
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+<b>1. RetireSeek (retireseek.com)</b>
+• Tính năng: AI rà soát kế hoạch hưu trí, lập lộ trình di sản và Coach hỏi đáp, cho người Mỹ sắp hoặc đã nghỉ hưu
+• Giá bán: Checkup lần đầu $0, sau đó $49/lần; Estate Roadmap $49/lần; Coach $19/tháng, $39/90 ngày hoặc $149/năm (chính chủ)
+• Hoa hồng affiliate: 40% recurring trọn đời gói Coach, 40% mỗi lần mua báo cáo (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 11/2026
+• Năm ra đời: 2026
 • Cookie: 90 ngày (chính chủ)
 • Độ đầy đủ: 5/6
 
-Em chọn vì đăng ký mở, tạo tài khoản là có link, không đòi số người theo dõi. Hãng trả hằng tháng qua PayPal hoặc Wise, không ngưỡng rút. Mỗi khách Pro mang về khoảng $6.60/tháng hoặc $52.20/năm, trước khi trừ thuế và hoàn tiền.
-Giá trên đang giảm 50% tới 15/01/2027. Giá thường của Pro là $44/tháng, Elite là $149/tháng.
-Link đăng ký: https://sidechair.trading/partners
+Em chọn vì một đơn dùng cho cả 5 site FlagSeek. Hãng ước tính anh nhận $17.64 mỗi Checkup trả phí, khoảng $7/tháng hoặc $54/năm mỗi khách Coach. Checkup đầu miễn phí không có hoa hồng.
+Hãng duyệt tay, trả hằng tháng qua Stripe Connect, giữ tối thiểu 30 ngày; ngưỡng rút không công bố. Còn thiếu Google Ads: anh hỏi hãng, ghi rõ kế hoạch chạy ads trong đơn, và hỏi luôn có trả về Việt Nam không, có tính RetireSeek không (đơn chỉ ghi FlagSeek và StateMatcher).
+Đăng ký: https://www.flagseek.com/partner/apply?source=retireseek
 
-<b>Còn thiếu 1 ô: Google Ads</b>
-Trang partners, bộ tài liệu đối tác và Terms không có câu nào về quảng cáo trả phí. Không nhắc tới không có nghĩa là được phép. Anh hỏi michael@sidechair.trading: có cho chạy Google Ads không, có được bid tên "Sidechair" không, có được dẫn thẳng về site không.
+<b>2. Beyond Replay (beyondreplay.com)</b>
+• Tính năng: Nhật ký giao dịch, backtest replay và huấn luyện viên AI, cho day trader và trader prop firm
+• Giá bán: Free €0; Starter €29/tháng; Pro €49/tháng; Elite €89/tháng; chưa VAT, Pro dùng thử 7 ngày (chính chủ)
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2026
+• Cookie: 90 ngày (chính chủ)
+• Độ đầy đủ: 5/6
+
+Em chọn vì đăng ký mở, mỗi khách Pro mang về €14.70/tháng. Hãng chuyển khoản hằng tháng, giữ 30 ngày; ngưỡng rút không công bố. Anh hỏi luôn có chuyển về Việt Nam không. Trang affiliate ghi có link ngay, điều khoản lại ghi hãng kích hoạt. Còn thiếu Google Ads: anh đọc điều kiện trong khu vực đối tác rồi hỏi hãng.
+Đăng ký: https://beyondreplay.com/partner/registrieren
 
 <b>Rủi ro</b>
-• Domain mới khoảng 5 tuần (đăng ký 19/11/2026), chưa có đánh giá độc lập. Hoa hồng trọn đời chỉ có giá trị nếu hãng còn hoạt động, nên anh thử ngân sách nhỏ trước.
-• Em chưa tra được công ty (Benjamin Capital Ventures LLC) trong sổ đăng ký bang Wyoming.
-• Traffic: không công bố.
+• Cả 2 domain mới đăng ký tháng 10/2026, chưa có đánh giá độc lập, traffic không công bố.
+• Beyond Replay do một người vận hành. FlagSeek được chấm dứt đối tác bất cứ lúc nào. Anh thử ngân sách nhỏ trước.
 
-<b>Tuân thủ khi chạy ads</b>
-• Google bắt xác minh dịch vụ tài chính ở 42 nước và vùng, gồm Anh và phần lớn châu Âu. Mỹ và Canada không nằm trong danh sách, nên anh nhắm hai nước này trước.
-• Không dùng góc crypto, forex hay tín hiệu giao dịch. Không hứa lợi nhuận, không khoe kết quả backtest (hãng cũng cấm hứa kết quả giao dịch).
-• Làm trang đích có nội dung thật, không chỉ chuyển tiếp. Ghi rõ ngay trên trang: đây là link affiliate, nội dung chỉ để học, không phải tư vấn tài chính, giao dịch có thể mất tiền.
+<b>Tuân thủ</b>
+• Ghi rõ link có hoa hồng (FTC), không hứa lợi nhuận, không gọi là tư vấn tài chính.
+• Google đã bắt xác minh dịch vụ tài chính ở Đức, Pháp, Ý, Áo, Hà Lan. Mỹ và Canada dự kiến đầu 2027 (nguồn thứ cấp).
+• Với Beyond Replay, tránh chữ "signals" trên quảng cáo và trang đích.
 
-<b>Suýt chọn nhưng loại</b>
-• <b>NorthOS (northos.ca)</b>: 20% trong 12 tháng, cookie 90 ngày, nhưng chỉ dành cho kế toán và người làm sổ sách Canada, form bắt chọn tỉnh bang. Anh muốn thử thì hỏi hello@northos.ca.
-• <b>TQIX (tqixquantum.com)</b>: 25% mỗi lần gia hạn, cookie 60 ngày, nhưng phải có trang nội dung, được mời qua Creem và gửi bài đầu cho hãng duyệt. Mỗi khách chỉ khoảng $1.96/tháng. Anh muốn thử thì hỏi tqix_admin@tqixquantum.com.
-• <b>Vyron OS (vyronos.com)</b>: lời chứng thực đáng ngờ, không tìm ra pháp nhân.
-• <b>Candlr (candlr.xyz)</b>: điều khoản cấm "paid clicks" mà không giải thích, chưa thấy có khách trả tiền.
+<b>Suýt chọn</b>
+• <b>TradeStats (tradestats.io)</b>: 60% trọn đời, cookie 90 ngày, nhưng bắt đồng ý "affiliate terms" mà không có link đọc. Muốn thử thì xin bản này qua support@tradestats.io.
+• <b>HelpDol (helpdol.com)</b>: 40% lợi nhuận, khoảng $4/tháng/khách, chỉ nhận đối tác đặt tại Mỹ.
 
-<b>29 ứng viên loại còn lại</b>
-• Cấm bid tên thương hiệu (8): Dilutracker, Elite Stock Research, TradeSave+, Backtestic, Nebiq, LPFT, Wheel Strategy Options, MagicVest.
-• Không phù hợp (7): TrainFlow, PrivatePlacement, Clear Formation, Fisklmate, MetaKit, Bitpont, ArbitBit.
-• Không có affiliate (6): AppealDesk, TaxRival, Forex News, WhyStockMove, HoldingsIntel, TallyMsg.
-• Không trả hoa hồng (2): Understand My Policy, Calcupedia.
-• Không mới (2): MetaBacktest, MyATMM.
-• Chưa rõ ngày ra mắt (2): Testfolio, Invertir es Vivir.
-• Chưa phát hành (1): Coin Cat. Thiếu dữ liệu (1): ApexVol.
+<b>26 ứng viên loại còn lại</b>
+• Cấm bid hoặc quảng cáo tên thương hiệu (13): Atradian, FinanzAcademy, HaltAlerts, Picckles, FractalCycles, Arc Research, Spectar FX, CoinScreens, Blockle, SuperKamouBot, Take Root Abroad, Moneyprinter Geeks, Altura Funded.
+• Không phù hợp (11): Goothy Law, TrueKept, ApexRate, DisputeAllIt, AI Voice Wallet, Nova AI, Copy My Profits, RugCheck AI, DeFiPulse, Pozer, PredScout.
+• Thiếu dữ liệu (2): 2RICH Capital, MajorityMind.
 
-Em đã lưu đủ 34 dòng vào reported_programs__tai-chinh-doi.md.
+Em đã lưu đủ 30 dòng vào reported_programs__tai-chinh-doi.md.
