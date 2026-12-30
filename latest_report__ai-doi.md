@@ -1,39 +1,42 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 29/12/2026: lượt này có 2 chương trình được chọn trong 51 ứng viên đã xét.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 30/12/2026: lượt này có 2 chương trình được chọn trong 34 ứng viên đã xét.
 
-<b>Cảnh báo chung:</b> không chương trình nào cho phép bằng văn bản việc bid tên hãng. Anh hỏi hãng và chờ trả lời trước khi chạy.
+<b>Cảnh báo chung:</b> cả 2 đều chưa xác minh được luật Google Ads, em không thấy câu nào cho phép hay cấm. Anh hỏi hãng và chờ trả lời bằng văn bản trước khi chạy.
 
-<b>ClimbX (climbx.so)</b>
-• Tính năng: AI gợi ý, viết và lên lịch bài đăng trên X theo giọng riêng, cho creator, founder và agency nhỏ
-• Giá bán: Dùng thử $1/7 ngày; Basic $29/tháng; Growth $29/tháng (giá gốc $39); Agency $199/tháng
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
+<b>Adstudio (useadstudio.com)</b>
+• Tính năng: AI agent tạo, quản lý và tối ưu quảng cáo Google, Meta, TikTok trong một khung chat, cho đội marketing
+• Giá bán: Hobby $19/tháng; Business $39/workspace/tháng; Enterprise báo giá riêng
+• Hoa hồng affiliate: 20% recurring 12 tháng (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 05/2026
+• Năm ra đời: 12/2025
+• Cookie: 30 ngày
+• Độ đầy đủ: 5/6
+Em chọn vì điều khoản hoa hồng rõ nhất, lấy link ngay sau khi đăng nhập. Doanh thu $741/30 ngày, giảm 10,2% (TrustMRR). Điểm yếu: trả thủ công, phải liên hệ hãng, ngưỡng rút không công bố. Thiếu Google Ads: anh hỏi hãng, kể cả việc dùng tên "Adstudio" (dễ nhầm với Spotify Ad Studio). Đăng ký: https://useadstudio.com/affiliate/signup
+
+<b>Getlead (getle.ad)</b>
+• Tính năng: AI tìm khách B2B, kiểm tra email và tự gửi cold email, cho đội sales, agency và startup
+• Giá bán: Trả theo email $0.03/email (nạp đầu $30/lần); Unlimited Outbound $697/tháng
+• Hoa hồng affiliate: 30% mỗi đơn mua gói (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 10/2025
 • Cookie: 60 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì hoa hồng trọn đời, ai cũng vào được, rút từ $50 qua PayPal hằng tháng. Doanh thu còn nhỏ: $932/30 ngày, giảm 17,2% (TrustMRR). Thiếu Google Ads: mạng Anderro chỉ cho quảng bá bằng cách hãng đã đồng ý, nên anh hỏi daniel@climbx.so trước. Đăng ký: https://anderro.com/join/climbx
+Em chọn vì doanh thu lớn hơn trong 2 chương trình: $4,336/30 ngày, nhưng đang giảm 37,2% (TrustMRR). Trang không nói có tính gia hạn không, cũng chưa rõ khoản nạp $30 có được tính hoa hồng. Thiếu Google Ads: anh hỏi cả ba điểm qua affiliates@getle.ad. Đăng ký: https://getle.ad/affiliate
 
-<b>Sight AI (trysight.ai)</b>
-• Tính năng: Theo dõi thương hiệu trên ChatGPT, Gemini, Perplexity và tự viết bài SEO/GEO, cho đội marketing và agency
-• Giá bán: Dùng thử 7 ngày; Core $500/tháng; Enterprise $2,500/tháng
-• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 06/2025
-• Cookie: 60 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì gói thấp nhất đã cho $150/khách/tháng, doanh thu $7,930/30 ngày, tăng 8,9%, nhưng MRR $9,857 lại giảm 5,6% (TrustMRR). Rút từ $50, giữ 30 ngày. Rủi ro: giá cao nên khó chốt khách, mới có 34 thuê bao. Thiếu Google Ads: anh hỏi hãng trước khi chi tiền. Đăng ký: https://affiliates.trysight.ai/signup
+Đạt nhưng không chọn (6):
+- <b>MomentumHive (momentumhive.app)</b>: chương trình duy nhất cho phép bid tên hãng bằng văn bản, 30% recurring, cookie 30 ngày. Nhưng Lemon Squeezy Affiliates đóng 31/03/2027 (nguồn chính chủ), lượt giới thiệu sau đó không được ghi nhận. Quy mô rất nhỏ: $19.50/30 ngày. Em không chọn, anh tự quyết.
+- <b>PandaStudio</b>: 30% chỉ tính một lần; nên hỏi hãng trước khi bid tên.
+- <b>vividsites</b>: phải duyệt theo nơi đăng bài, không công bố cookie.
+- <b>AutoAIShorts</b>: chỉ tính thanh toán đầu, không công bố cookie.
+- <b>ViewsMax</b>: 40% nhưng giá trị đơn thấp, từ $4/tháng; không ghi thời hạn.
+- <b>VClip</b>: 30% trọn đời nhưng MRR $0, không còn thuê bao; doanh thu $99/30 ngày (TrustMRR).
 
-Đạt nhưng không chọn (4):
-- <b>TubeTube</b>: bộ kit affiliate cho dùng trong ads (có sẵn video cho Meta), nhưng hoa hồng chỉ xem được sau khi đăng ký.
-- <b>FlowShorts</b>: 30% mỗi đơn, không rõ có tính gia hạn.
-- <b>VoiceHue</b>: giá trị đơn thấp, gói không tự gia hạn.
-- <b>Client One</b>: doanh thu TrustMRR là số cũ từ 29/07/2026.
+Loại (26):
+- Cấm bid tên hãng (8): Pozy, Veedio, Murmur, Bibby (theo điều khoản PromoteKit)…
+- Thiếu dữ liệu hoặc quá yếu (9): LeadBomb, Blip AI, Analytra…
+- Không phải công cụ AI (4): VantaUI, IGMsg…
+- Không phù hợp (2): Telestars, VideoAny
+- Chưa chắc ra mắt từ 2025 (1): ComicsAI, có dấu hiệu tồn tại từ 2024
+- Không phải affiliate bán hàng (1): SupWriter
+- Chương trình tạm dừng (1): Halo
 
-Loại (45):
-- Cấm bid tên hãng (26): ProspectZero (điều khoản trên cổng Endorsely), PostPlanify (theo điều khoản PromoteKit), Crush, AutoClip và 22 tên khác
-- Thiếu dữ liệu hoặc quá yếu (7): Zescale, Alchie, Miria…
-- Trùng ngách (5): VidMachine, Cituna…
-- Không phù hợp (4): Superpower for AI (Lemon Squeezy Affiliates đóng 31/03/2027), Sendable…
-- Chương trình đã đóng (2): Natively, FeedGuardians
-- Không có affiliate (1): Landy AI
-
-Em đã lưu cả 51 ứng viên vào reported_programs__ai-doi.md.
+Em đã lưu cả 34 ứng viên vào reported_programs__ai-doi.md.
