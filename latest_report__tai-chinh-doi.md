@@ -1,46 +1,42 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 29/12/2026. Em xét 30 ứng viên: chọn 2, loại 28. Cả 2 hãng CHƯA cho phép bằng chữ việc chạy Google Ads hay bid tên thương hiệu. Anh hỏi bằng văn bản trước khi chi tiền và tạm không bid tên thương hiệu.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 30/12/2026. Em xét 28 ứng viên: chọn 1, loại 27. Chương trình được chọn CHƯA cho phép bằng chữ việc chạy Google Ads hay bid tên thương hiệu, nên anh hỏi hãng trước khi chi tiền.
 
-<b>1. RetireSeek (retireseek.com)</b>
-• Tính năng: AI rà soát kế hoạch hưu trí, lập lộ trình di sản và Coach hỏi đáp, cho người Mỹ sắp hoặc đã nghỉ hưu
-• Giá bán: Checkup lần đầu $0, sau đó $49/lần; Estate Roadmap $49/lần; Coach $19/tháng, $39/90 ngày hoặc $149/năm (chính chủ)
-• Hoa hồng affiliate: 40% recurring trọn đời gói Coach, 40% mỗi lần mua báo cáo (chính chủ)
+<b>Awake Trader (awaketrader.com)</b>
+• Tính năng: Nhật ký giao dịch có AI, backtest và khóa rủi ro, cho trader cá nhân nói tiếng Tây Ban Nha/Bồ Đào Nha
+• Giá bán: Awake PRO $24/tháng; $0 nếu mở hoặc chuyển tài khoản Exness qua link đối tác và giữ tối thiểu $100 (chính chủ)
+• Hoa hồng affiliate: 44% recurring trọn đời (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
 • Năm ra đời: 2026
 • Cookie: 90 ngày (chính chủ)
 • Độ đầy đủ: 5/6
 
-Em chọn vì một đơn dùng cho cả 5 site FlagSeek. Hãng ước tính anh nhận $17.64 mỗi Checkup trả phí, khoảng $7/tháng hoặc $54/năm mỗi khách Coach. Checkup đầu miễn phí không có hoa hồng.
-Hãng duyệt tay, trả hằng tháng qua Stripe Connect, giữ tối thiểu 30 ngày; ngưỡng rút không công bố. Còn thiếu Google Ads: anh hỏi hãng, ghi rõ kế hoạch chạy ads trong đơn, và hỏi luôn có trả về Việt Nam không, có tính RetireSeek không (đơn chỉ ghi FlagSeek và StateMatcher).
-Đăng ký: https://www.flagseek.com/partner/apply?source=retireseek
-
-<b>2. Beyond Replay (beyondreplay.com)</b>
-• Tính năng: Nhật ký giao dịch, backtest replay và huấn luyện viên AI, cho day trader và trader prop firm
-• Giá bán: Free €0; Starter €29/tháng; Pro €49/tháng; Elite €89/tháng; chưa VAT, Pro dùng thử 7 ngày (chính chủ)
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2026
-• Cookie: 90 ngày (chính chủ)
-• Độ đầy đủ: 5/6
-
-Em chọn vì đăng ký mở, mỗi khách Pro mang về €14.70/tháng. Hãng chuyển khoản hằng tháng, giữ 30 ngày; ngưỡng rút không công bố. Anh hỏi luôn có chuyển về Việt Nam không. Trang affiliate ghi có link ngay, điều khoản lại ghi hãng kích hoạt. Còn thiếu Google Ads: anh đọc điều kiện trong khu vực đối tác rồi hỏi hãng.
-Đăng ký: https://beyondreplay.com/partner/registrieren
+Em chọn vì hoa hồng cao và trọn đời, khoảng $10.56/tháng mỗi khách (em tự tính, chưa trừ phí). Đăng ký không cần duyệt. Hãng trả ngày 15 hằng tháng qua USDT, chuyển khoản hoặc PayPal, rút từ $25. Traffic không công bố.
+Còn thiếu Google Ads: trang affiliate và Terms không nhắc tới quảng cáo trả phí, điều khoản trong tài khoản affiliate em chưa xem được. Anh gửi legal@awaketrader.com hỏi rõ có được chạy Google Ads và bid "Awake Trader" không, và khách dùng PRO miễn phí qua Exness có được tính hoa hồng không.
+Đăng ký: https://app.awaketrader.com/afiliados
 
 <b>Rủi ro</b>
-• Cả 2 domain mới đăng ký tháng 10/2026, chưa có đánh giá độc lập, traffic không công bố.
-• Beyond Replay do một người vận hành. FlagSeek được chấm dứt đối tác bất cứ lúc nào. Anh thử ngân sách nhỏ trước.
+• Hãng không nêu pháp nhân, người sáng lập chỉ ghi "R.M.". Em chưa thấy đánh giá độc lập.
+• PRO miễn phí khi mở tài khoản Exness có thể làm mất đơn trả tiền.
+• Testimonial trên trang affiliate do hãng tự ghi là "ilustrativos" (minh họa), anh đừng dùng làm bằng chứng thu nhập.
+• Máy tính hoa hồng của hãng còn tính gói năm $59 đã ngừng bán, nên số thu nhập minh họa không còn đúng.
+• Cookie hãng ghi 90 ngày, còn tài liệu Whop ghi mặc định 30 ngày. App ghi hoa hồng quản lý qua Whop, nên anh hỏi lại số nào áp dụng.
+• Whop cấm chạy ads trên từ khóa "Whop" và các cụm có chữ này. Anh tránh hẳn.
 
 <b>Tuân thủ</b>
-• Ghi rõ link có hoa hồng (FTC), không hứa lợi nhuận, không gọi là tư vấn tài chính.
-• Google đã bắt xác minh dịch vụ tài chính ở Đức, Pháp, Ý, Áo, Hà Lan. Mỹ và Canada dự kiến đầu 2027 (nguồn thứ cấp).
-• Với Beyond Replay, tránh chữ "signals" trên quảng cáo và trang đích.
+• Site quảng bá broker forex Exness, trong khi Google siết CFD/forex và có thể từ chối trang affiliate có nội dung liên quan. Anh không trỏ ads tới /partners/exness, không dùng từ khóa broker, forex hay tín hiệu, chỉ nói "nhật ký giao dịch".
+• Tây Ban Nha và Bồ Đào Nha nằm trong danh sách phải xác minh dịch vụ tài chính với Google. Bên không bán dịch vụ tài chính vẫn có thể bị yêu cầu.
+• Không hứa lợi nhuận. Hãng ghi AI không phải tư vấn tài chính và người dùng phải từ 18 tuổi.
 
-<b>Suýt chọn</b>
-• <b>TradeStats (tradestats.io)</b>: 60% trọn đời, cookie 90 ngày, nhưng bắt đồng ý "affiliate terms" mà không có link đọc. Muốn thử thì xin bản này qua support@tradestats.io.
-• <b>HelpDol (helpdol.com)</b>: 40% lợi nhuận, khoảng $4/tháng/khách, chỉ nhận đối tác đặt tại Mỹ.
+<b>Đã đào sâu nhưng loại</b>
+• <b>Invoo (invoo.es)</b>: 20% trong 12 tháng, cookie 90 ngày, nhưng điều khoản cấm bid thương hiệu "Invoo".
+• <b>Momentum Hunter (themomentumhunter.com)</b>: 40% recurring, nhưng bán tín hiệu cổ phiếu và ETF crypto, dễ bị Google Ads từ chối; kết quả chỉ là backtest.
 
-<b>26 ứng viên loại còn lại</b>
-• Cấm bid hoặc quảng cáo tên thương hiệu (13): Atradian, FinanzAcademy, HaltAlerts, Picckles, FractalCycles, Arc Research, Spectar FX, CoinScreens, Blockle, SuperKamouBot, Take Root Abroad, Moneyprinter Geeks, Altura Funded.
-• Không phù hợp (11): Goothy Law, TrueKept, ApexRate, DisputeAllIt, AI Voice Wallet, Nova AI, Copy My Profits, RugCheck AI, DeFiPulse, Pozer, PredScout.
-• Thiếu dữ liệu (2): 2RICH Capital, MajorityMind.
+<b>25 ứng viên loại còn lại</b>
+• Cấm bid thương hiệu (8): StrikeGEX, GEX Levels, TideView, Offer Smart, Geld Kompass, MaxRechnung, YourPlanLab, Opsly Studio.
+• Không phù hợp (4): AscendTrade, Tradex, MARCO, TradePass.
+• Không đủ mới (3): FibAlgo, Trend Friend, DayTrader Canada.
+• Không có affiliate (6): Option Wheel Tracker, Wheelfolio, Tradavity, Infnits, Cashsembly, Credit Card Guru.
+• Chưa rõ ngày ra mắt (2): LedgerLane, HK Life Templates.
+• Thiếu bằng chứng (1): MoneyPilot.
+• Trùng (1): MoneyCapp.
 
-Em đã lưu đủ 30 dòng vào reported_programs__tai-chinh-doi.md.
+Em đã lưu đủ 28 dòng vào reported_programs__tai-chinh-doi.md.
