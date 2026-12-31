@@ -1,42 +1,51 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 30/12/2026. Em xét 28 ứng viên: chọn 1, loại 27. Chương trình được chọn CHƯA cho phép bằng chữ việc chạy Google Ads hay bid tên thương hiệu, nên anh hỏi hãng trước khi chi tiền.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 31/12/2026. Em xét 26 ứng viên: chọn 2, loại 24. Cả 2 chương trình CHƯA cho phép bằng chữ việc chạy Google Ads hay bid tên thương hiệu, nên anh hỏi hãng trước khi chi tiền.
 
-<b>Awake Trader (awaketrader.com)</b>
-• Tính năng: Nhật ký giao dịch có AI, backtest và khóa rủi ro, cho trader cá nhân nói tiếng Tây Ban Nha/Bồ Đào Nha
-• Giá bán: Awake PRO $24/tháng; $0 nếu mở hoặc chuyển tài khoản Exness qua link đối tác và giữ tối thiểu $100 (chính chủ)
-• Hoa hồng affiliate: 44% recurring trọn đời (chính chủ)
+<b>Profitabul (profitabul.com)</b>
+• Tính năng: Phân tích futures ES/NQ/CL/GC, nhật ký giao dịch và AI coach, cho day trader
+• Giá bán: All Access $79/tháng hoặc $790/năm; Stats &amp; Journal $39/tháng hoặc $359/năm (chính chủ)
+• Hoa hồng affiliate: 20% recurring 12 tháng (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2026
+• Năm ra đời: 2025
 • Cookie: 90 ngày (chính chủ)
 • Độ đầy đủ: 5/6
 
-Em chọn vì hoa hồng cao và trọn đời, khoảng $10.56/tháng mỗi khách (em tự tính, chưa trừ phí). Đăng ký không cần duyệt. Hãng trả ngày 15 hằng tháng qua USDT, chuyển khoản hoặc PayPal, rút từ $25. Traffic không công bố.
-Còn thiếu Google Ads: trang affiliate và Terms không nhắc tới quảng cáo trả phí, điều khoản trong tài khoản affiliate em chưa xem được. Anh gửi legal@awaketrader.com hỏi rõ có được chạy Google Ads và bid "Awake Trader" không, và khách dùng PRO miễn phí qua Exness có được tính hoa hồng không.
-Đăng ký: https://app.awaketrader.com/afiliados
+Em chọn vì số liệu rõ, đăng ký miễn phí, duyệt trong 24 giờ. All Access gói tháng cho khoảng $15.80/tháng mỗi khách (em tự tính); khách vào bằng khuyến mãi $1 thì tháng đầu chỉ khoảng $0.20.
+Còn thiếu Google Ads: hãng ghi được quảng bá trên "any platform", nhưng câu này không nhắc quảng cáo trả phí nên không phải là cho phép.
+Tiền rút từ $50 qua Stripe Express, em chưa xác minh trả được về Việt Nam. Anh gửi support@profitabul.com hỏi cả hai việc: chạy Google Ads/bid "Profitabul" và nhận tiền ở Việt Nam.
+Đăng ký: https://www.profitabul.com/become-affiliate
 
-<b>Rủi ro</b>
-• Hãng không nêu pháp nhân, người sáng lập chỉ ghi "R.M.". Em chưa thấy đánh giá độc lập.
-• PRO miễn phí khi mở tài khoản Exness có thể làm mất đơn trả tiền.
-• Testimonial trên trang affiliate do hãng tự ghi là "ilustrativos" (minh họa), anh đừng dùng làm bằng chứng thu nhập.
-• Máy tính hoa hồng của hãng còn tính gói năm $59 đã ngừng bán, nên số thu nhập minh họa không còn đúng.
-• Cookie hãng ghi 90 ngày, còn tài liệu Whop ghi mặc định 30 ngày. App ghi hoa hồng quản lý qua Whop, nên anh hỏi lại số nào áp dụng.
-• Whop cấm chạy ads trên từ khóa "Whop" và các cụm có chữ này. Anh tránh hẳn.
+<b>Treyton (treyton.app)</b>
+• Tính năng: Hóa đơn, chi phí, tính thuế IVA/IRPF cho thợ tự do ở Tây Ban Nha và Mỹ Latinh
+• Giá bán: Solo 19 €/tháng; Equipo 39 €/tháng; dùng thử 7 ngày (chính chủ)
+• Hoa hồng affiliate: Solo 70 €/khách; Equipo 140 €/khách, trả dần trong 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 2026
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
+
+Em chọn vì ngách hóa đơn ít vướng chính sách Google. Hãng trả thứ Hai hằng tuần qua Wise hoặc SEPA, không ngưỡng tối thiểu. Khách hủy sớm thì hoa hồng dừng.
+Hãng duyệt tay trong 48 giờ và ưu tiên người có tệp khán giả autónomos (người làm tự do), nên có thể từ chối người chỉ chạy ads.
+Còn thiếu Google Ads và Cookie: anh gửi soporte@treyton.app hỏi có được chạy Google Ads, bid "Treyton" không, và cookie bao nhiêu ngày.
+Đăng ký: https://treyton.app/programa-afiliados
+
+<b>Rủi ro chung</b>
+Cả hai còn rất mới, em chưa thấy đánh giá độc lập, traffic không công bố. Treyton mới có 10+ lượt tải trên Google Play.
 
 <b>Tuân thủ</b>
-• Site quảng bá broker forex Exness, trong khi Google siết CFD/forex và có thể từ chối trang affiliate có nội dung liên quan. Anh không trỏ ads tới /partners/exness, không dùng từ khóa broker, forex hay tín hiệu, chỉ nói "nhật ký giao dịch".
-• Tây Ban Nha và Bồ Đào Nha nằm trong danh sách phải xác minh dịch vụ tài chính với Google. Bên không bán dịch vụ tài chính vẫn có thể bị yêu cầu.
-• Không hứa lợi nhuận. Hãng ghi AI không phải tư vấn tài chính và người dùng phải từ 18 tuổi.
+• Profitabul: ghi rõ rủi ro thua lỗ và quan hệ affiliate, không hứa lợi nhuận, không quảng cáo như tín hiệu giao dịch.
+• Treyton: không hứa "đúng luật thuế", tránh từ khóa vay, đầu tư, tư vấn thuế. Google có thể đòi xác minh dịch vụ tài chính ở Tây Ban Nha.
 
 <b>Đã đào sâu nhưng loại</b>
-• <b>Invoo (invoo.es)</b>: 20% trong 12 tháng, cookie 90 ngày, nhưng điều khoản cấm bid thương hiệu "Invoo".
-• <b>Momentum Hunter (themomentumhunter.com)</b>: 40% recurring, nhưng bán tín hiệu cổ phiếu và ETF crypto, dễ bị Google Ads từ chối; kết quả chỉ là backtest.
+• <b>Onyx Trading Live</b>: forex/CFD, copy trading, chợ robot nên dễ bị Google từ chối; không nêu pháp nhân, số quảng bá không khớp.
+• <b>VeloFlow</b>: cần ngân hàng Mỹ và W-9; link chỉ được dùng trong bài đăng của mình.
+• <b>Strategy Monitor Pro</b>: chỉ trả Pix (Brazil), khoảng $0.60/tháng mỗi khách.
 
-<b>25 ứng viên loại còn lại</b>
-• Cấm bid thương hiệu (8): StrikeGEX, GEX Levels, TideView, Offer Smart, Geld Kompass, MaxRechnung, YourPlanLab, Opsly Studio.
-• Không phù hợp (4): AscendTrade, Tradex, MARCO, TradePass.
-• Không đủ mới (3): FibAlgo, Trend Friend, DayTrader Canada.
-• Không có affiliate (6): Option Wheel Tracker, Wheelfolio, Tradavity, Infnits, Cashsembly, Credit Card Guru.
-• Chưa rõ ngày ra mắt (2): LedgerLane, HK Life Templates.
-• Thiếu bằng chứng (1): MoneyPilot.
-• Trùng (1): MoneyCapp.
+<b>21 ứng viên loại còn lại</b>
+• Cấm bid thương hiệu (10): Patrimo, Invoicor, Invoice Studio, XF Charts, Sigmantra, MeruIQ, ContentsKeeper, ImmoFluss, AdminLanding, MarketGeist.
+• Không phù hợp (3): TaxLayer, SnapFind, Keel.
+• Thiếu dữ liệu (3): Tankiya, Trade Journal, Homvi.
+• Không có affiliate (3): Cash Aint One, Simple Tax Calculator, Invoice Mint.
+• Không đủ mới (1): Alivia Finance.
+• Không phải affiliate (1): ALL.
 
-Em đã lưu đủ 28 dòng vào reported_programs__tai-chinh-doi.md.
+Em đã lưu đủ 26 dòng vào reported_programs__tai-chinh-doi.md.
