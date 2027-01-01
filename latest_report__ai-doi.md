@@ -1,39 +1,45 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 31/12/2026: lượt này có 2 chương trình được chọn trong 47 ứng viên đã xét.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 01/01/2027: lượt này có 3 chương trình được chọn trong 55 ứng viên đã xét.
 
-<b>Cảnh báo chung:</b> cả 2 đều chưa xác minh được luật Google Ads, em không thấy câu nào cấm, cũng không có câu nào cho phép. Anh hỏi hãng và chờ trả lời bằng văn bản trước khi chạy.
+<b>Cảnh báo chung:</b> cả 3 đều chưa xác minh được luật Google Ads. Em không thấy câu nào cấm hay cho phép. Anh chờ hãng trả lời bằng văn bản rồi hãy chạy.
 
-<b>Genlook (genlook.app)</b>
-• Tính năng: AI cho khách thử quần áo trên ảnh của mình, cho shop thời trang Shopify và WooCommerce
-• Giá bán: Free (10 lượt thử/tháng); Starter $19.99/tháng; Growth $29/tháng; Pro $79/tháng
-• Hoa hồng affiliate: 30% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 2025
-• Cookie: 30 ngày
-• Độ đầy đủ: 5/6
-Em chọn vì hoa hồng tính lặp lại 12 tháng, vào miễn phí, có link ngay. 30% chỉ tính tiền gói của shop Shopify, sau khi trừ phí Shopify, không tính phí dùng vượt hạn mức; trang không nói shop WooCommerce có được tính hay không. Khách phải cài app trong 30 ngày từ lúc mở link. Khách mua là chủ shop, không phải người mua quần áo. Số trên TrustMRR đã dừng đồng bộ từ 21/10/2026 nên không có doanh thu hiện tại đáng tin. Rút từ $50 qua PayPal hoặc ngân hàng. Thiếu Google Ads: anh hỏi partnerships@genlook.app. Đăng ký: https://partners.genlook.app/sign-up
-
-<b>CheckVibe (checkvibe.dev)</b>
-• Tính năng: AI quét lỗ hổng bảo mật website, mã nguồn và cloud, đưa cách sửa, cho người làm app bằng AI
-• Giá bán: Free; Starter €24/tháng; Pro €39/tháng; Max €69/tháng; Team €290/tháng; Business €490/tháng; Trust €990/tháng; Enterprise báo giá riêng
-• Hoa hồng affiliate: 30% một lần (chính chủ)
+<b>Antwork (antwork.io)</b>
+• Tính năng: AI agent soạn, lên lịch và đăng bài lên 14 mạng xã hội, cho thương hiệu nhỏ và agency
+• Giá bán: Free; Pro $19/tháng; Business $29/tháng; Scale $39/tháng; Agency $89/tháng
+• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
 • Năm ra đời: 02/2026
-• Cookie: 30 ngày
+• Cookie: 90 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì doanh thu đang tăng: $737/30 ngày, +16.5% (TrustMRR). Hoa hồng chỉ tính lần trả đầu, gói năm tính cả năm. Điều khoản cấm dùng tên và logo CheckVibe khi chưa có đồng ý bằng văn bản, nên anh phải xin trước khi đưa tên này vào quảng cáo. Trả hằng tháng từ €50. Thiếu Google Ads: anh hỏi luôn cả hai việc qua support@checkvibe.dev. Đăng ký: https://checkvibe.dev/affiliate
+Em chọn vì hoa hồng trả trọn đời và cookie dài. Doanh thu $1,584/30 ngày, giảm 26.1%, nhưng MRR tăng 55.8% lên $961 (TrustMRR). Có người duyệt từng đơn, giữ tiền 60 ngày, trả tiền mặt hằng tháng. Thiếu Google Ads: anh ghi rõ kênh này trong đơn để hãng trả lời. Đăng ký: https://antwork.io/partners
 
-Đạt nhưng không chọn (5):
-- <b>FaceKit (facekitapp.com)</b>: doanh thu lớn nhất lượt này, $25,759/30 ngày, hoa hồng 60% mỗi đơn. Em vẫn không chọn vì chưa rõ traffic trả phí có hợp lệ, không ghi hoa hồng một lần hay recurring, giá trong ví dụ hoa hồng mâu thuẫn với trang giá, và app chấm điểm ngoại hình nên cần xem lại chính sách Google Ads.
-- <b>BeatMotion</b>: 30% trọn đời nhưng doanh thu $397/30 ngày, giảm 40.1%; không công bố cookie.
-- <b>Renov</b>: 35% mỗi đơn, không ghi rõ một lần hay recurring; phải duyệt; doanh thu $269/30 ngày.
-- <b>Crawlly AI</b>: gần như chưa có khách, 2 gói đang trả tiền, $209/30 ngày.
-- <b>MakeShots</b>: cookie 365 ngày nhưng doanh thu chỉ $46/30 ngày, giảm 50%.
+<b>Reframe (reframe.cx)</b>
+• Tính năng: AI nghe điện thoại tiếng Ả Rập và tiếng Anh, tóm tắt qua WhatsApp, cho nhà hàng, phòng khám
+• Giá bán: Starter $135/tháng; Growth từ $200/tháng; Custom báo giá riêng
+• Hoa hồng affiliate: 20% recurring 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Dub Partners)
+• Năm ra đời: 03/2026
+• Cookie: 90 ngày (mặc định Dub)
+• Độ đầy đủ: 5/6
+Em chọn vì giá cao, khoảng $27 đến $40/khách/tháng. Rủi ro: mới có 4 thuê bao, doanh thu $480/30 ngày (+615.3%), khách chủ yếu ở Ai Cập, Ả Rập Xê Út, UAE. Nút đăng ký chỉ dẫn tới trang liên hệ. Thiếu Google Ads: anh hỏi khi liên hệ, rồi đọc luật riêng trong Dub. Đăng ký: https://reframe.cx/partners
 
-Loại (40):
-- Cấm bid tên hãng (28): RaisedHand (doanh thu $4,765/30 ngày), Xagio, Carve, Claras, Baz Studio…
-- Không phải công cụ AI (4): AI Persona Method, StudyFoc.us, JobBeacon, Zumie
-- Bằng chứng quá yếu (4): Field Lab, Peel, IndiePilot, Niches Hunter
-- Không phù hợp (3): Altershot, Talkie, Syro
-- Không phải affiliate bán hàng (1): Tesla Wrap Designer
+<b>Mono (mono.chat)</b>
+• Tính năng: AI chat gộp GPT, Claude, Gemini, Perplexity, tự chọn mô hình hợp từng câu hỏi
+• Giá bán: Mono $20/tháng; Pro $34/tháng; Max $96/tháng (chưa VAT)
+• Hoa hồng affiliate: một lần mỗi khách, gói tháng €15/€25/€55, gói năm €30/€50/€150 theo gói Mono/Pro/Max (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 01/2026
+• Cookie: không công bố
+• Độ đầy đủ: 4/6
+Em chọn vì doanh thu lớn nhất: $12,315/30 ngày, giảm 25%, nhưng MRR tăng 4.4%. Khách gia hạn không tính hoa hồng. Điều khoản cấm dùng tên Mono khi chưa có đồng ý bằng văn bản. Thiếu Google Ads và cookie: anh hỏi cả hai, kèm việc dùng tên Mono, khi xin link qua hi@mono.chat. Trang partner: https://mono.chat/partner/
 
-Em đã lưu cả 47 ứng viên vào reported_programs__ai-doi.md.
+Đạt nhưng không chọn (2):
+- <b>Nowledge Mem</b>: 30% nhưng hiện chỉ tính lần trả đầu, không công bố cookie.
+- <b>AgentKit</b>: 20% một lần, doanh thu còn $257/30 ngày, giảm 88.7%, chưa rõ lý do.
+
+Loại (50):
+- Cấm bid tên hãng hoặc quảng cáo trả phí (26): JayMaker (doanh thu $13,051/30 ngày), CaptureFlow, Klasoo, Publbee… Trong đó TranscriptFetch, Download YouTube Transcripts (PromoteKit) và ReplicAds (Tolt) bị loại theo điều khoản chung của mạng affiliate, không phải luật riêng của hãng (tin cậy trung bình).
+- Thiếu dữ liệu hoặc bằng chứng yếu (7): JustCopy, Infinia, QuickVOC…
+- Trả bằng credit, quà, không trả tiền (5): OpenTweet, JetMotion…
+- Lý do khác (12): ra mắt trước 2025, chương trình chưa mở hoặc đã đóng, không phải công cụ AI…
+
+Em đã lưu cả 55 ứng viên vào reported_programs__ai-doi.md.
