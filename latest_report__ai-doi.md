@@ -1,45 +1,37 @@
-Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 01/01/2027: lượt này có 3 chương trình được chọn trong 55 ứng viên đã xét.
+Em gửi anh báo cáo scout affiliate của đội agent (routine tự động), chủ đề AI, ngày 02/01/2027: lượt này có 2 chương trình được chọn trong 60 ứng viên đã xét.
 
-<b>Cảnh báo chung:</b> cả 3 đều chưa xác minh được luật Google Ads. Em không thấy câu nào cấm hay cho phép. Anh chờ hãng trả lời bằng văn bản rồi hãy chạy.
+<b>Cảnh báo chung:</b> cả 2 chương trình được chọn đều không có văn bản cho phép chạy Google Ads. Em chỉ không thấy câu cấm, như vậy chưa phải là được phép. Anh hỏi hãng và chờ trả lời bằng văn bản rồi hãy chi tiền.
 
-<b>Antwork (antwork.io)</b>
-• Tính năng: AI agent soạn, lên lịch và đăng bài lên 14 mạng xã hội, cho thương hiệu nhỏ và agency
-• Giá bán: Free; Pro $19/tháng; Business $29/tháng; Scale $39/tháng; Agency $89/tháng
+<b>Prosperian (prosperian.co)</b>
+• Tính năng: AI agent tìm và liên hệ khách B2B qua email, LinkedIn, điện thoại, cho đội sales
+• Giá bán: Dùng thử 14 ngày; Pro €150/người/tháng; Pro trả theo năm €120/người/tháng; Entreprise báo giá riêng (chính chủ)
+• Hoa hồng affiliate: 50% recurring trọn đời (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Affonso)
+• Năm ra đời: 07/2025 (nguồn phụ)
+• Cookie: 30 ngày
+• Độ đầy đủ: 5/6
+Em chọn vì hoa hồng cao, khoảng €75/người dùng/tháng với gói Pro trả theo tháng, không tính gói Entreprise và tiền nạp credit. Tiền giữ 30 ngày, hãng có quyền từ chối đơn. Rủi ro: site tiếng Pháp, bán cho doanh nghiệp, mới có 7 thuê bao; doanh thu $2,435/30 ngày nhưng MRR chỉ $375 (TrustMRR). Điều khoản bắt ghi rõ nội dung là quảng cáo ("Publicité" hoặc "Collaboration commerciale"). Thiếu Google Ads: anh đăng ký, đọc luật trong cổng rồi hỏi hãng. Đăng ký: https://prosperian.affonso.io/auth
+
+<b>Draftly (draftly.space)</b>
+• Tính năng: AI dựng website 3D có hiệu ứng cuộn điện ảnh từ một câu mô tả, cho freelancer, agency
+• Giá bán: Mẫu lẻ $20/lần; Basic $25/tháng; Basic Plus $40/tháng; Pro $60/tháng; Premium $200/tháng; Yearly $379/năm; Lifetime $499/lần; Lifetime + Drops $999/lần; Managed $99/tháng; Managed Pro $199/tháng (chính chủ)
 • Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 02/2026
-• Cookie: 90 ngày
+• Năm ra đời: 12/2025 (nguồn phụ)
+• Cookie: 30 ngày
 • Độ đầy đủ: 5/6
-Em chọn vì hoa hồng trả trọn đời và cookie dài. Doanh thu $1,584/30 ngày, giảm 26.1%, nhưng MRR tăng 55.8% lên $961 (TrustMRR). Có người duyệt từng đơn, giữ tiền 60 ngày, trả tiền mặt hằng tháng. Thiếu Google Ads: anh ghi rõ kênh này trong đơn để hãng trả lời. Đăng ký: https://antwork.io/partners
+Em chọn vì 30% tính cho mọi đơn, gồm gia hạn (trang không nêu giới hạn thời gian), rút từ $10, trả cuối tháng. Rủi ro: doanh thu $6,198/30 ngày, giảm 33.4% (TrustMRR), và hãng đang rao bán $250,000, chủ mới có thể đổi chương trình. Thiếu Google Ads: anh hỏi hãng trước. Lấy link trong tài khoản, mục Profile → Affiliate. Hướng dẫn: https://www.draftly.space/docs/affiliate-program
 
-<b>Reframe (reframe.cx)</b>
-• Tính năng: AI nghe điện thoại tiếng Ả Rập và tiếng Anh, tóm tắt qua WhatsApp, cho nhà hàng, phòng khám
-• Giá bán: Starter $135/tháng; Growth từ $200/tháng; Custom báo giá riêng
-• Hoa hồng affiliate: 20% recurring 12 tháng (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (chỉ xem sau khi đăng ký Dub Partners)
-• Năm ra đời: 03/2026
-• Cookie: 90 ngày (mặc định Dub)
-• Độ đầy đủ: 5/6
-Em chọn vì giá cao, khoảng $27 đến $40/khách/tháng. Rủi ro: mới có 4 thuê bao, doanh thu $480/30 ngày (+615.3%), khách chủ yếu ở Ai Cập, Ả Rập Xê Út, UAE. Nút đăng ký chỉ dẫn tới trang liên hệ. Thiếu Google Ads: anh hỏi khi liên hệ, rồi đọc luật riêng trong Dub. Đăng ký: https://reframe.cx/partners
+Đạt nhưng không chọn (1):
+- <b>Rendery3D</b>: 30% nhưng chỉ trả một lần, mới 2 thuê bao, MRR $90; cấm "aggressive marketing" mà không định nghĩa.
 
-<b>Mono (mono.chat)</b>
-• Tính năng: AI chat gộp GPT, Claude, Gemini, Perplexity, tự chọn mô hình hợp từng câu hỏi
-• Giá bán: Mono $20/tháng; Pro $34/tháng; Max $96/tháng (chưa VAT)
-• Hoa hồng affiliate: một lần mỗi khách, gói tháng €15/€25/€55, gói năm €30/€50/€150 theo gói Mono/Pro/Max (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 01/2026
-• Cookie: không công bố
-• Độ đầy đủ: 4/6
-Em chọn vì doanh thu lớn nhất: $12,315/30 ngày, giảm 25%, nhưng MRR tăng 4.4%. Khách gia hạn không tính hoa hồng. Điều khoản cấm dùng tên Mono khi chưa có đồng ý bằng văn bản. Thiếu Google Ads và cookie: anh hỏi cả hai, kèm việc dùng tên Mono, khi xin link qua hi@mono.chat. Trang partner: https://mono.chat/partner/
+Loại (57):
+- Cấm bid tên hãng hoặc quảng cáo trả phí (7): luật của chính hãng có Kolbo.AI (doanh thu $111,463/30 ngày), Magic, Chatwith, Supergrow, getfund. LocalRank.so và StencilPro bị loại theo luật chung của mạng Tolt, không phải luật của hãng (tin cậy trung bình).
+- Bằng chứng yếu hoặc thiếu dữ liệu (19): CrawlChat, Reclip, ForkAds, Wazzap AI…
+- Chương trình chưa mở hoặc đã đóng (12): DictationDaddy, Framenet, Speel…
+- Không phải công cụ AI (6): OpenDialer, GetXAPI…
+- Không hợp để chạy ads (5): Kickly (cá cược), PeptIQ (peptide)…
+- Trả bằng credit, hoàn tiền hoặc chỉ là mời bạn bè (5): APIPod, FlyRouter…
+- Lý do khác (3): Produktstudio.ai ngừng ngày 28/02/2027, doloc có từ 2024, GAIA chưa rõ ngày ra mắt.
 
-Đạt nhưng không chọn (2):
-- <b>Nowledge Mem</b>: 30% nhưng hiện chỉ tính lần trả đầu, không công bố cookie.
-- <b>AgentKit</b>: 20% một lần, doanh thu còn $257/30 ngày, giảm 88.7%, chưa rõ lý do.
-
-Loại (50):
-- Cấm bid tên hãng hoặc quảng cáo trả phí (26): JayMaker (doanh thu $13,051/30 ngày), CaptureFlow, Klasoo, Publbee… Trong đó TranscriptFetch, Download YouTube Transcripts (PromoteKit) và ReplicAds (Tolt) bị loại theo điều khoản chung của mạng affiliate, không phải luật riêng của hãng (tin cậy trung bình).
-- Thiếu dữ liệu hoặc bằng chứng yếu (7): JustCopy, Infinia, QuickVOC…
-- Trả bằng credit, quà, không trả tiền (5): OpenTweet, JetMotion…
-- Lý do khác (12): ra mắt trước 2025, chương trình chưa mở hoặc đã đóng, không phải công cụ AI…
-
-Em đã lưu cả 55 ứng viên vào reported_programs__ai-doi.md.
+Em đã lưu cả 60 ứng viên vào reported_programs__ai-doi.md.
