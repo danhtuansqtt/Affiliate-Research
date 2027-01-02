@@ -1,52 +1,56 @@
-Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 01/01/2027. Em xét 34 ứng viên: chọn 2, loại 32. Cả 2 chương trình CHƯA cho phép bằng chữ việc chạy Google Ads hay bid tên thương hiệu, nên anh hỏi hãng trước khi chi tiền.
+Anh ơi, đây là báo cáo của đội agent, chủ đề Tài chính, ngày 02/01/2027. Em xét 36 ứng viên: chọn 2, loại 34. Hai điều anh cần biết trước: hoa hồng mỗi khách của cả 2 đều thấp so với chi phí ads, và chưa hãng nào có văn bản cho phép chạy Google Ads.
 
-<b>Yield Theory (yieldtheory.app)</b>
-• Tính năng: Báo cáo phân tích cổ phiếu Mỹ, Anh, Ấn Độ kèm khóa học, cho nhà đầu tư cá nhân
-• Giá bán: Monthly $39/tháng; Annual $249/năm; Founding Lifetime $399/lần (chính chủ) — giá Mỹ
-• Hoa hồng affiliate: 30% recurring trọn đời (chính chủ)
-• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố quy định riêng; Whop cấm ads với từ khóa chứa "Whop")
-• Năm ra đời: 2026 (theo domain)
+<b>RentalProfit (rentalprofit.app)</b>
+• Tính năng: Theo dõi doanh thu, chi phí, công suất phòng và lợi nhuận nhà cho thuê, cho chủ nhà nhỏ và host Airbnb
+• Giá bán: Basic free tới 2 căn; Starter $9/tháng; Pro $19/tháng; Business $49/tháng; dùng thử 14 ngày (chính chủ)
+• Hoa hồng affiliate: 20% recurring 12 tháng (chính chủ)
+• Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
+• Năm ra đời: 05/2026 (theo domain)
 • Cookie: 30 ngày (chính chủ)
 • Độ đầy đủ: 5/6
 
-Em chọn vì hoa hồng kéo dài và đăng ký miễn phí; gói tháng được khoảng $11.70/tháng mỗi khách (em tự tính). Gói $399 chưa rõ có tính hoa hồng không.
-<b>Cảnh báo:</b> 10/23 khuyến nghị ở trang thành tích đăng ngày 09/09/2026 nhưng tính giá từ 12/2025 đến 02/2026, trước cả ngày đăng ký domain (08/07/2026). Nhóm này gồm cả 4 mã lãi lớn nhất ở trang chủ. Anh đừng dùng các số lợi nhuận đó trong quảng cáo. Trang About cũng không nêu ai đứng sau.
-Còn thiếu Google Ads: anh hỏi amrit@yieldtheory.app có được chạy ads và bid "Yield Theory" không. Nếu chạy, thêm "whop" làm từ khóa phủ định.
-Tiền trả qua Whop, cần xác minh danh tính; em chưa xác nhận trả được về Việt Nam.
-Đăng ký: https://whop.com/yieldtheory/affiliates
+Đây là lựa chọn chính: hãng ghi ai cũng tham gia được, kích hoạt ngay, không chờ duyệt.
+<b>Bài toán tiền:</b> một khách ở đủ 12 tháng mang về tối đa $21.60 (Starter), $45.60 (Pro) hoặc $117.60 (Business), em tự tính. Chi phí ads cho một khách trả tiền phải thấp hơn mức đó mới có lãi.
+<b>Còn thiếu Google Ads:</b> anh hỏi hãng bằng văn bản có được chạy Google Ads và bid tên "RentalProfit" không.
+<b>Trả tiền:</b> PayPal hoặc chuyển khoản, rút từ $50, giữ 14 ngày. Hãng không nêu quốc gia được trả, anh hỏi luôn về Việt Nam.
+Đăng ký: https://rentalprofit.app/affiliates/
 
-<b>FlipSync IQ (flipsynciq.com)</b>
-• Tính năng: Tính khả thi, theo dõi ngân sách và tiến độ cho người mua-sửa-bán nhà ở Úc và Mỹ
-• Giá bán: Pro $59.99/tháng; Master $74.99/tháng; Legacy $99.99/tháng; Infinity $119.99/tháng; dùng thử 7 ngày (chính chủ, giá Mỹ)
-• Hoa hồng affiliate: 15% recurring trọn đời (chính chủ)
+<b>Invollc (invoiceforllc.com)</b>
+• Tính năng: Hóa đơn, chi phí và hồ sơ Form 5472 để kế toán duyệt, cho chủ LLC Mỹ sống ở nước ngoài
+• Giá bán: Starter $9/tháng hoặc $90/năm; Professional $29/tháng hoặc $290/năm; dùng thử 14 ngày (chính chủ)
+• Hoa hồng affiliate: 20% recurring trọn đời (chính chủ)
 • Google Ads: Chưa xác minh — mặc định Không Cấm (không công bố)
-• Năm ra đời: 12/2025
+• Năm ra đời: 10/2026 (chính chủ)
 • Cookie: không công bố
 • Độ đầy đủ: 4/6
 
-Em chọn làm phương án dự phòng: trả PayPal hằng tháng, form nhận người ngoài Úc. Hãng duyệt đơn trong 48 giờ và nhắm đơn vị đào tạo, môi giới, influencer.
-<b>Cảnh báo:</b> hãng ghi nhận bằng mã giới thiệu, nên khách từ quảng cáo không nhập mã có thể không được tính. Form nhắc "partner terms" nhưng không công bố nội dung.
-Còn thiếu Google Ads và Cookie: anh gửi support@flipsynciq.com xin bản điều khoản, hỏi việc chạy ads, bid tên và có link theo dõi không.
-Đăng ký: https://flipsynciq.com/affiliates#apply
+Đây là phương án dự phòng: ngách hẹp, người sáng lập công khai danh tính, nhưng sản phẩm mới bán hơn 2 tháng.
+<b>Bài toán tiền:</b> mỗi khách chỉ được $1.80/tháng (Starter) hoặc $5.80/tháng (Professional), em tự tính, nên thu hồi tiền ads rất chậm.
+<b>Còn thiếu Google Ads và Cookie:</b> anh gửi info@auderesoftware.com hỏi có được chạy ads, bid tên "Invollc" không và cookie bao nhiêu ngày. Hãng duyệt tay khoảng 2 ngày làm việc và nhắm tư vấn, newsletter, trang review, nên anh khai rõ là chạy ads.
+<b>Trả tiền:</b> chỉ chuyển khoản ngân hàng mỗi tháng. Ngưỡng rút và quốc gia được trả không công bố, anh hỏi cùng email.
+Đăng ký: https://invoiceforllc.com/partner
 
 <b>Tuân thủ pháp lý</b>
-• Cả hai: ghi rõ quan hệ affiliate gần link, không gọi là tư vấn tài chính.
-• Yield Theory: không hứa lợi nhuận, không nói có dùng thử; xem chính sách dịch vụ tài chính của Google Ads theo từng nước.
+• Cả hai: ghi rõ quan hệ affiliate, không nói là tư vấn thuế, không hứa tăng lợi nhuận.
+• Invollc: không nói nộp Form 5472 hộ khách, ghi rõ là phần mềm tư nhân, không phải IRS.
+• Khi chưa có văn bản: chỉ chạy từ khóa chung, đưa tên hãng vào từ khóa phủ định.
 
 <b>Mức độ xác minh</b>
-Giá và hoa hồng em đọc trực tiếp trên trang hãng ngày 01/01/2027. Phần Google Ads độ tin cậy thấp. Traffic không công bố.
+Giá và hoa hồng đọc trực tiếp trên trang hãng; riêng gói $49 của RentalProfit chỉ thấy ở trang affiliate. Google Ads độ tin cậy thấp. Traffic không công bố.
 
 <b>Đào sâu nhưng loại</b>
-• Options Matrix Pro: cấm bid thương hiệu và dẫn ads thẳng bằng link affiliate.
-• Flip Property Pro: form đòi W-9 và cam kết là "US person" mới trả tiền.
-• Trade4 Backtester: chưa chắc khách tự thanh toán được, không công bố cách trả hoa hồng.
+• VoFactu: rút tiền đòi IBAN, mã số thuế NIF/CIF và hóa đơn, người ở Việt Nam khó nhận.
+• BudgetD: giá mâu thuẫn, vừa bán vừa ghi sắp ra mắt.
+• PresuDesk: trang chủ ghi có từ 2021, domain mới từ 12/2026.
 
-<b>29 ứng viên loại còn lại</b>
-• Cấm hoặc hạn chế ads/bid tên (16): Blockstats, Thrive, Ephore Market, TradeBB, Forex Signals Live, Tradiligence, BacktestFlow, ACCE Investments, Wiseek, AlphaLab, Day Trader Sniper, Booksmate, No Effort Rentals, FlipTip AI, FlipGift, DutyCalc GH.
-• Không phù hợp (4): LedgerPort, PayrollFlow, Coino Live, Klipit.
-• Không có affiliate (4): Accounting Solver AI, InvoiceTools, TaxBowl, Trade Edge Alpha.
-• Không đủ mới (3): Invoicemonk, Digrin, Receipt Bot.
-• Thiếu dữ liệu (1): Swittch.
-• Trùng (1): Tailride.
+<b>31 ứng viên loại còn lại</b>
+• Cấm bid tên hãng (8): GainBoard, ProEA, EmotionLock, PropFlows, Puli, Noa, SimpleAlgo, Ultra Dispute.
+• Không phù hợp (11): DealWorthIt, CashStack, LumaBill, R2Immo Manager, MonSuiviCA, MoneyLoop, Qube Finance, UP/ONLY, Dispute Panda, File2QBO, CashFacture.
+• Không đủ mới (4): SimTrade, SuprAlgo, Pop Invoice, Real Estate Spreadsheets.
+• Thiếu dữ liệu (2): Mapan AI, Totalify.
+• Thiếu bằng chứng (2): Invoiceror, Purffle.
+• Không trả tiền (1): Fintur.
+• Không có affiliate (1): Backtrex.
+• Trùng (2): Q-My-Trade, Jiffy Invoice.
 
-Em đã lưu đủ 34 dòng vào reported_programs__tai-chinh-doi.md.
+Em đã lưu đủ 36 dòng vào reported_programs__tai-chinh-doi.md.
